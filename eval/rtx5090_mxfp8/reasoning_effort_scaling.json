@@ -1,0 +1,117 @@
+{
+  "model": "Apex-Qwen4-35B-A3B-MXFP8.basalt",
+  "probes": [
+    {
+      "probe": "simple_fact",
+      "efforts": {
+        "off": {
+          "completion_tokens": 3,
+          "reasoning_chars": 0,
+          "content_chars": 5,
+          "latency_s": 0.07,
+          "tok_s": 42.9,
+          "content_preview": "Tokyo"
+        },
+        "low": {
+          "completion_tokens": 20,
+          "reasoning_chars": 66,
+          "content_chars": 5,
+          "latency_s": 0.113,
+          "tok_s": 177.1,
+          "content_preview": "Tokyo"
+        },
+        "high": {
+          "completion_tokens": 23,
+          "reasoning_chars": 85,
+          "content_chars": 5,
+          "latency_s": 0.103,
+          "tok_s": 222.8,
+          "content_preview": "Tokyo"
+        },
+        "xhigh": {
+          "completion_tokens": 23,
+          "reasoning_chars": 85,
+          "content_chars": 5,
+          "latency_s": 0.093,
+          "tok_s": 246.7,
+          "content_preview": "Tokyo"
+        }
+      }
+    },
+    {
+      "probe": "medium_code",
+      "efforts": {
+        "off": {
+          "completion_tokens": 391,
+          "reasoning_chars": 0,
+          "content_chars": 1624,
+          "latency_s": 0.878,
+          "tok_s": 445.5,
+          "content_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Check if a string is a palindrome, ignoring case and non-alphanumeric characters.\n    \n    Args:\n      "
+        },
+        "low": {
+          "completion_tokens": 486,
+          "reasoning_chars": 451,
+          "content_chars": 1433,
+          "latency_s": 0.9,
+          "tok_s": 540.2,
+          "content_preview": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"Return True if `s` is a palindrome, ignoring case and non-alphanumeric characters.\"\"\"\n    chars = [c.lower()"
+        },
+        "high": {
+          "completion_tokens": 813,
+          "reasoning_chars": 1029,
+          "content_chars": 1896,
+          "latency_s": 1.331,
+          "tok_s": 610.6,
+          "content_preview": "## Solution\n\n```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Return True if `s` is a palindrome, ignoring case and non-alphanumeric\n    characters.\n\n  "
+        },
+        "xhigh": {
+          "completion_tokens": 832,
+          "reasoning_chars": 1094,
+          "content_chars": 1923,
+          "latency_s": 1.355,
+          "tok_s": 614.1,
+          "content_preview": "## Solution\n\n```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"\n    Return True if `s` is a palindrome, ignoring case and non-alphanumeric\n    characters.\n\n  "
+        }
+      }
+    },
+    {
+      "probe": "hard_math",
+      "efforts": {
+        "off": {
+          "completion_tokens": 906,
+          "reasoning_chars": 0,
+          "content_chars": 2430,
+          "latency_s": 1.603,
+          "tok_s": 565.1,
+          "content_preview": "To solve this problem, we will use the Principle of Inclusion-Exclusion and set theory. We are looking for the number of integers in the set $\\{1, 2, ..., 500\\}"
+        },
+        "low": {
+          "completion_tokens": 539,
+          "reasoning_chars": 402,
+          "content_chars": 819,
+          "latency_s": 0.834,
+          "tok_s": 646.5,
+          "content_preview": "## Setting Up\n\nI need to count integers from 1 to 500 that are divisible by 3 or 5, but **not** divisible by 15.\n\n**Step 1: Count multiples of 3**\n\n$$\\left\\lflo"
+        },
+        "high": {
+          "completion_tokens": 572,
+          "reasoning_chars": 518,
+          "content_chars": 716,
+          "latency_s": 0.816,
+          "tok_s": 700.9,
+          "content_preview": "## Setting Up\n\nI need to count integers $n$ with $1 \\le n \\le 500$ that are divisible by 3 or 5, but **not** divisible by 15.\n\n**Count multiples of 3:**\n$$\\left"
+        },
+        "xhigh": {
+          "completion_tokens": 635,
+          "reasoning_chars": 603,
+          "content_chars": 763,
+          "latency_s": 0.879,
+          "tok_s": 722.6,
+          "content_preview": "## Setting Up\n\nI need to count integers $n$ with $1 \\le n \\le 500$ that are divisible by 3 or 5, but **not** by 15.\n\n**Step 1: Count multiples of 3**\n$$\\left\\lf"
+        }
+      }
+    }
+  ],
+  "utc": "2026-12-16T01:04:45Z"
+}

@@ -1,0 +1,826 @@
+{
+  "champion": "apex_hybrid",
+  "recipe": "Split-Tower Hybrid: 100% Phase-2 BF16 Vision Tower/Projector (model.visual.*) + 50% Linear(0.30 Stage4 + 0.70 Stock) + 50% Top-25%-TIES(0.35 Stage4 + Stock) Language Model",
+  "output_dir": "/workspace/v3_work/outputs_v3/apex_v3_bf16",
+  "scores_7suite": {
+    "dir": "/workspace/v3_work/outputs_v3/split_soup_micro/apex_hybrid",
+    "suites": {
+      "gui_vision": {
+        "passed": 59,
+        "total": 80,
+        "pct": 73.75,
+        "loops": 0,
+        "cjk_leaks": 2,
+        "avg_completion_tokens": 213.0,
+        "elapsed_s": 51.9,
+        "dataset": {
+          "name": "rootsautomation/ScreenSpot",
+          "split": "test"
+        }
+      },
+      "humaneval_plus": {
+        "passed": 145,
+        "total": 164,
+        "pct": 88.41,
+        "loops": 1,
+        "cjk_leaks": 0,
+        "avg_completion_tokens": 447.9,
+        "elapsed_s": 49.3,
+        "dataset": {
+          "name": "evalplus/humanevalplus",
+          "split": "test"
+        }
+      },
+      "mbpp_plus": {
+        "passed": 304,
+        "total": 378,
+        "pct": 80.42,
+        "loops": 1,
+        "cjk_leaks": 0,
+        "avg_completion_tokens": 395.5,
+        "elapsed_s": 94.3,
+        "dataset": {
+          "name": "evalplus/mbppplus",
+          "split": "test"
+        }
+      },
+      "mmlu_pro": {
+        "passed": 237,
+        "total": 294,
+        "pct": 80.61,
+        "loops": 4,
+        "cjk_leaks": 1,
+        "avg_completion_tokens": 708.0,
+        "elapsed_s": 111.6,
+        "dataset": {
+          "name": "TIGER-Lab/MMLU-Pro",
+          "split": "test"
+        }
+      },
+      "ifeval": {
+        "passed": 107,
+        "total": 250,
+        "pct": 42.8,
+        "loops": 3,
+        "cjk_leaks": 4,
+        "avg_completion_tokens": 1020.9,
+        "elapsed_s": 128.0,
+        "dataset": {
+          "name": "google/IFEval",
+          "split": "train"
+        }
+      },
+      "aime25": {
+        "passed": 19,
+        "total": 30,
+        "pct": 63.33,
+        "loops": 0,
+        "cjk_leaks": 0,
+        "avg_completion_tokens": 4605.8,
+        "elapsed_s": 78.1,
+        "dataset": {
+          "name": "math-ai/aime25",
+          "split": "test"
+        }
+      },
+      "gpqa_diamond": {
+        "passed": 157,
+        "total": 198,
+        "pct": 79.29,
+        "loops": 1,
+        "cjk_leaks": 0,
+        "avg_completion_tokens": 1887.2,
+        "elapsed_s": 175.3,
+        "dataset": {
+          "name": "fingertap/GPQA-Diamond",
+          "split": "test"
+        }
+      }
+    },
+    "hygiene": {
+      "total_eval_samples": 1394,
+      "total_repetition_loops": 10,
+      "total_cjk_leaks": 7,
+      "avg_completion_tokens": 871.8
+    }
+  },
+  "all_micro_candidates": {
+    "apex_hybrid": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_micro/apex_hybrid",
+      "suites": {
+        "gui_vision": {
+          "passed": 59,
+          "total": 80,
+          "pct": 73.75,
+          "loops": 0,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 213.0,
+          "elapsed_s": 51.9,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 145,
+          "total": 164,
+          "pct": 88.41,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 447.9,
+          "elapsed_s": 49.3,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 304,
+          "total": 378,
+          "pct": 80.42,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 395.5,
+          "elapsed_s": 94.3,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 237,
+          "total": 294,
+          "pct": 80.61,
+          "loops": 4,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 708.0,
+          "elapsed_s": 111.6,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 107,
+          "total": 250,
+          "pct": 42.8,
+          "loops": 3,
+          "cjk_leaks": 4,
+          "avg_completion_tokens": 1020.9,
+          "elapsed_s": 128.0,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 19,
+          "total": 30,
+          "pct": 63.33,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4605.8,
+          "elapsed_s": 78.1,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 157,
+          "total": 198,
+          "pct": 79.29,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1887.2,
+          "elapsed_s": 175.3,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 10,
+        "total_cjk_leaks": 7,
+        "avg_completion_tokens": 871.8
+      }
+    },
+    "apex_ties25": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_micro/apex_ties25",
+      "suites": {
+        "gui_vision": {
+          "passed": 56,
+          "total": 80,
+          "pct": 70.0,
+          "loops": 0,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 287.0,
+          "elapsed_s": 58.2,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 143,
+          "total": 164,
+          "pct": 87.2,
+          "loops": 4,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 460.9,
+          "elapsed_s": 50.3,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 294,
+          "total": 378,
+          "pct": 77.78,
+          "loops": 3,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 450.3,
+          "elapsed_s": 100.0,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 238,
+          "total": 294,
+          "pct": 80.95,
+          "loops": 3,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 728.2,
+          "elapsed_s": 114.9,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 107,
+          "total": 250,
+          "pct": 42.8,
+          "loops": 4,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 1067.3,
+          "elapsed_s": 133.1,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 21,
+          "total": 30,
+          "pct": 70.0,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4469.3,
+          "elapsed_s": 77.2,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 147,
+          "total": 198,
+          "pct": 74.24,
+          "loops": 2,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1935.8,
+          "elapsed_s": 183.6,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 17,
+        "total_cjk_leaks": 3,
+        "avg_completion_tokens": 908.9
+      }
+    },
+    "apex_ties30_t20": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_micro/apex_ties30_t20",
+      "suites": {
+        "gui_vision": {
+          "passed": 55,
+          "total": 80,
+          "pct": 68.75,
+          "loops": 0,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 230.2,
+          "elapsed_s": 56.9,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 146,
+          "total": 164,
+          "pct": 89.02,
+          "loops": 3,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 458.6,
+          "elapsed_s": 50.3,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 297,
+          "total": 378,
+          "pct": 78.57,
+          "loops": 5,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 432.1,
+          "elapsed_s": 99.5,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 240,
+          "total": 294,
+          "pct": 81.63,
+          "loops": 4,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 680.1,
+          "elapsed_s": 107.2,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 111,
+          "total": 250,
+          "pct": 44.4,
+          "loops": 3,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 1033.7,
+          "elapsed_s": 129.1,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 17,
+          "total": 30,
+          "pct": 56.67,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4649.1,
+          "elapsed_s": 79.0,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 158,
+          "total": 198,
+          "pct": 79.8,
+          "loops": 2,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1855.2,
+          "elapsed_s": 175.5,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 18,
+        "total_cjk_leaks": 3,
+        "avg_completion_tokens": 876.7
+      }
+    },
+    "apex_lin25": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_micro/apex_lin25",
+      "suites": {
+        "gui_vision": {
+          "passed": 50,
+          "total": 80,
+          "pct": 62.5,
+          "loops": 0,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 269.7,
+          "elapsed_s": 54.6,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 144,
+          "total": 164,
+          "pct": 87.8,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 494.9,
+          "elapsed_s": 54.8,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 300,
+          "total": 378,
+          "pct": 79.37,
+          "loops": 3,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 405.5,
+          "elapsed_s": 93.5,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 236,
+          "total": 294,
+          "pct": 80.27,
+          "loops": 3,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 727.5,
+          "elapsed_s": 114.2,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 105,
+          "total": 250,
+          "pct": 42.0,
+          "loops": 5,
+          "cjk_leaks": 3,
+          "avg_completion_tokens": 1026.0,
+          "elapsed_s": 128.9,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 17,
+          "total": 30,
+          "pct": 56.67,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4571.2,
+          "elapsed_s": 77.9,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 149,
+          "total": 198,
+          "pct": 75.25,
+          "loops": 2,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1982.0,
+          "elapsed_s": 186.6,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 14,
+        "total_cjk_leaks": 5,
+        "avg_completion_tokens": 901.0
+      }
+    }
+  },
+  "all_sweep_candidates": {
+    "split_00_100": {
+      "dir": "/workspace/v3_work/outputs_v3/stock_plus_apex_vision",
+      "suites": {
+        "gui_vision": {
+          "passed": 49,
+          "total": 80,
+          "pct": 61.25,
+          "loops": 0,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 431.0,
+          "elapsed_s": 67.2,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 148,
+          "total": 164,
+          "pct": 90.24,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 407.6,
+          "elapsed_s": 45.2,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 285,
+          "total": 378,
+          "pct": 75.4,
+          "loops": 2,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 499.8,
+          "elapsed_s": 104.7,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 234,
+          "total": 294,
+          "pct": 79.59,
+          "loops": 4,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 710.9,
+          "elapsed_s": 112.2,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 107,
+          "total": 250,
+          "pct": 42.8,
+          "loops": 4,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 1141.7,
+          "elapsed_s": 143.5,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 14,
+          "total": 30,
+          "pct": 46.67,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4972.7,
+          "elapsed_s": 81.0,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 147,
+          "total": 198,
+          "pct": 74.24,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1986.7,
+          "elapsed_s": 186.6,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 12,
+        "total_cjk_leaks": 4,
+        "avg_completion_tokens": 952.1
+      }
+    },
+    "split_30_70": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_sweep/split_30_70",
+      "suites": {
+        "gui_vision": {
+          "passed": 53,
+          "total": 80,
+          "pct": 66.25,
+          "loops": 0,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 199.3,
+          "elapsed_s": 54.7,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 147,
+          "total": 164,
+          "pct": 89.63,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 467.4,
+          "elapsed_s": 48.1,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 306,
+          "total": 378,
+          "pct": 80.95,
+          "loops": 4,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 422.1,
+          "elapsed_s": 92.1,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 236,
+          "total": 294,
+          "pct": 80.27,
+          "loops": 4,
+          "cjk_leaks": 1,
+          "avg_completion_tokens": 733.1,
+          "elapsed_s": 114.9,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 107,
+          "total": 250,
+          "pct": 42.8,
+          "loops": 3,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 997.2,
+          "elapsed_s": 125.1,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 19,
+          "total": 30,
+          "pct": 63.33,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4520.0,
+          "elapsed_s": 77.4,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 150,
+          "total": 198,
+          "pct": 75.76,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1908.2,
+          "elapsed_s": 180.4,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 12,
+        "total_cjk_leaks": 6,
+        "avg_completion_tokens": 882.6
+      }
+    },
+    "split_ties35": {
+      "dir": "/workspace/v3_work/outputs_v3/split_soup_sweep/split_ties35",
+      "suites": {
+        "gui_vision": {
+          "passed": 61,
+          "total": 80,
+          "pct": 76.25,
+          "loops": 0,
+          "cjk_leaks": 2,
+          "avg_completion_tokens": 218.2,
+          "elapsed_s": 52.1,
+          "dataset": {
+            "name": "rootsautomation/ScreenSpot",
+            "split": "test"
+          }
+        },
+        "humaneval_plus": {
+          "passed": 142,
+          "total": 164,
+          "pct": 86.59,
+          "loops": 1,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 436.3,
+          "elapsed_s": 45.8,
+          "dataset": {
+            "name": "evalplus/humanevalplus",
+            "split": "test"
+          }
+        },
+        "mbpp_plus": {
+          "passed": 302,
+          "total": 378,
+          "pct": 79.89,
+          "loops": 4,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 425.1,
+          "elapsed_s": 95.3,
+          "dataset": {
+            "name": "evalplus/mbppplus",
+            "split": "test"
+          }
+        },
+        "mmlu_pro": {
+          "passed": 235,
+          "total": 294,
+          "pct": 79.93,
+          "loops": 5,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 708.4,
+          "elapsed_s": 112.3,
+          "dataset": {
+            "name": "TIGER-Lab/MMLU-Pro",
+            "split": "test"
+          }
+        },
+        "ifeval": {
+          "passed": 107,
+          "total": 250,
+          "pct": 42.8,
+          "loops": 8,
+          "cjk_leaks": 3,
+          "avg_completion_tokens": 1015.4,
+          "elapsed_s": 126.5,
+          "dataset": {
+            "name": "google/IFEval",
+            "split": "train"
+          }
+        },
+        "aime25": {
+          "passed": 20,
+          "total": 30,
+          "pct": 66.67,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 4374.8,
+          "elapsed_s": 76.4,
+          "dataset": {
+            "name": "math-ai/aime25",
+            "split": "test"
+          }
+        },
+        "gpqa_diamond": {
+          "passed": 152,
+          "total": 198,
+          "pct": 76.77,
+          "loops": 0,
+          "cjk_leaks": 0,
+          "avg_completion_tokens": 1881.7,
+          "elapsed_s": 176.5,
+          "dataset": {
+            "name": "fingertap/GPQA-Diamond",
+            "split": "test"
+          }
+        }
+      },
+      "hygiene": {
+        "total_eval_samples": 1394,
+        "total_repetition_loops": 18,
+        "total_cjk_leaks": 5,
+        "avg_completion_tokens": 872.1
+      }
+    }
+  },
+  "utc": "2026-12-15T22:57:08Z"
+}

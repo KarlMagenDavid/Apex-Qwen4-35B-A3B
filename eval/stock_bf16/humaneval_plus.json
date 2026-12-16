@@ -1,0 +1,1657 @@
+{
+  "metrics": {
+    "passed": 149,
+    "total": 164,
+    "pct": 90.85,
+    "loops": 1,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 396.6,
+    "elapsed_s": 333.7,
+    "dataset": {
+      "name": "evalplus/humanevalplus",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "id": "HumanEval/0",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 207,
+      "latency_s": 16.751,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/1",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 243,
+      "latency_s": 20.556,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/2",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 126,
+      "latency_s": 10.102,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/3",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 183,
+      "latency_s": 14.615,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/4",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 187,
+      "latency_s": 15.111,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/5",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 146,
+      "latency_s": 11.791,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/6",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 233,
+      "latency_s": 19.608,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/7",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 116,
+      "latency_s": 9.362,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/8",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 159,
+      "latency_s": 12.768,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/9",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 12.835,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/10",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 312,
+      "latency_s": 26.897,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/11",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 126,
+      "latency_s": 10.281,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/12",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 12.832,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/13",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 131,
+      "latency_s": 10.807,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/14",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 99,
+      "latency_s": 7.783,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/15",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 96,
+      "latency_s": 7.493,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/16",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 107,
+      "latency_s": 8.472,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/17",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 315,
+      "latency_s": 27.254,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/18",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 183,
+      "latency_s": 14.669,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/19",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 224,
+      "latency_s": 18.524,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/20",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 355,
+      "latency_s": 30.582,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/21",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 223,
+      "latency_s": 18.43,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/22",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 16.467,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/23",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 74,
+      "latency_s": 5.864,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/24",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 366,
+      "latency_s": 31.345,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/25",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 309,
+      "latency_s": 26.498,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/26",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 150,
+      "latency_s": 12.078,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/27",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 104,
+      "latency_s": 8.217,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/28",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 74,
+      "latency_s": 5.859,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/29",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 111,
+      "latency_s": 8.837,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/30",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 165,
+      "latency_s": 13.349,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/31",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 227,
+      "latency_s": 18.961,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/32",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp7c_exrk3.py\", line 39, in <module>\n    check(find_zero)\n  File \"/tmp/tmp7c_exrk3.py\", line 37, in check\n    assert _poly(*candidate(*inp), inp) <= 0.",
+      "completion_tokens": 2054,
+      "latency_s": 164.302,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/33",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 299,
+      "latency_s": 26.022,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/34",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 91,
+      "latency_s": 7.643,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/35",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 149,
+      "latency_s": 13.499,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/36",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp7bzj36bp.py\", line 46, in <module>\n    check(fizz_buzz)\n  File \"/tmp/tmp7bzj36bp.py\", line 44, in check\n    assertion(candidate(*inp), exp, 0)\n  File",
+      "completion_tokens": 910,
+      "latency_s": 75.491,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/37",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 194,
+      "latency_s": 17.42,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/38",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 324,
+      "latency_s": 27.989,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/39",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 993,
+      "latency_s": 81.566,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/40",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 377,
+      "latency_s": 32.752,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/41",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 256,
+      "latency_s": 22.234,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/42",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 136,
+      "latency_s": 12.547,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/43",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 254,
+      "latency_s": 22.274,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/44",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 234,
+      "latency_s": 20.737,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/45",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 73,
+      "latency_s": 6.807,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/46",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 416,
+      "latency_s": 35.855,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/47",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9bm18bt9.py\", line 44, in <module>\n    check(median)\n  File \"/tmp/tmp9bm18bt9.py\", line 42, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"/",
+      "completion_tokens": 1778,
+      "latency_s": 142.978,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/48",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 112,
+      "latency_s": 10.546,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/49",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 283,
+      "latency_s": 24.975,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/50",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 147,
+      "latency_s": 13.99,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/51",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp75_y1zjj.py\", line 25, in <module>\n    doctest.testmod()\n  File \"/usr/lib/python3.12/doctest.py\", line 1997, in testmod\n    for test in finder.find(m",
+      "completion_tokens": 256,
+      "latency_s": 22.651,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/52",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 126,
+      "latency_s": 12.132,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/53",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 68,
+      "latency_s": 6.712,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/54",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 266,
+      "latency_s": 23.373,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/55",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 175,
+      "latency_s": 15.444,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/56",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 162,
+      "latency_s": 14.272,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/57",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 180,
+      "latency_s": 15.538,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/58",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 185,
+      "latency_s": 15.764,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/59",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 221,
+      "latency_s": 18.969,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/60",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 136,
+      "latency_s": 11.72,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/61",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 161,
+      "latency_s": 13.453,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/62",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 196,
+      "latency_s": 16.68,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/63",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 471,
+      "latency_s": 39.592,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/64",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 464,
+      "latency_s": 38.914,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/65",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 264,
+      "latency_s": 21.866,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/66",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 267,
+      "latency_s": 22.1,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/67",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 282,
+      "latency_s": 23.486,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/68",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 422,
+      "latency_s": 35.153,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/69",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 369,
+      "latency_s": 30.661,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/70",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 246,
+      "latency_s": 20.092,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/71",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 291,
+      "latency_s": 24.213,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/72",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 263,
+      "latency_s": 22.234,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/73",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 304,
+      "latency_s": 25.674,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/74",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 377,
+      "latency_s": 31.701,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/75",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 201,
+      "latency_s": 16.989,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/76",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpny00ifj6.py\", line 45, in <module>\n    check(is_simple_power)\n  File \"/tmp/tmpny00ifj6.py\", line 43, in check\n    assertion(candidate(*inp), exp, 0)\n",
+      "completion_tokens": 626,
+      "latency_s": 50.691,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/77",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 372,
+      "latency_s": 31.21,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/78",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 358,
+      "latency_s": 30.213,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/79",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 209,
+      "latency_s": 18.039,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/80",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 506,
+      "latency_s": 40.915,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/81",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1026,
+      "latency_s": 83.065,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/82",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 176,
+      "latency_s": 15.187,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/83",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 961,
+      "latency_s": 78.072,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/84",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 392,
+      "latency_s": 31.677,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/85",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 136,
+      "latency_s": 11.562,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/86",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 428,
+      "latency_s": 34.129,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/87",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 373,
+      "latency_s": 30.014,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/88",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 373,
+      "latency_s": 30.024,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/89",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 336,
+      "latency_s": 26.776,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/90",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 172,
+      "latency_s": 14.775,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/91",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp35az08sf.py\", line 39, in <module>\n    check(is_bored)\n  File \"/tmp/tmp35az08sf.py\", line 37, in check\n    assertion(candidate(*inp), exp, 0)\n  File ",
+      "completion_tokens": 411,
+      "latency_s": 32.791,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/92",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 546,
+      "latency_s": 43.439,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/93",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 612,
+      "latency_s": 49.307,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/94",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1151,
+      "latency_s": 91.062,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/95",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 589,
+      "latency_s": 47.053,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/96",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 383,
+      "latency_s": 30.144,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/97",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 230,
+      "latency_s": 18.077,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/98",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 245,
+      "latency_s": 19.033,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/99",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpyzvy2cn3.py\", line 64, in <module>\n    check(closest_integer)\n  File \"/tmp/tmpyzvy2cn3.py\", line 62, in check\n    assertion(candidate(*inp), exp, 0)\n",
+      "completion_tokens": 296,
+      "latency_s": 22.975,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/100",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 187,
+      "latency_s": 14.432,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/101",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 159,
+      "latency_s": 12.163,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/102",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 187,
+      "latency_s": 14.066,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/103",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1126,
+      "latency_s": 87.795,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/104",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 165,
+      "latency_s": 12.174,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/105",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 476,
+      "latency_s": 38.04,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/106",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 368,
+      "latency_s": 28.255,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/107",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 326,
+      "latency_s": 25.327,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/108",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 481,
+      "latency_s": 38.633,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/109",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 631,
+      "latency_s": 50.496,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/110",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 343,
+      "latency_s": 27.659,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/111",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 234,
+      "latency_s": 18.999,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/112",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 16.622,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/113",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 735,
+      "latency_s": 57.921,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/114",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 200,
+      "latency_s": 16.515,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/115",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 411,
+      "latency_s": 33.964,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/116",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2765,
+      "latency_s": 207.239,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/117",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 399,
+      "latency_s": 33.005,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/118",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpf1w3mv6l.py\", line 44, in <module>\n    check(get_closest_vowel)\n  File \"/tmp/tmpf1w3mv6l.py\", line 42, in check\n    assertion(candidate(*inp), exp, 0",
+      "completion_tokens": 675,
+      "latency_s": 53.462,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/119",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 322,
+      "latency_s": 26.837,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/120",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 280,
+      "latency_s": 23.148,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/121",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 313,
+      "latency_s": 26.201,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/122",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 255,
+      "latency_s": 20.75,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/123",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 376,
+      "latency_s": 31.149,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/124",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1527,
+      "latency_s": 114.857,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/125",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 464,
+      "latency_s": 37.339,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/126",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 459,
+      "latency_s": 36.784,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/127",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 634,
+      "latency_s": 49.168,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/128",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 266,
+      "latency_s": 21.486,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/129",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1456,
+      "latency_s": 109.318,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/130",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 885,
+      "latency_s": 69.318,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/131",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 170,
+      "latency_s": 14.572,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/132",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpqfkvjph8.py\", line 41, in <module>\n    check(is_nested)\n  File \"/tmp/tmpqfkvjph8.py\", line 39, in check\n    assertion(candidate(*inp), exp, 0)\n  File",
+      "completion_tokens": 934,
+      "latency_s": 73.536,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/133",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 335,
+      "latency_s": 26.52,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/134",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 616,
+      "latency_s": 48.386,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/135",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 175,
+      "latency_s": 14.655,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/136",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 226,
+      "latency_s": 18.548,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/137",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 255,
+      "latency_s": 20.407,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/138",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 165,
+      "latency_s": 13.669,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/139",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 249,
+      "latency_s": 19.39,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/140",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpdppzqybo.py\", line 4\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 42)\n",
+      "completion_tokens": 1076,
+      "latency_s": 79.971,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/141",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 649,
+      "latency_s": 49.383,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/142",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 425,
+      "latency_s": 31.947,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/143",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 389,
+      "latency_s": 29.242,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/144",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 249,
+      "latency_s": 18.805,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/145",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpitj6w6a8.py\", line 14\n    We need to sort by sum of digits. For negative numbers, typically the sum of digits is computed on absolute value... Let's check the example: [1, 11, -1, -11,",
+      "completion_tokens": 3072,
+      "latency_s": 225.813,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/146",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 453,
+      "latency_s": 35.056,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/147",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 955,
+      "latency_s": 70.099,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/148",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 401,
+      "latency_s": 30.646,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/149",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 237,
+      "latency_s": 16.974,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/150",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 205,
+      "latency_s": 14.595,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/151",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpalw64wx5.py\", line 49, in <module>\n    check(double_the_difference)\n  File \"/tmp/tmpalw64wx5.py\", line 47, in check\n    assertion(candidate(*inp), ex",
+      "completion_tokens": 570,
+      "latency_s": 43.733,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/152",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 261,
+      "latency_s": 19.582,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/153",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 429,
+      "latency_s": 32.383,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/154",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 451,
+      "latency_s": 34.226,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/155",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 151,
+      "latency_s": 11.044,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/156",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 353,
+      "latency_s": 26.913,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/157",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 411,
+      "latency_s": 31.546,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/158",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 332,
+      "latency_s": 25.453,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/159",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 413,
+      "latency_s": 32.513,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/160",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 291,
+      "latency_s": 22.768,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/161",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 158,
+      "latency_s": 12.848,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/162",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 145,
+      "latency_s": 12.232,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/163",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 329,
+      "latency_s": 26.017,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

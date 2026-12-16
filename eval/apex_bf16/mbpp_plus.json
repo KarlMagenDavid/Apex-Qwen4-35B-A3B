@@ -1,0 +1,3797 @@
+{
+  "metrics": {
+    "passed": 297,
+    "total": 378,
+    "pct": 78.57,
+    "loops": 5,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 417.6,
+    "elapsed_s": 91.7,
+    "dataset": {
+      "name": "evalplus/mbppplus",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "id": "2",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 113,
+      "latency_s": 2.151,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 213,
+      "latency_s": 3.29,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "4",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 123,
+      "latency_s": 2.201,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "6",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 524,
+      "latency_s": 7.137,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "7",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 328,
+      "latency_s": 4.639,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "8",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 130,
+      "latency_s": 2.295,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "9",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 396,
+      "latency_s": 5.456,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "11",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 302,
+      "latency_s": 4.324,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "12",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 162,
+      "latency_s": 2.749,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "14",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 315,
+      "latency_s": 4.538,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "16",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp3e6ctvg1.py\", line 42, in <module>\n    assertion(text_lowercase_underscore(*inp), exp, 0)\n  File \"/tmp/tmp3e6ctvg1.py\", line 36, in assertion\n    ass",
+      "completion_tokens": 250,
+      "latency_s": 3.764,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "17",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 38,
+      "latency_s": 1.208,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "18",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpgpc6i80q.py\", line 17, in <module>\n    assert remove_dirty_chars(\"dailybugle\", \"dail\") == 'ybugle'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "completion_tokens": 281,
+      "latency_s": 4.079,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "19",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 210,
+      "latency_s": 3.247,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "20",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 470,
+      "latency_s": 6.506,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "56",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 665,
+      "latency_s": 8.926,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "57",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 112,
+      "latency_s": 2.127,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "58",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 192,
+      "latency_s": 3.094,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "59",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 206,
+      "latency_s": 3.189,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "61",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1103,
+      "latency_s": 13.894,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "62",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 83,
+      "latency_s": 1.743,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "63",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 408,
+      "latency_s": 5.704,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "64",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpy_r978_e.py\", line 34, in <module>\n    assertion(subject_marks(*inp), exp, 0)\n              ^^^^^^^^^^^^^\nNameError: name 'subject_marks' is not defi",
+      "completion_tokens": 49,
+      "latency_s": 1.412,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "65",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 218,
+      "latency_s": 3.407,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "66",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 47,
+      "latency_s": 0.544,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "67",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 699,
+      "latency_s": 8.551,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "68",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 172,
+      "latency_s": 2.071,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "69",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 465,
+      "latency_s": 5.684,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "70",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 106,
+      "latency_s": 1.301,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "71",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 206,
+      "latency_s": 2.47,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "72",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 354,
+      "latency_s": 4.32,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "74",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9_0xlnsf.py\", line 56, in <module>\n    assertion(is_samepatterns(*inp), exp, 0)\n  File \"/tmp/tmp9_0xlnsf.py\", line 50, in assertion\n    assert out ==",
+      "completion_tokens": 309,
+      "latency_s": 3.725,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "75",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 200,
+      "latency_s": 2.389,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "77",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 104,
+      "latency_s": 1.266,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "79",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 73,
+      "latency_s": 0.887,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "80",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 197,
+      "latency_s": 2.401,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "82",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 171,
+      "latency_s": 2.049,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "84",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpt_qpngtk.py\", line 32\n    Let's compute: a(1)=1, a(2)=1, a(3)=a(a(2))+a(3-a(2))=a(1)+a(2)=2. a(4)=a(a(3))+a(4-a(3))=a(2)+a(2)=2. a(5)=a(a(4))+a(5-a(4))=a(2)+a(3)=1+2=3. a(6)=a(a(5))+a(",
+      "completion_tokens": 3072,
+      "latency_s": 36.028,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "85",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 148,
+      "latency_s": 1.793,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "86",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 174,
+      "latency_s": 2.211,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "87",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 316,
+      "latency_s": 3.911,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "88",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 80,
+      "latency_s": 0.978,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "89",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpv3ayrb4_.py\", line 68, in <module>\n    assertion(closest_num(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpv3ayrb4_.py\", line 12, in",
+      "completion_tokens": 587,
+      "latency_s": 7.171,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "90",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 98,
+      "latency_s": 1.267,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "91",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 341,
+      "latency_s": 4.32,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "92",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9gzvewxv.py\", line 66, in <module>\n    assertion(is_undulating(*inp), exp, 0)\n  File \"/tmp/tmp9gzvewxv.py\", line 60, in assertion\n    assert out == e",
+      "completion_tokens": 635,
+      "latency_s": 7.652,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "93",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 254,
+      "latency_s": 3.161,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "94",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 101,
+      "latency_s": 1.344,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "95",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 76,
+      "latency_s": 1.057,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "96",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 143,
+      "latency_s": 1.835,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "97",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 290,
+      "latency_s": 3.742,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "98",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 207,
+      "latency_s": 2.626,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "99",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 303,
+      "latency_s": 3.856,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "100",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpuwi136ql.py\", line 49, in <module>\n    assert next_smallest_palindrome(199) == 2002\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "completion_tokens": 1976,
+      "latency_s": 23.0,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "101",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 200,
+      "latency_s": 2.485,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "102",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmprdyyl8ka.py\", line 33, in <module>\n    assertion(snake_to_camel(*inp), exp, 0)\n  File \"/tmp/tmprdyyl8ka.py\", line 27, in assertion\n    assert out == ",
+      "completion_tokens": 186,
+      "latency_s": 2.3,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "103",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpccgolsqm.py\", line 85, in <module>\n    assertion(eulerian_num(*inp), exp, 0)\n  File \"/tmp/tmpccgolsqm.py\", line 79, in assertion\n    assert out == ex",
+      "completion_tokens": 2294,
+      "latency_s": 26.612,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "104",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 69,
+      "latency_s": 0.839,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "105",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 229,
+      "latency_s": 2.903,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "106",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 162,
+      "latency_s": 2.045,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "108",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 58,
+      "latency_s": 0.752,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "109",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 803,
+      "latency_s": 9.379,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "111",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 435,
+      "latency_s": 5.185,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "113",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpvye4h4c9.py\", line 37, in <module>\n    assertion(check_integer(*inp), exp, 0)\n  File \"/tmp/tmpvye4h4c9.py\", line 31, in assertion\n    assert out == e",
+      "completion_tokens": 323,
+      "latency_s": 3.874,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "116",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 128,
+      "latency_s": 1.616,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "118",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 39,
+      "latency_s": 0.467,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "119",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp0siczci2.py\", line 48, in <module>\n    assertion(search(*inp), exp, 0)\n  File \"/tmp/tmp0siczci2.py\", line 42, in assertion\n    assert out == exp, f\"o",
+      "completion_tokens": 1087,
+      "latency_s": 12.558,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "120",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 365,
+      "latency_s": 4.334,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "123",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1210,
+      "latency_s": 13.906,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "124",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpods3oo01.py\", line 37, in <module>\n    assertion(angle_complex(*inp), exp, 0.0001)\n  File \"/tmp/tmpods3oo01.py\", line 29, in assertion\n    assert np.",
+      "completion_tokens": 58,
+      "latency_s": 0.774,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "125",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 369,
+      "latency_s": 4.342,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "126",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 229,
+      "latency_s": 2.684,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "127",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 33,
+      "latency_s": 0.415,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "128",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 183,
+      "latency_s": 2.122,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "129",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 551,
+      "latency_s": 6.247,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "130",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 481,
+      "latency_s": 5.459,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "131",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 427,
+      "latency_s": 4.82,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "132",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 137,
+      "latency_s": 1.557,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "133",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 47,
+      "latency_s": 0.559,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "135",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 154,
+      "latency_s": 1.735,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "137",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpxv0wjd35.py\", line 37, in <module>\n    assertion(zero_count(*inp), exp, 0.0001)\n  File \"/tmp/tmpxv0wjd35.py\", line 29, in assertion\n    assert np.all",
+      "completion_tokens": 304,
+      "latency_s": 3.449,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "138",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp09_akks9.py\", line 39, in <module>\n    assertion(is_Sum_Of_Powers_Of_Two(*inp), exp, 0)\n  File \"/tmp/tmp09_akks9.py\", line 33, in assertion\n    asser",
+      "completion_tokens": 3072,
+      "latency_s": 35.828,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "139",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 2.276,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "140",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 278,
+      "latency_s": 3.131,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "141",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 465,
+      "latency_s": 5.338,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "142",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 344,
+      "latency_s": 3.879,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "145",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 320,
+      "latency_s": 3.588,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "160",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpvnx4qoie.py\", line 77, in <module>\n    assertion(find_solution(*inp), exp, 0)\n  File \"/tmp/tmpvnx4qoie.py\", line 71, in assertion\n    assert out == e",
+      "completion_tokens": 2475,
+      "latency_s": 28.783,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "161",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpxi264sxl.py\", line 56, in <module>\n    assertion(remove_elements(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpxi264sxl.py\", lin",
+      "completion_tokens": 348,
+      "latency_s": 3.897,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "162",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 362,
+      "latency_s": 4.196,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "165",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 294,
+      "latency_s": 3.363,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "166",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 326,
+      "latency_s": 3.726,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "167",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 194,
+      "latency_s": 2.156,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "168",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 62,
+      "latency_s": 0.682,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "170",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp0ung8lnz.py\", line 54, in <module>\n    assertion(sum_range_list(*inp), exp, 0)\n  File \"/tmp/tmp0ung8lnz.py\", line 48, in assertion\n    assert out == ",
+      "completion_tokens": 361,
+      "latency_s": 4.138,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "171",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 47,
+      "latency_s": 0.574,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "172",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 177,
+      "latency_s": 2.019,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "222",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 157,
+      "latency_s": 1.81,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "223",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp36eb40oo.py\", line 76, in <module>\n    assertion(is_majority(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmp36eb40oo.py\", line 15, in",
+      "completion_tokens": 947,
+      "latency_s": 10.903,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "224",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 110,
+      "latency_s": 1.25,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "226",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 51,
+      "latency_s": 0.592,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "227",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 40,
+      "latency_s": 0.471,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "230",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 244,
+      "latency_s": 2.852,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "232",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 357,
+      "latency_s": 4.194,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "233",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 394,
+      "latency_s": 4.593,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "234",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 37,
+      "latency_s": 0.483,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "235",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp1m_h8rio.py\", line 48, in <module>\n    assertion(even_bit_set_number(*inp), exp, 0)\n  File \"/tmp/tmp1m_h8rio.py\", line 42, in assertion\n    assert ou",
+      "completion_tokens": 672,
+      "latency_s": 7.704,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "237",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp7dbpe49m.py\", line 40, in <module>\n    assertion(check_occurences(*inp), exp, 0)\n  File \"/tmp/tmp7dbpe49m.py\", line 34, in assertion\n    assert out =",
+      "completion_tokens": 232,
+      "latency_s": 2.714,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "238",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 156,
+      "latency_s": 1.852,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "239",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2629,
+      "latency_s": 30.911,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "240",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 439,
+      "latency_s": 5.05,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "242",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 230,
+      "latency_s": 2.703,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "244",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpfmou9_sk.py\", line 40, in <module>\n    assertion(next_Perfect_Square(*inp), exp, 0)\n  File \"/tmp/tmpfmou9_sk.py\", line 34, in assertion\n    assert ou",
+      "completion_tokens": 236,
+      "latency_s": 2.742,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "245",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpm3m_t7f6.py\", line 7\n    Let's compute. inc:\n       ^\nSyntaxError: unterminated string literal (detected at line 7)\n",
+      "completion_tokens": 3072,
+      "latency_s": 36.108,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "247",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2785,
+      "latency_s": 32.783,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "250",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 71,
+      "latency_s": 0.79,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "251",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 275,
+      "latency_s": 3.189,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "252",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 317,
+      "latency_s": 3.638,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "253",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 75,
+      "latency_s": 0.879,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "255",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpbejiapwb.py\", line 40, in <module>\n    assertion(combinations_colors(*inp), ref_func(*inp), 0)\n  File \"/tmp/tmpbejiapwb.py\", line 29, in assertion\n  ",
+      "completion_tokens": 653,
+      "latency_s": 7.543,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "256",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 310,
+      "latency_s": 3.539,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "257",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 41,
+      "latency_s": 0.482,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "259",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 529,
+      "latency_s": 6.138,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "260",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmp1nlwq78k.py\", line 3\n    Newman\u2013Shanks\u2013Williams primes: M(n) = 2*M(n-1) + M(n-2) with M(1)=1, M(2)=1... Actually NSW numbers: 1, 1, 3, 7, 17, 41, 99, 239, 577, 1393, 3363, 8119, 19601,",
+      "completion_tokens": 3072,
+      "latency_s": 36.198,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "261",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 509,
+      "latency_s": 5.854,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "262",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 221,
+      "latency_s": 2.499,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "264",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 425,
+      "latency_s": 4.813,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "265",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 413,
+      "latency_s": 4.684,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "266",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 162,
+      "latency_s": 1.856,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "267",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 199,
+      "latency_s": 2.275,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "268",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 183,
+      "latency_s": 2.089,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "269",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 67,
+      "latency_s": 0.791,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "270",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 268,
+      "latency_s": 3.133,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "271",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 339,
+      "latency_s": 4.008,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "272",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 178,
+      "latency_s": 2.058,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "273",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 115,
+      "latency_s": 1.315,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "274",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 377,
+      "latency_s": 4.439,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "276",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 167,
+      "latency_s": 2.03,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "277",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 95,
+      "latency_s": 1.136,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "278",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpzvkl3nza.py\", line 36, in <module>\n    assertion(count_first_elements(*inp), exp, 0)\n  File \"/tmp/tmpzvkl3nza.py\", line 30, in assertion\n    assert o",
+      "completion_tokens": 518,
+      "latency_s": 6.135,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "279",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 205,
+      "latency_s": 2.496,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "280",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 131,
+      "latency_s": 1.606,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "281",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 43,
+      "latency_s": 0.544,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "282",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 139,
+      "latency_s": 1.723,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "283",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 344,
+      "latency_s": 4.079,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "284",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 180,
+      "latency_s": 2.161,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "285",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 301,
+      "latency_s": 3.537,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "286",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpd5o8jx_n.py\", line 45, in <module>\n    assertion(max_sub_array_sum_repeated(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name '",
+      "completion_tokens": 1137,
+      "latency_s": 13.369,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "287",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 263,
+      "latency_s": 3.074,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "290",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 209,
+      "latency_s": 2.44,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "292",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 71,
+      "latency_s": 0.874,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "293",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpnqb69xw6.py\", line 3\n    We need a function that finds the third side of a right angled triangle given two sides. The example: otherside_rightangle(7,8) == 10.63014581273465. Let's che",
+      "completion_tokens": 3072,
+      "latency_s": 36.32,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "294",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp_c2djtp2.py\", line 36, in <module>\n    assertion(max_val(*inp), exp, 0)\n  File \"/tmp/tmp_c2djtp2.py\", line 30, in assertion\n    assert out == exp, f\"",
+      "completion_tokens": 403,
+      "latency_s": 4.702,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "296",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 450,
+      "latency_s": 5.226,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "297",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 247,
+      "latency_s": 2.881,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "299",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 290,
+      "latency_s": 3.401,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "300",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9qlxz254.py\", line 35, in <module>\n    assertion(count_binary_seq(*inp), exp, 0.0001)\n  File \"/tmp/tmp9qlxz254.py\", line 27, in assertion\n    assert ",
+      "completion_tokens": 590,
+      "latency_s": 6.834,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "301",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 496,
+      "latency_s": 5.736,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "305",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp1u8splh1.py\", line 38, in <module>\n    assertion(start_withp(*inp), exp, 0)\n  File \"/tmp/tmp1u8splh1.py\", line 32, in assertion\n    assert out == exp",
+      "completion_tokens": 301,
+      "latency_s": 3.546,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "306",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1890,
+      "latency_s": 22.458,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "308",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 572,
+      "latency_s": 6.642,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "309",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 36,
+      "latency_s": 0.457,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "310",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 127,
+      "latency_s": 1.525,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "311",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmptpo75kl4.py\", line 35, in <module>\n    assertion(set_left_most_unset_bit(*inp), exp, 0)\n  File \"/tmp/tmptpo75kl4.py\", line 29, in assertion\n    asser",
+      "completion_tokens": 918,
+      "latency_s": 10.863,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "312",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 213,
+      "latency_s": 2.497,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "388",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 128,
+      "latency_s": 1.499,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "389",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 322,
+      "latency_s": 3.745,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "390",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 272,
+      "latency_s": 3.137,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "391",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 376,
+      "latency_s": 4.352,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "392",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 170,
+      "latency_s": 1.966,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "394",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 44,
+      "latency_s": 0.532,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "395",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 196,
+      "latency_s": 2.255,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "397",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 203,
+      "latency_s": 2.348,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "398",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpwygtyuva.py\", line 44, in <module>\n    assertion(sum_of_digits(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpwygtyuva.py\", line 12",
+      "completion_tokens": 219,
+      "latency_s": 2.56,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "404",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 36,
+      "latency_s": 0.44,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "405",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 134,
+      "latency_s": 1.554,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "406",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 832,
+      "latency_s": 9.944,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "409",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 215,
+      "latency_s": 2.519,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "410",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp5yzslua8.py\", line 36, in <module>\n    assertion(min_val(*inp), exp, 0)\n  File \"/tmp/tmp5yzslua8.py\", line 30, in assertion\n    assert out == exp, f\"",
+      "completion_tokens": 351,
+      "latency_s": 4.133,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "412",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 50,
+      "latency_s": 0.618,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "413",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 242,
+      "latency_s": 2.843,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "414",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 188,
+      "latency_s": 2.204,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "415",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpspbndfvy.py\", line 49, in <module>\n    assertion(max_Product(*inp), exp, 0)\n  File \"/tmp/tmpspbndfvy.py\", line 43, in assertion\n    assert out == exp",
+      "completion_tokens": 517,
+      "latency_s": 6.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "418",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 52,
+      "latency_s": 0.632,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "419",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 515,
+      "latency_s": 6.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "420",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 242,
+      "latency_s": 2.87,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "421",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 224,
+      "latency_s": 2.642,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "422",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 188,
+      "latency_s": 2.19,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "424",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 111,
+      "latency_s": 1.295,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "425",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 219,
+      "latency_s": 2.617,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "426",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 134,
+      "latency_s": 1.604,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "427",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpr5g_1nl2.py\", line 35, in <module>\n    assertion(change_date_format(*inp), exp, 0)\n  File \"/tmp/tmpr5g_1nl2.py\", line 29, in assertion\n    assert out",
+      "completion_tokens": 63,
+      "latency_s": 0.76,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "428",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 128,
+      "latency_s": 1.573,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "429",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 213,
+      "latency_s": 2.658,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "430",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmptq7n6h1d.py\", line 7\n    Standard: y = ax\u00b2 + bx + c. Vertex at x = -b/(2a), y = c - b\u00b2/(4a). Focal length p = 1/(4a). Directrix: y = vertex_y - p = c - b\u00b2/(4a) - 1/(4a).\n              ",
+      "completion_tokens": 3072,
+      "latency_s": 36.401,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "432",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 131,
+      "latency_s": 1.689,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "433",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 196,
+      "latency_s": 2.45,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "435",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 102,
+      "latency_s": 1.306,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "436",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 47,
+      "latency_s": 0.595,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "437",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp19m7o3wy.py\", line 34, in <module>\n    assertion(remove_odd(*inp), exp, 0)\n  File \"/tmp/tmp19m7o3wy.py\", line 28, in assertion\n    assert out == exp,",
+      "completion_tokens": 430,
+      "latency_s": 5.316,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "439",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 199,
+      "latency_s": 2.45,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "440",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpkn84wv8v.py\", line 37, in <module>\n    assertion(find_adverb_position(*inp), exp, 0)\n  File \"/tmp/tmpkn84wv8v.py\", line 31, in assertion\n    assert o",
+      "completion_tokens": 2286,
+      "latency_s": 27.13,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "441",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 53,
+      "latency_s": 0.7,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "445",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 619,
+      "latency_s": 7.478,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "446",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 164,
+      "latency_s": 2.007,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "447",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 137,
+      "latency_s": 1.662,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "448",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp3gelan1u.py\", line 40, in <module>\n    assert cal_sum(10) == 61\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "completion_tokens": 2256,
+      "latency_s": 26.712,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "450",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 137,
+      "latency_s": 1.704,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "451",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp4jqn1r_1.py\", line 36, in <module>\n    assertion(remove_whitespaces(*inp), exp, 0)\n  File \"/tmp/tmp4jqn1r_1.py\", line 30, in assertion\n    assert out",
+      "completion_tokens": 48,
+      "latency_s": 0.586,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "453",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 241,
+      "latency_s": 2.955,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "454",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 129,
+      "latency_s": 1.638,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "455",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpmz35tape.py\", line 51, in <module>\n    assertion(check_monthnumb_number(*inp), exp, 0)\n  File \"/tmp/tmpmz35tape.py\", line 45, in assertion\n    assert",
+      "completion_tokens": 280,
+      "latency_s": 3.436,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "456",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 41,
+      "latency_s": 0.534,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "457",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 172,
+      "latency_s": 2.15,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "458",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 38,
+      "latency_s": 0.514,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "459",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpb_9dwm9n.py\", line 33, in <module>\n    assertion(remove_uppercase(*inp), exp, 0)\n  File \"/tmp/tmpb_9dwm9n.py\", line 27, in assertion\n    assert out =",
+      "completion_tokens": 444,
+      "latency_s": 5.388,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "460",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 43,
+      "latency_s": 0.556,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "462",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 828,
+      "latency_s": 9.966,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "463",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpp6yywtww.py\", line 39, in <module>\n    assert max_subarray_product([-2, 6, -3, -10, 0, 2]) == 60\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "completion_tokens": 610,
+      "latency_s": 7.404,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "465",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpoztmhlh8.py\", line 34, in <module>\n    assertion(drop_empty(*inp), exp, 0)\n  File \"/tmp/tmpoztmhlh8.py\", line 28, in assertion\n    assert out == exp,",
+      "completion_tokens": 50,
+      "latency_s": 0.645,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "468",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp6pf1d2y0.py\", line 59, in <module>\n    assertion(max_product(*inp), exp, 0)\n  File \"/tmp/tmp6pf1d2y0.py\", line 53, in assertion\n    assert out == exp",
+      "completion_tokens": 748,
+      "latency_s": 8.967,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "470",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 96,
+      "latency_s": 1.144,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "471",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 288,
+      "latency_s": 3.414,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "472",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 696,
+      "latency_s": 8.319,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "473",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1032,
+      "latency_s": 12.247,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "474",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 220,
+      "latency_s": 2.612,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "475",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 1.885,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "476",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 80,
+      "latency_s": 0.962,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "477",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 32,
+      "latency_s": 0.407,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "478",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 242,
+      "latency_s": 2.844,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "479",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 250,
+      "latency_s": 3.027,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "554",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 133,
+      "latency_s": 1.549,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "555",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 170,
+      "latency_s": 2.023,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "556",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp2urup5kf.py\", line 48, in <module>\n    assertion(find_Odd_Pair(*inp), exp, 0)\n  File \"/tmp/tmp2urup5kf.py\", line 42, in assertion\n    assert out == e",
+      "completion_tokens": 239,
+      "latency_s": 2.911,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "557",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 36,
+      "latency_s": 0.499,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "558",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp1_0441ph.py\", line 37, in <module>\n    assertion(digit_distance_nums(*inp), exp, 0)\n  File \"/tmp/tmp1_0441ph.py\", line 31, in assertion\n    assert ou",
+      "completion_tokens": 451,
+      "latency_s": 5.482,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "559",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpnbx4rec3.py\", line 39, in <module>\n    assertion(max_sub_array_sum(*inp), exp, 0)\n  File \"/tmp/tmpnbx4rec3.py\", line 33, in assertion\n    assert out ",
+      "completion_tokens": 563,
+      "latency_s": 6.778,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "560",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 213,
+      "latency_s": 2.584,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "562",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 193,
+      "latency_s": 2.343,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "563",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 292,
+      "latency_s": 3.517,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "564",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpfk504viv.py\", line 56, in <module>\n    assertion(count_Pairs(*inp), exp, 0)\n  File \"/tmp/tmpfk504viv.py\", line 50, in assertion\n    assert out == exp",
+      "completion_tokens": 445,
+      "latency_s": 5.331,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "565",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 34,
+      "latency_s": 0.422,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "566",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 134,
+      "latency_s": 1.579,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "567",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 316,
+      "latency_s": 3.785,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "568",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 37,
+      "latency_s": 0.457,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "569",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 44,
+      "latency_s": 0.551,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "572",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 302,
+      "latency_s": 3.691,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "573",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 245,
+      "latency_s": 2.978,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "576",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp8scqj1yr.py\", line 37, in <module>\n    assertion(is_Sub_Array(*inp), exp, 0)\n  File \"/tmp/tmp8scqj1yr.py\", line 31, in assertion\n    assert out == ex",
+      "completion_tokens": 503,
+      "latency_s": 5.964,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "577",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp0ot44mev.py\", line 39, in <module>\n    assertion(last_Digit_Factorial(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmp0ot44me",
+      "completion_tokens": 529,
+      "latency_s": 6.231,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "578",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 174,
+      "latency_s": 2.087,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "579",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 449,
+      "latency_s": 5.266,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "580",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp_azl39d3.py\", line 40, in <module>\n    assertion(extract_even(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmp_azl39d3.py\", line 10, ",
+      "completion_tokens": 463,
+      "latency_s": 5.395,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "581",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 590,
+      "latency_s": 6.966,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "583",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 247,
+      "latency_s": 2.896,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "585",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 369,
+      "latency_s": 4.333,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "586",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 216,
+      "latency_s": 2.524,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "587",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 31,
+      "latency_s": 0.379,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "588",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 41,
+      "latency_s": 0.491,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "589",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpp_i5azfz.py\", line 41, in <module>\n    assertion(perfect_squares(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpp_i5azfz.py\", lin",
+      "completion_tokens": 500,
+      "latency_s": 5.916,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "590",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmptil2ompz.py\", line 3, in <module>\n    assert polar_rect(3,4)==((5.0, 0.9272952180016122), (-2+2.4492935982947064e-16j))\n           ^^^^^^^^^^\nNameErr",
+      "completion_tokens": 3072,
+      "latency_s": 31.25,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "591",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 127,
+      "latency_s": 1.487,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "592",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 742,
+      "latency_s": 8.79,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "593",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpb433l_n3.py\", line 33, in <module>\n    assertion(removezero_ip(*inp), exp, 0)\n  File \"/tmp/tmpb433l_n3.py\", line 27, in assertion\n    assert out == e",
+      "completion_tokens": 363,
+      "latency_s": 4.235,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "594",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 419,
+      "latency_s": 4.917,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "596",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 40,
+      "latency_s": 0.47,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "597",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9v5i2_dj.py\", line 34, in <module>\n    assertion(find_kth(*inp), exp, 0)\n  File \"/tmp/tmp9v5i2_dj.py\", line 28, in assertion\n    assert out == exp, f",
+      "completion_tokens": 1337,
+      "latency_s": 15.699,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "598",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 257,
+      "latency_s": 3.0,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "599",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 234,
+      "latency_s": 2.742,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "600",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 41,
+      "latency_s": 0.49,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "602",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpk25pgzhv.py\", line 28, in <module>\n    assert first_repeated_char(\"programming\") == \"m\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertio",
+      "completion_tokens": 405,
+      "latency_s": 4.92,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "603",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp5xhnh3m0.py\", line 37, in <module>\n    assertion(get_ludic(*inp), exp, 0)\n  File \"/tmp/tmp5xhnh3m0.py\", line 31, in assertion\n    assert out == exp, ",
+      "completion_tokens": 939,
+      "latency_s": 10.991,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "604",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 203,
+      "latency_s": 2.438,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "605",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 132,
+      "latency_s": 1.591,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "606",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 217,
+      "latency_s": 2.612,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "607",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 319,
+      "latency_s": 3.913,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "608",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1145,
+      "latency_s": 13.478,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "610",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpt4ipv2cm.py\", line 33, in <module>\n    assertion(remove_kth_element(*inp), exp, 0)\n  File \"/tmp/tmpt4ipv2cm.py\", line 27, in assertion\n    assert out",
+      "completion_tokens": 1187,
+      "latency_s": 13.939,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "611",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 56,
+      "latency_s": 0.698,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "612",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 93,
+      "latency_s": 1.162,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "614",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 190,
+      "latency_s": 2.344,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "615",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp08rxepd6.py\", line 56, in <module>\n    assertion(average_tuple(*inp), exp, 0)\n  File \"/tmp/tmp08rxepd6.py\", line 48, in assertion\n    assert np.allcl",
+      "completion_tokens": 607,
+      "latency_s": 7.166,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "616",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 150,
+      "latency_s": 1.856,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "618",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 82,
+      "latency_s": 1.002,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "619",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 307,
+      "latency_s": 3.698,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "620",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp8m9ok86_.py\", line 46, in <module>\n    assertion(largest_subset(*inp), exp, 0)\n  File \"/tmp/tmp8m9ok86_.py\", line 40, in assertion\n    assert out == ",
+      "completion_tokens": 882,
+      "latency_s": 10.318,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "622",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp6nmckk33.py\", line 46, in <module>\n    assertion(get_median(*inp), exp, 0)\n  File \"/tmp/tmp6nmckk33.py\", line 38, in assertion\n    assert np.allclose",
+      "completion_tokens": 876,
+      "latency_s": 10.248,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "623",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 50,
+      "latency_s": 0.649,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "624",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 31,
+      "latency_s": 0.408,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "626",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp0fnylv89.py\", line 37, in <module>\n    assertion(triangle_area(*inp), exp, 0)\n  File \"/tmp/tmp0fnylv89.py\", line 31, in assertion\n    assert out == e",
+      "completion_tokens": 37,
+      "latency_s": 0.517,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "628",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 42,
+      "latency_s": 0.565,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "629",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 159,
+      "latency_s": 1.963,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "630",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpd37fa2k_.py\", line 54, in <module>\n    assertion(get_coordinates(*inp), ref_func(*inp), 0)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpd37fa2",
+      "completion_tokens": 357,
+      "latency_s": 4.216,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "631",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 454,
+      "latency_s": 5.305,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "632",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 71,
+      "latency_s": 0.902,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "633",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpt13jp39v.py\", line 64, in <module>\n    assertion(pair_xor_Sum(*inp), exp, 0)\n  File \"/tmp/tmpt13jp39v.py\", line 58, in assertion\n    assert out == ex",
+      "completion_tokens": 2021,
+      "latency_s": 22.306,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "635",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 277,
+      "latency_s": 3.255,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "637",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 168,
+      "latency_s": 2.01,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "638",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1063,
+      "latency_s": 12.408,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "639",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp2rtp89pb.py\", line 36, in <module>\n    assertion(sample_nam(*inp), exp, 0)\n  File \"/tmp/tmp2rtp89pb.py\", line 30, in assertion\n    assert out == exp,",
+      "completion_tokens": 110,
+      "latency_s": 1.297,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "641",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 230,
+      "latency_s": 2.654,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "643",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 296,
+      "latency_s": 3.393,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "644",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 179,
+      "latency_s": 2.069,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "720",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 93,
+      "latency_s": 1.092,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "721",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 908,
+      "latency_s": 10.616,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "722",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 406,
+      "latency_s": 4.647,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "723",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 289,
+      "latency_s": 3.33,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "724",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 396,
+      "latency_s": 4.558,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "725",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 240,
+      "latency_s": 2.751,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "726",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 88,
+      "latency_s": 1.015,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "728",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 46,
+      "latency_s": 0.536,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "730",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 340,
+      "latency_s": 3.982,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "731",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 257,
+      "latency_s": 2.971,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "732",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 285,
+      "latency_s": 3.326,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "733",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 391,
+      "latency_s": 4.641,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "734",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 380,
+      "latency_s": 4.509,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "735",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpjark2803.py\", line 38, in <module>\n    assertion(toggle_middle_bits(*inp), exp, 0)\n  File \"/tmp/tmpjark2803.py\", line 32, in assertion\n    assert out",
+      "completion_tokens": 541,
+      "latency_s": 6.333,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "736",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 558,
+      "latency_s": 6.558,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "737",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 241,
+      "latency_s": 2.931,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "739",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpqj2sd3xm.py\", line 42, in <module>\n    assertion(find_Index(*inp), exp, 0)\n  File \"/tmp/tmpqj2sd3xm.py\", line 36, in assertion\n    assert out == exp,",
+      "completion_tokens": 1178,
+      "latency_s": 13.6,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "740",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 359,
+      "latency_s": 4.279,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "741",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 151,
+      "latency_s": 1.815,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "742",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmppmvnhbuj.py\", line 7\n    sqrt(3) \u2248 1.7320508075688772935. In double: 1.7320508075688772 (approximately). Multiply by 9: 15.5884572681198946... Actually 1.7320508075688772 * 9 = 15.5884",
+      "completion_tokens": 3072,
+      "latency_s": 22.982,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "743",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 74,
+      "latency_s": 0.936,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "744",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 44,
+      "latency_s": 0.564,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "745",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 465,
+      "latency_s": 5.496,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "748",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpdojhezct.py\", line 38, in <module>\n    assertion(capital_words_spaces(*inp), exp, 0)\n  File \"/tmp/tmpdojhezct.py\", line 32, in assertion\n    assert o",
+      "completion_tokens": 1080,
+      "latency_s": 12.305,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "749",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 305,
+      "latency_s": 3.618,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "750",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 86,
+      "latency_s": 1.101,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "751",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 440,
+      "latency_s": 5.197,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "752",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 744,
+      "latency_s": 8.634,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "753",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp65t271pk.py\", line 35, in <module>\n    assertion(min_k(*inp), exp, 0)\n  File \"/tmp/tmp65t271pk.py\", line 29, in assertion\n    assert out == exp, f\"ou",
+      "completion_tokens": 536,
+      "latency_s": 6.203,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "754",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 244,
+      "latency_s": 2.816,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "755",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 385,
+      "latency_s": 4.487,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "757",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 501,
+      "latency_s": 5.796,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "758",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 317,
+      "latency_s": 3.706,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "759",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp1u6prf_7.py\", line 37, in <module>\n    assertion(is_decimal(*inp), exp, 0)\n  File \"/tmp/tmp1u6prf_7.py\", line 31, in assertion\n    assert out == exp,",
+      "completion_tokens": 544,
+      "latency_s": 6.324,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "760",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 104,
+      "latency_s": 1.199,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "762",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 257,
+      "latency_s": 3.027,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "763",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 397,
+      "latency_s": 4.667,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "764",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 66,
+      "latency_s": 0.812,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "765",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 3072,
+      "latency_s": 20.405,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "766",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 57,
+      "latency_s": 0.687,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "767",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 359,
+      "latency_s": 4.208,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "769",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmppxx3jzui.py\", line 39, in <module>\n    assertion(Diff(*inp), exp, 0)\n  File \"/tmp/tmppxx3jzui.py\", line 33, in assertion\n    assert out == exp, f\"out",
+      "completion_tokens": 913,
+      "latency_s": 9.627,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "770",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 265,
+      "latency_s": 3.056,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "771",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpbsuo7nyx.py\", line 41, in <module>\n    assertion(check_expression(*inp), exp, 0)\n  File \"/tmp/tmpbsuo7nyx.py\", line 35, in assertion\n    assert out =",
+      "completion_tokens": 342,
+      "latency_s": 3.997,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "772",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 238,
+      "latency_s": 2.707,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "773",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 259,
+      "latency_s": 2.985,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "775",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 201,
+      "latency_s": 2.27,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "777",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 333,
+      "latency_s": 3.843,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "778",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 194,
+      "latency_s": 2.277,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "780",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 539,
+      "latency_s": 6.12,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "781",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 219,
+      "latency_s": 2.566,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "782",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 498,
+      "latency_s": 5.662,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "784",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 422,
+      "latency_s": 4.818,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "785",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpaol31b40.py\", line 71, in <module>\n    assertion(tuple_str_int(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpaol31b40.py\", line 32",
+      "completion_tokens": 368,
+      "latency_s": 4.216,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "786",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 359,
+      "latency_s": 4.117,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "787",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 189,
+      "latency_s": 2.169,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "788",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 379,
+      "latency_s": 4.297,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "790",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpfbsjw54r.py\", line 33, in <module>\n    assertion(even_position(*inp), exp, 0)\n  File \"/tmp/tmpfbsjw54r.py\", line 27, in assertion\n    assert out == e",
+      "completion_tokens": 240,
+      "latency_s": 2.743,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "791",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 303,
+      "latency_s": 3.428,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "792",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 439,
+      "latency_s": 4.787,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "793",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 325,
+      "latency_s": 3.674,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "794",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 347,
+      "latency_s": 3.887,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "796",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 36,
+      "latency_s": 0.437,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "797",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 456,
+      "latency_s": 4.765,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "798",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 53,
+      "latency_s": 0.614,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "799",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 191,
+      "latency_s": 2.173,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "800",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp5x9etaw4.py\", line 34, in <module>\n    assertion(remove_all_spaces(*inp), exp, 0)\n  File \"/tmp/tmp5x9etaw4.py\", line 28, in assertion\n    assert out ",
+      "completion_tokens": 35,
+      "latency_s": 0.442,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "801",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 227,
+      "latency_s": 2.514,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "803",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 493,
+      "latency_s": 4.449,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "804",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 367,
+      "latency_s": 3.518,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "805",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 51,
+      "latency_s": 0.582,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "806",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpe5fpmxb6.py\", line 41, in <module>\n    assertion(max_run_uppercase(*inp), exp, 0)\n  File \"/tmp/tmpe5fpmxb6.py\", line 35, in assertion\n    assert out ",
+      "completion_tokens": 3072,
+      "latency_s": 14.909,
+      "loop": true,
+      "cjk": false
+    },
+    {
+      "id": "807",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 78,
+      "latency_s": 0.858,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "808",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 153,
+      "latency_s": 1.45,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "809",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 203,
+      "latency_s": 1.803,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

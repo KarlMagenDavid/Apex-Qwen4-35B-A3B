@@ -1,0 +1,1657 @@
+{
+  "metrics": {
+    "passed": 147,
+    "total": 164,
+    "pct": 89.63,
+    "loops": 0,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 455.9,
+    "elapsed_s": 46.1,
+    "dataset": {
+      "name": "evalplus/humanevalplus",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "id": "HumanEval/0",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 199,
+      "latency_s": 2.414,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/1",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 233,
+      "latency_s": 2.869,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/2",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 126,
+      "latency_s": 1.432,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/3",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 1.869,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/4",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 239,
+      "latency_s": 2.932,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/5",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 146,
+      "latency_s": 1.715,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/6",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 211,
+      "latency_s": 2.556,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/7",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 116,
+      "latency_s": 1.324,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/8",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 159,
+      "latency_s": 1.864,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/9",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 1.866,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/10",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpb7j88kj_.py\", line 44, in <module>\n    check(make_palindrome)\n  File \"/tmp/tmpb7j88kj_.py\", line 42, in check\n    assertion(candidate(*inp), exp, 0)\n",
+      "completion_tokens": 416,
+      "latency_s": 5.037,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/11",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 130,
+      "latency_s": 1.477,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/12",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 163,
+      "latency_s": 1.893,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/13",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 125,
+      "latency_s": 1.409,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/14",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 122,
+      "latency_s": 1.38,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/15",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 96,
+      "latency_s": 1.099,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/16",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 90,
+      "latency_s": 1.036,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/17",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 241,
+      "latency_s": 2.945,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/18",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 184,
+      "latency_s": 2.245,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/19",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 2.443,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/20",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 314,
+      "latency_s": 3.821,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/21",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 242,
+      "latency_s": 2.953,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/22",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 378,
+      "latency_s": 4.598,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/23",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 57,
+      "latency_s": 0.676,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/24",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 403,
+      "latency_s": 4.898,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/25",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 249,
+      "latency_s": 3.159,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/26",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 181,
+      "latency_s": 2.353,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/27",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 77,
+      "latency_s": 1.05,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/28",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 74,
+      "latency_s": 0.997,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/29",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 111,
+      "latency_s": 1.481,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/30",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 143,
+      "latency_s": 1.867,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/31",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 198,
+      "latency_s": 2.543,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/32",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpyebc3dus.py\", line 39, in <module>\n    check(find_zero)\n  File \"/tmp/tmpyebc3dus.py\", line 37, in check\n    assert _poly(*candidate(*inp), inp) <= 0.",
+      "completion_tokens": 1830,
+      "latency_s": 21.662,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/33",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 299,
+      "latency_s": 3.679,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/34",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 91,
+      "latency_s": 1.256,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/35",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 139,
+      "latency_s": 1.793,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/36",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1819,
+      "latency_s": 21.471,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/37",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 2.484,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/38",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1019,
+      "latency_s": 12.08,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/39",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpm1g4wx7c.py\", line 63, in <module>\n    check(prime_fib)\n  File \"/tmp/tmpm1g4wx7c.py\", line 61, in check\n    assertion(candidate(*inp), exp, 0)\n  File",
+      "completion_tokens": 1110,
+      "latency_s": 13.223,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/40",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 363,
+      "latency_s": 4.387,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/41",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 314,
+      "latency_s": 3.759,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/42",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 136,
+      "latency_s": 1.669,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/43",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 246,
+      "latency_s": 2.96,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/44",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1156,
+      "latency_s": 13.696,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/45",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 70,
+      "latency_s": 0.841,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/46",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 415,
+      "latency_s": 4.93,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/47",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmpei5q7dwy.py\", line 11\n    >>> median([3, 1, 2, 4, 5])\n    ^^\nSyntaxError: invalid syntax\n",
+      "completion_tokens": 474,
+      "latency_s": 5.591,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/48",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 92,
+      "latency_s": 1.111,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/49",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 164,
+      "latency_s": 1.99,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/50",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 145,
+      "latency_s": 1.718,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/51",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 169,
+      "latency_s": 2.005,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/52",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 104,
+      "latency_s": 1.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/53",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 68,
+      "latency_s": 0.808,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/54",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 253,
+      "latency_s": 3.034,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/55",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp5j2iai2i.py\", line 52, in <module>\n    check(fib)\n  File \"/tmp/tmp5j2iai2i.py\", line 50, in check\n    assertion(candidate(*inp), exp, 0)\n            ",
+      "completion_tokens": 140,
+      "latency_s": 1.698,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/56",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 164,
+      "latency_s": 1.992,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/57",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 158,
+      "latency_s": 1.912,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/58",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 146,
+      "latency_s": 1.784,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/59",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 203,
+      "latency_s": 2.476,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/60",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 136,
+      "latency_s": 1.691,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/61",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 161,
+      "latency_s": 1.971,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/62",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 286,
+      "latency_s": 3.4,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/63",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 418,
+      "latency_s": 4.986,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/64",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 230,
+      "latency_s": 2.744,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/65",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2047,
+      "latency_s": 23.924,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/66",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 251,
+      "latency_s": 2.98,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/67",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 277,
+      "latency_s": 3.274,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/68",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 422,
+      "latency_s": 5.006,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/69",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 313,
+      "latency_s": 3.691,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/70",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 244,
+      "latency_s": 2.861,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/71",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 284,
+      "latency_s": 3.33,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/72",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 269,
+      "latency_s": 3.158,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/73",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 319,
+      "latency_s": 3.773,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/74",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 258,
+      "latency_s": 3.014,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/75",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 288,
+      "latency_s": 3.399,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/76",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpzowoidsz.py\", line 45, in <module>\n    check(is_simple_power)\n  File \"/tmp/tmpzowoidsz.py\", line 43, in check\n    assertion(candidate(*inp), exp, 0)\n",
+      "completion_tokens": 475,
+      "latency_s": 5.579,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/77",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 268,
+      "latency_s": 3.167,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/78",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 377,
+      "latency_s": 4.452,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/79",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 172,
+      "latency_s": 2.024,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/80",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 231,
+      "latency_s": 2.805,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/81",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 977,
+      "latency_s": 11.529,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/82",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 191,
+      "latency_s": 2.348,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/83",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 684,
+      "latency_s": 8.156,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/84",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 385,
+      "latency_s": 4.554,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/85",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 135,
+      "latency_s": 1.628,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/86",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 384,
+      "latency_s": 4.544,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/87",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 450,
+      "latency_s": 5.391,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/88",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 371,
+      "latency_s": 4.36,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/89",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 397,
+      "latency_s": 4.717,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/90",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 175,
+      "latency_s": 2.069,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/91",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp2ty6wtxa.py\", line 42, in <module>\n    check(is_bored)\n  File \"/tmp/tmp2ty6wtxa.py\", line 40, in check\n    assertion(candidate(*inp), exp, 0)\n  File ",
+      "completion_tokens": 550,
+      "latency_s": 6.547,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/92",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 589,
+      "latency_s": 6.999,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/93",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpkrobvfba.py\", line 49, in <module>\n    check(encode)\n  File \"/tmp/tmpkrobvfba.py\", line 47, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"/",
+      "completion_tokens": 880,
+      "latency_s": 10.307,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/94",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1411,
+      "latency_s": 16.466,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/95",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 503,
+      "latency_s": 5.983,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/96",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 325,
+      "latency_s": 3.887,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/97",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 230,
+      "latency_s": 2.663,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/98",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 238,
+      "latency_s": 2.757,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/99",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2407,
+      "latency_s": 25.721,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/100",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 191,
+      "latency_s": 2.285,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/101",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 159,
+      "latency_s": 1.927,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/102",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 219,
+      "latency_s": 2.699,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/103",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 812,
+      "latency_s": 9.556,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/104",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 168,
+      "latency_s": 2.074,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/105",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp9ruapfwm.py\", line 70, in <module>\n    check(by_length)\n  File \"/tmp/tmp9ruapfwm.py\", line 68, in check\n    assertion(candidate(*inp), exp, 0)\n  File",
+      "completion_tokens": 1617,
+      "latency_s": 18.764,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/106",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 370,
+      "latency_s": 4.391,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/107",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 335,
+      "latency_s": 3.982,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/108",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 440,
+      "latency_s": 5.166,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/109",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 535,
+      "latency_s": 6.231,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/110",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 349,
+      "latency_s": 4.098,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/111",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 235,
+      "latency_s": 2.781,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/112",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 202,
+      "latency_s": 2.394,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/113",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 530,
+      "latency_s": 6.189,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/114",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 199,
+      "latency_s": 2.361,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/115",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 396,
+      "latency_s": 4.596,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/116",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp93ih0ir_.py\", line 41, in <module>\n    check(sort_array)\n  File \"/tmp/tmp93ih0ir_.py\", line 39, in check\n    assertion(candidate(*inp), exp, 0)\n  Fil",
+      "completion_tokens": 1459,
+      "latency_s": 16.789,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/117",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 285,
+      "latency_s": 3.297,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/118",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1814,
+      "latency_s": 19.527,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/119",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 399,
+      "latency_s": 4.663,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/120",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmps4xof8xj.py\", line 65, in <module>\n    check(maximum)\n  File \"/tmp/tmps4xof8xj.py\", line 63, in check\n    assertion(candidate(*inp), exp, 0)\n  File \"",
+      "completion_tokens": 293,
+      "latency_s": 3.447,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/121",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 312,
+      "latency_s": 3.646,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/122",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 223,
+      "latency_s": 2.581,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/123",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 337,
+      "latency_s": 3.935,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/124",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp990yw093.py\", line 62, in <module>\n    check(valid_date)\n  File \"/tmp/tmp990yw093.py\", line 60, in check\n    assertion(candidate(*inp), exp, 0)\n  Fil",
+      "completion_tokens": 921,
+      "latency_s": 10.635,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/125",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2191,
+      "latency_s": 20.834,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/126",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 361,
+      "latency_s": 4.213,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/127",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 727,
+      "latency_s": 8.409,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/128",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2016,
+      "latency_s": 19.226,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/129",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1100,
+      "latency_s": 12.64,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/130",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 776,
+      "latency_s": 8.991,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/131",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 172,
+      "latency_s": 2.031,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/132",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmphbrvc1tu.py\", line 45, in <module>\n    check(is_nested)\n  File \"/tmp/tmphbrvc1tu.py\", line 43, in check\n    assertion(candidate(*inp), exp, 0)\n  File",
+      "completion_tokens": 1095,
+      "latency_s": 12.497,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/133",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 337,
+      "latency_s": 3.935,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/134",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 502,
+      "latency_s": 5.779,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/135",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 242,
+      "latency_s": 2.788,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/136",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 226,
+      "latency_s": 2.608,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/137",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 357,
+      "latency_s": 4.145,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/138",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 618,
+      "latency_s": 7.133,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/139",
+      "passed": false,
+      "rc": -9,
+      "err": "TIMEOUT",
+      "completion_tokens": 213,
+      "latency_s": 2.522,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/140",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 488,
+      "latency_s": 5.618,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/141",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 2228,
+      "latency_s": 17.984,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/142",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 436,
+      "latency_s": 5.056,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/143",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 282,
+      "latency_s": 3.259,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/144",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 266,
+      "latency_s": 3.074,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/145",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmpdypc99vq.py\", line 39, in <module>\n    check(order_by_points)\n  File \"/tmp/tmpdypc99vq.py\", line 37, in check\n    assertion(candidate(*inp), exp, 0)\n",
+      "completion_tokens": 3072,
+      "latency_s": 19.992,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/146",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 507,
+      "latency_s": 5.788,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/147",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 856,
+      "latency_s": 9.03,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/148",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 1491,
+      "latency_s": 12.633,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/149",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 237,
+      "latency_s": 2.768,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/150",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 185,
+      "latency_s": 2.166,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/151",
+      "passed": false,
+      "rc": 1,
+      "err": "Traceback (most recent call last):\n  File \"/tmp/tmp0qhxq0ue.py\", line 43, in <module>\n    check(double_the_difference)\n  File \"/tmp/tmp0qhxq0ue.py\", line 41, in check\n    assertion(candidate(*inp), ex",
+      "completion_tokens": 541,
+      "latency_s": 5.855,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/152",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 261,
+      "latency_s": 3.029,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/153",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 403,
+      "latency_s": 4.574,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/154",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 453,
+      "latency_s": 4.946,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/155",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 152,
+      "latency_s": 1.755,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/156",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 334,
+      "latency_s": 3.791,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/157",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 237,
+      "latency_s": 2.725,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/158",
+      "passed": false,
+      "rc": 1,
+      "err": "  File \"/tmp/tmp8fw3_9rr.py\", line 13\n    def max_sub_array_of_size_k(k, arr)\n                                       ^\nSyntaxError: expected ':'\n",
+      "completion_tokens": 842,
+      "latency_s": 7.461,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/159",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 356,
+      "latency_s": 3.784,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/160",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 280,
+      "latency_s": 2.997,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/161",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 160,
+      "latency_s": 1.831,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/162",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 125,
+      "latency_s": 1.438,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "HumanEval/163",
+      "passed": true,
+      "rc": 0,
+      "err": "",
+      "completion_tokens": 399,
+      "latency_s": 3.692,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

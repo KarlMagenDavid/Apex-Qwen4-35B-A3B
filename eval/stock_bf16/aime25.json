@@ -1,0 +1,317 @@
+{
+  "metrics": {
+    "passed": 15,
+    "total": 30,
+    "pct": 50.0,
+    "loops": 0,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 860.6,
+    "elapsed_s": 729.1,
+    "dataset": {
+      "name": "math-ai/aime25",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "id": "0",
+      "passed": true,
+      "pred": "70",
+      "gold": "70",
+      "completion_tokens": 621,
+      "latency_s": 48.572,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "1",
+      "passed": false,
+      "pred": "",
+      "gold": "588",
+      "completion_tokens": 0,
+      "latency_s": 727.056,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "2",
+      "passed": true,
+      "pred": "16",
+      "gold": "16",
+      "completion_tokens": 783,
+      "latency_s": 59.801,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3",
+      "passed": true,
+      "pred": "117",
+      "gold": "117",
+      "completion_tokens": 1218,
+      "latency_s": 89.634,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "4",
+      "passed": false,
+      "pred": "",
+      "gold": "279",
+      "completion_tokens": 0,
+      "latency_s": 727.086,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "5",
+      "passed": true,
+      "pred": "504",
+      "gold": "504",
+      "completion_tokens": 1009,
+      "latency_s": 74.444,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "6",
+      "passed": true,
+      "pred": "821",
+      "gold": "821",
+      "completion_tokens": 2003,
+      "latency_s": 645.81,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "7",
+      "passed": true,
+      "pred": "77",
+      "gold": "77",
+      "completion_tokens": 3230,
+      "latency_s": 238.051,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "8",
+      "passed": false,
+      "pred": "",
+      "gold": "62",
+      "completion_tokens": 0,
+      "latency_s": 727.024,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "9",
+      "passed": false,
+      "pred": "",
+      "gold": "81",
+      "completion_tokens": 0,
+      "latency_s": 726.996,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "10",
+      "passed": false,
+      "pred": "",
+      "gold": "259",
+      "completion_tokens": 0,
+      "latency_s": 727.089,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "11",
+      "passed": false,
+      "pred": "",
+      "gold": "510",
+      "completion_tokens": 0,
+      "latency_s": 727.084,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "12",
+      "passed": false,
+      "pred": "",
+      "gold": "204",
+      "completion_tokens": 0,
+      "latency_s": 727.053,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "13",
+      "passed": false,
+      "pred": "",
+      "gold": "60",
+      "completion_tokens": 0,
+      "latency_s": 726.995,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "14",
+      "passed": false,
+      "pred": "",
+      "gold": "735",
+      "completion_tokens": 0,
+      "latency_s": 727.008,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "15",
+      "passed": true,
+      "pred": "468",
+      "gold": "468",
+      "completion_tokens": 1000,
+      "latency_s": 73.853,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "16",
+      "passed": true,
+      "pred": "49",
+      "gold": "49",
+      "completion_tokens": 805,
+      "latency_s": 61.205,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "17",
+      "passed": false,
+      "pred": "",
+      "gold": "82",
+      "completion_tokens": 0,
+      "latency_s": 727.08,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "18",
+      "passed": true,
+      "pred": "106",
+      "gold": "106",
+      "completion_tokens": 2708,
+      "latency_s": 435.361,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "19",
+      "passed": false,
+      "pred": "",
+      "gold": "336",
+      "completion_tokens": 0,
+      "latency_s": 727.024,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "20",
+      "passed": true,
+      "pred": "293",
+      "gold": "293",
+      "completion_tokens": 1840,
+      "latency_s": 130.914,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "21",
+      "passed": true,
+      "pred": "237",
+      "gold": "237",
+      "completion_tokens": 1113,
+      "latency_s": 81.352,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "22",
+      "passed": false,
+      "pred": "",
+      "gold": "610",
+      "completion_tokens": 0,
+      "latency_s": 727.041,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "23",
+      "passed": true,
+      "pred": "149",
+      "gold": "149",
+      "completion_tokens": 2310,
+      "latency_s": 165.083,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "24",
+      "passed": true,
+      "pred": "907",
+      "gold": "907",
+      "completion_tokens": 2082,
+      "latency_s": 147.494,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "25",
+      "passed": true,
+      "pred": "113",
+      "gold": "113",
+      "completion_tokens": 2311,
+      "latency_s": 165.166,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "26",
+      "passed": true,
+      "pred": "19",
+      "gold": "19",
+      "completion_tokens": 2785,
+      "latency_s": 203.717,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "27",
+      "passed": false,
+      "pred": "",
+      "gold": "248",
+      "completion_tokens": 0,
+      "latency_s": 727.006,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "28",
+      "passed": false,
+      "pred": "",
+      "gold": "104",
+      "completion_tokens": 0,
+      "latency_s": 727.074,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "29",
+      "passed": false,
+      "pred": "",
+      "gold": "240",
+      "completion_tokens": 0,
+      "latency_s": 727.076,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

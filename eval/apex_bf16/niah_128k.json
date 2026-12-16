@@ -1,0 +1,167 @@
+{
+  "metrics": {
+    "passed": 15,
+    "total": 15,
+    "pct": 100.0,
+    "loops": 0,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 55.7,
+    "elapsed_s": 16.1,
+    "dataset": {
+      "name": "synthetic_niah_32k_64k_128k",
+      "seed": 42
+    }
+  },
+  "results": [
+    {
+      "ctx": 32000,
+      "depth": 0.05,
+      "passed": true,
+      "prompt_tokens": 28090,
+      "completion_tokens": 115,
+      "latency_s": 6.653,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 32000,
+      "depth": 0.25,
+      "passed": true,
+      "prompt_tokens": 28090,
+      "completion_tokens": 33,
+      "latency_s": 2.689,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 32000,
+      "depth": 0.5,
+      "passed": true,
+      "prompt_tokens": 28090,
+      "completion_tokens": 33,
+      "latency_s": 2.722,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 32000,
+      "depth": 0.75,
+      "passed": true,
+      "prompt_tokens": 28090,
+      "completion_tokens": 29,
+      "latency_s": 2.345,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 32000,
+      "depth": 0.95,
+      "passed": true,
+      "prompt_tokens": 28090,
+      "completion_tokens": 33,
+      "latency_s": 2.593,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 64000,
+      "depth": 0.05,
+      "passed": true,
+      "prompt_tokens": 56083,
+      "completion_tokens": 84,
+      "latency_s": 6.108,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 64000,
+      "depth": 0.25,
+      "passed": true,
+      "prompt_tokens": 56083,
+      "completion_tokens": 29,
+      "latency_s": 3.031,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 64000,
+      "depth": 0.5,
+      "passed": true,
+      "prompt_tokens": 56083,
+      "completion_tokens": 33,
+      "latency_s": 1.604,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 64000,
+      "depth": 0.75,
+      "passed": true,
+      "prompt_tokens": 56083,
+      "completion_tokens": 113,
+      "latency_s": 10.003,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 64000,
+      "depth": 0.95,
+      "passed": true,
+      "prompt_tokens": 56083,
+      "completion_tokens": 33,
+      "latency_s": 4.924,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 128000,
+      "depth": 0.05,
+      "passed": true,
+      "prompt_tokens": 112090,
+      "completion_tokens": 33,
+      "latency_s": 5.659,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 128000,
+      "depth": 0.25,
+      "passed": true,
+      "prompt_tokens": 112090,
+      "completion_tokens": 28,
+      "latency_s": 4.574,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 128000,
+      "depth": 0.5,
+      "passed": true,
+      "prompt_tokens": 112090,
+      "completion_tokens": 28,
+      "latency_s": 4.254,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 128000,
+      "depth": 0.75,
+      "passed": true,
+      "prompt_tokens": 112090,
+      "completion_tokens": 115,
+      "latency_s": 3.8,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "ctx": 128000,
+      "depth": 0.95,
+      "passed": true,
+      "prompt_tokens": 112090,
+      "completion_tokens": 97,
+      "latency_s": 2.699,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

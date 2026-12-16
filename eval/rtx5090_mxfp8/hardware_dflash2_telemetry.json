@@ -1,0 +1,129 @@
+{
+  "model": "Apex-Qwen4-35B-A3B-MXFP8.basalt",
+  "model_path": "D:\\AI_work\\models\\apex-qwen4-35b\\basalt\\Apex-Qwen4-35B-A3B-MXFP8.basalt",
+  "port": 8096,
+  "ctx_size": 262144,
+  "parallel_slots": 2,
+  "avg_decode_tok_s": 426.0,
+  "peak_decode_tok_s": 549.5,
+  "gpu_telemetry": "NVIDIA GeForce RTX 5090, 31375 MiB, 32607 MiB, 59.59, 347.52 W",
+  "ddr5_ram": "63.4 / 125.6 GiB",
+  "runs": [
+    {
+      "name": "coding_dp",
+      "effort": "off",
+      "completion_tokens": 900,
+      "latency_s": 1.96,
+      "tok_s": 459.1,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 47,
+        "prompt_ms": 111.2,
+        "prompt_per_token_ms": 2.366,
+        "prompt_per_second": 422.7,
+        "predicted_n": 900,
+        "predicted_ms": 1833.3,
+        "predicted_per_token_ms": 2.037,
+        "predicted_per_second": 490.9,
+        "decode_windows": 230,
+        "decode_window_tokens": 900,
+        "draft_n": 844,
+        "draft_n_accepted": 671
+      }
+    },
+    {
+      "name": "systems_arch",
+      "effort": "off",
+      "completion_tokens": 900,
+      "latency_s": 2.703,
+      "tok_s": 333.0,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 52,
+        "prompt_ms": 59.4,
+        "prompt_per_token_ms": 1.142,
+        "prompt_per_second": 875.4,
+        "predicted_n": 900,
+        "predicted_ms": 2619.2,
+        "predicted_per_token_ms": 2.91,
+        "predicted_per_second": 343.6,
+        "decode_windows": 413,
+        "decode_window_tokens": 900,
+        "draft_n": 759,
+        "draft_n_accepted": 488
+      }
+    },
+    {
+      "name": "math_high",
+      "effort": "high",
+      "completion_tokens": 1200,
+      "latency_s": 2.184,
+      "tok_s": 549.5,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 69,
+        "prompt_ms": 75.2,
+        "prompt_per_token_ms": 1.09,
+        "prompt_per_second": 917.6,
+        "predicted_n": 1200,
+        "predicted_ms": 2076.5,
+        "predicted_per_token_ms": 1.754,
+        "predicted_per_second": 570.2,
+        "decode_windows": 276,
+        "decode_window_tokens": 1184,
+        "draft_n": 518,
+        "draft_n_accepted": 401
+      }
+    },
+    {
+      "name": "json_tools",
+      "effort": "off",
+      "completion_tokens": 900,
+      "latency_s": 1.877,
+      "tok_s": 479.6,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 84.0,
+        "prompt_per_token_ms": 1.474,
+        "prompt_per_second": 678.6,
+        "predicted_n": 900,
+        "predicted_ms": 1784.2,
+        "predicted_per_token_ms": 1.982,
+        "predicted_per_second": 504.4,
+        "decode_windows": 240,
+        "decode_window_tokens": 900,
+        "draft_n": 861,
+        "draft_n_accepted": 665
+      }
+    },
+    {
+      "name": "prose_long",
+      "effort": "off",
+      "completion_tokens": 900,
+      "latency_s": 2.912,
+      "tok_s": 309.0,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 70.4,
+        "prompt_per_token_ms": 1.235,
+        "prompt_per_second": 809.7,
+        "predicted_n": 900,
+        "predicted_ms": 2833.5,
+        "predicted_per_token_ms": 3.148,
+        "predicted_per_second": 317.6,
+        "decode_windows": 454,
+        "decode_window_tokens": 900,
+        "draft_n": 720,
+        "draft_n_accepted": 448
+      }
+    }
+  ],
+  "basalt_log_highlights": [
+    "[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe",
+    "[server] apex-qwen4-35b  ctx=262144 resident-budget=48GiB max-running=2 spec=8 temp=1.0 top_p=0.95 top_k=20 vision=gpu0",
+    "[server] ram      floor 6.5 GiB (0.0 file cache) of 96.4 GiB free, 0.0 GiB experts on SSD, RAM copy target 5.0 GiB"
+  ],
+  "utc": "2026-12-16T01:04:36Z"
+}

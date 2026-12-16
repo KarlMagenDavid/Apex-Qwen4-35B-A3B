@@ -1,0 +1,1286 @@
+﻿{
+  "model": "apex-qwen4-35b",
+  "reasoning": "high",
+  "humaneval": {
+    "pass": 75,
+    "total": 80,
+    "pct": 93.8,
+    "results": [
+      {
+        "id": "HumanEval/0",
+        "ok": true,
+        "sec": 3.19,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/1",
+        "ok": true,
+        "sec": 0.6,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/2",
+        "ok": true,
+        "sec": 2.03,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/3",
+        "ok": true,
+        "sec": 0.46,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/4",
+        "ok": true,
+        "sec": 0.37,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/5",
+        "ok": true,
+        "sec": 0.43,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/6",
+        "ok": true,
+        "sec": 2.96,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/7",
+        "ok": true,
+        "sec": 0.99,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/8",
+        "ok": true,
+        "sec": 0.41,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/9",
+        "ok": true,
+        "sec": 0.42,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/10",
+        "ok": true,
+        "sec": 1.15,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/11",
+        "ok": true,
+        "sec": 0.78,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/12",
+        "ok": true,
+        "sec": 2.39,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/13",
+        "ok": true,
+        "sec": 0.37,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/14",
+        "ok": true,
+        "sec": 0.25,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/15",
+        "ok": true,
+        "sec": 0.25,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/16",
+        "ok": true,
+        "sec": 0.28,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/17",
+        "ok": true,
+        "sec": 1.71,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/18",
+        "ok": true,
+        "sec": 0.54,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/19",
+        "ok": true,
+        "sec": 2.37,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/20",
+        "ok": true,
+        "sec": 1.2,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/21",
+        "ok": true,
+        "sec": 0.67,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/22",
+        "ok": true,
+        "sec": 2.61,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/23",
+        "ok": true,
+        "sec": 0.21,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/24",
+        "ok": true,
+        "sec": 5.67,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/25",
+        "ok": true,
+        "sec": 0.73,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/26",
+        "ok": true,
+        "sec": 0.44,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/27",
+        "ok": true,
+        "sec": 0.26,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/28",
+        "ok": true,
+        "sec": 0.78,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/29",
+        "ok": true,
+        "sec": 0.29,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/30",
+        "ok": true,
+        "sec": 0.4,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/31",
+        "ok": true,
+        "sec": 2.77,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/32",
+        "ok": false,
+        "sec": 3.24,
+        "err": "  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp1y4xmbu9\\sol.py\", line 69, in check\n    assert math.fabs(poly(coeffs, solution)) < 1e-4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      {
+        "id": "HumanEval/33",
+        "ok": true,
+        "sec": 4.26,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/34",
+        "ok": true,
+        "sec": 0.26,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/35",
+        "ok": true,
+        "sec": 0.35,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/36",
+        "ok": true,
+        "sec": 3.12,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/37",
+        "ok": true,
+        "sec": 2.44,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/38",
+        "ok": false,
+        "sec": 2.21,
+        "err": "a\\Local\\Temp\\tmpkwgreeva\\sol.py\", line 23, in check\n    encoded_str = encode_cyclic(str)\n                  ^^^^^^^^^^^^^\nNameError: name 'encode_cyclic' is not defined. Did you mean: 'decode_cyclic'?\n"
+      },
+      {
+        "id": "HumanEval/39",
+        "ok": true,
+        "sec": 1.81,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/40",
+        "ok": true,
+        "sec": 0.84,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/41",
+        "ok": true,
+        "sec": 0.99,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/42",
+        "ok": true,
+        "sec": 0.41,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/43",
+        "ok": true,
+        "sec": 2.81,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/44",
+        "ok": true,
+        "sec": 2.55,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/45",
+        "ok": true,
+        "sec": 0.35,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/46",
+        "ok": true,
+        "sec": 1.72,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/47",
+        "ok": true,
+        "sec": 2.77,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/48",
+        "ok": true,
+        "sec": 0.26,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/49",
+        "ok": true,
+        "sec": 2.03,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/50",
+        "ok": false,
+        "sec": 1.52,
+        "err": "pData\\Local\\Temp\\tmp17nvqo3r\\sol.py\", line 20, in check\n    encoded_str = encode_shift(str)\n                  ^^^^^^^^^^^^\nNameError: name 'encode_shift' is not defined. Did you mean: 'decode_shift'?\n"
+      },
+      {
+        "id": "HumanEval/51",
+        "ok": true,
+        "sec": 1.48,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/52",
+        "ok": true,
+        "sec": 0.29,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/53",
+        "ok": true,
+        "sec": 0.39,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/54",
+        "ok": true,
+        "sec": 0.79,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/55",
+        "ok": true,
+        "sec": 2.16,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/56",
+        "ok": true,
+        "sec": 1.52,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/57",
+        "ok": true,
+        "sec": 2.56,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/58",
+        "ok": true,
+        "sec": 0.33,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/59",
+        "ok": true,
+        "sec": 1.52,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/60",
+        "ok": true,
+        "sec": 0.32,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/61",
+        "ok": true,
+        "sec": 1.8,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/62",
+        "ok": false,
+        "sec": 1.26,
+        "err": "e 28, in <module>\n    check(derivative)\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpgb3g0a7l\\sol.py\", line 24, in check\n    assert candidate([1]) == []\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      {
+        "id": "HumanEval/63",
+        "ok": true,
+        "sec": 0.82,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/64",
+        "ok": true,
+        "sec": 1.24,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/65",
+        "ok": true,
+        "sec": 1.14,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/66",
+        "ok": true,
+        "sec": 1.83,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/67",
+        "ok": true,
+        "sec": 0.66,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/68",
+        "ok": true,
+        "sec": 0.89,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/69",
+        "ok": true,
+        "sec": 0.66,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/70",
+        "ok": true,
+        "sec": 0.64,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/71",
+        "ok": true,
+        "sec": 1.87,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/72",
+        "ok": true,
+        "sec": 1.05,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/73",
+        "ok": true,
+        "sec": 0.82,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/74",
+        "ok": true,
+        "sec": 1.92,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/75",
+        "ok": true,
+        "sec": 1.07,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/76",
+        "ok": true,
+        "sec": 1.96,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/77",
+        "ok": false,
+        "sec": 1.79,
+        "err": "Data\\Local\\Temp\\tmp7bsiek0v\\sol.py\", line 28, in check\n    assert candidate(1) == True, \"First test error: \" + str(candidate(1))\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: First test error: None\n"
+      },
+      {
+        "id": "HumanEval/78",
+        "ok": true,
+        "sec": 2.32,
+        "err": ""
+      },
+      {
+        "id": "HumanEval/79",
+        "ok": true,
+        "sec": 0.62,
+        "err": ""
+      }
+    ]
+  },
+  "mbpp": {
+    "pass": 48,
+    "total": 60,
+    "pct": 80.0,
+    "results": [
+      {
+        "id": "mbpp_11",
+        "ok": true,
+        "sec": 1.49,
+        "err": ""
+      },
+      {
+        "id": "mbpp_12",
+        "ok": true,
+        "sec": 1.4,
+        "err": ""
+      },
+      {
+        "id": "mbpp_14",
+        "ok": false,
+        "sec": 2.07,
+        "err": "  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp1fn1zmwh\\sol.py\", line 1\n    All tests passed!\n        ^^^^^\nSyntaxError: invalid syntax\n"
+      },
+      {
+        "id": "mbpp_16",
+        "ok": true,
+        "sec": 1.54,
+        "err": ""
+      },
+      {
+        "id": "mbpp_17",
+        "ok": true,
+        "sec": 0.28,
+        "err": ""
+      },
+      {
+        "id": "mbpp_18",
+        "ok": true,
+        "sec": 1.78,
+        "err": ""
+      },
+      {
+        "id": "mbpp_19",
+        "ok": false,
+        "sec": 0.79,
+        "err": ":\\Users\\unrea\\AppData\\Local\\Temp\\tmpc1p4qhh9\\sol.py\", line 1, in <module>\n    assert test_duplicate([1, 2, 3, 4, 5]) == False\n           ^^^^^^^^^^^^^^\nNameError: name 'test_duplicate' is not defined\n"
+      },
+      {
+        "id": "mbpp_20",
+        "ok": true,
+        "sec": 1.56,
+        "err": ""
+      },
+      {
+        "id": "mbpp_56",
+        "ok": false,
+        "sec": 1.36,
+        "err": "eback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpoglcrxjg\\sol.py\", line 1, in <module>\n    assert check(70) == False\n           ^^^^^\nNameError: name 'check' is not defined\n"
+      },
+      {
+        "id": "mbpp_57",
+        "ok": true,
+        "sec": 0.6,
+        "err": ""
+      },
+      {
+        "id": "mbpp_58",
+        "ok": true,
+        "sec": 0.44,
+        "err": ""
+      },
+      {
+        "id": "mbpp_59",
+        "ok": true,
+        "sec": 1.11,
+        "err": ""
+      },
+      {
+        "id": "mbpp_61",
+        "ok": false,
+        "sec": 1.31,
+        "err": "nt call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmptrtimbe4\\sol.py\", line 20, in <module>\n    assert count_Substrings('112112') == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      {
+        "id": "mbpp_62",
+        "ok": true,
+        "sec": 0.4,
+        "err": ""
+      },
+      {
+        "id": "mbpp_63",
+        "ok": true,
+        "sec": 2.39,
+        "err": ""
+      },
+      {
+        "id": "mbpp_64",
+        "ok": true,
+        "sec": 0.58,
+        "err": ""
+      },
+      {
+        "id": "mbpp_65",
+        "ok": true,
+        "sec": 0.53,
+        "err": ""
+      },
+      {
+        "id": "mbpp_66",
+        "ok": true,
+        "sec": 0.39,
+        "err": ""
+      },
+      {
+        "id": "mbpp_67",
+        "ok": true,
+        "sec": 16.22,
+        "err": ""
+      },
+      {
+        "id": "mbpp_68",
+        "ok": true,
+        "sec": 0.51,
+        "err": ""
+      },
+      {
+        "id": "mbpp_69",
+        "ok": false,
+        "sec": 1.74,
+        "err": "cal\\Temp\\tmpcuwlqwzw\\sol.py\", line 1, in <module>\n    assert is_sublist([2, 4, 3, 5, 7], [3, 7]) == False   # 3 and 7 aren't adjacent\n           ^^^^^^^^^^\nNameError: name 'is_sublist' is not defined\n"
+      },
+      {
+        "id": "mbpp_70",
+        "ok": true,
+        "sec": 0.48,
+        "err": ""
+      },
+      {
+        "id": "mbpp_71",
+        "ok": true,
+        "sec": 4.65,
+        "err": ""
+      },
+      {
+        "id": "mbpp_72",
+        "ok": true,
+        "sec": 1.88,
+        "err": ""
+      },
+      {
+        "id": "mbpp_74",
+        "ok": true,
+        "sec": 1.89,
+        "err": ""
+      },
+      {
+        "id": "mbpp_75",
+        "ok": true,
+        "sec": 0.59,
+        "err": ""
+      },
+      {
+        "id": "mbpp_77",
+        "ok": true,
+        "sec": 0.94,
+        "err": ""
+      },
+      {
+        "id": "mbpp_79",
+        "ok": true,
+        "sec": 0.42,
+        "err": ""
+      },
+      {
+        "id": "mbpp_80",
+        "ok": true,
+        "sec": 0.95,
+        "err": ""
+      },
+      {
+        "id": "mbpp_82",
+        "ok": true,
+        "sec": 0.55,
+        "err": ""
+      },
+      {
+        "id": "mbpp_83",
+        "ok": true,
+        "sec": 3.18,
+        "err": ""
+      },
+      {
+        "id": "mbpp_84",
+        "ok": false,
+        "sec": 2.72,
+        "err": "n <module>\n    assert [sequence(i) for i in range(1, 13)] == [1, 1, 2, 2, 3, 4, 4, 4, 5, 6, 6, 6]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      {
+        "id": "mbpp_85",
+        "ok": true,
+        "sec": 1.33,
+        "err": ""
+      },
+      {
+        "id": "mbpp_86",
+        "ok": true,
+        "sec": 1.17,
+        "err": ""
+      },
+      {
+        "id": "mbpp_87",
+        "ok": false,
+        "sec": 2.91,
+        "err": "sol.py\", line 1, in <module>\n    assert merge_dictionaries_three({\"R\": \"Red\", \"B\": \"Black\", \"P\": \"Pink\"},\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'merge_dictionaries_three' is not defined\n"
+      },
+      {
+        "id": "mbpp_88",
+        "ok": false,
+        "sec": 0.73,
+        "err": "h\\sol.py\", line 1, in <module>\n    assert freq_count([10,10,10,10,20,20,20,20,40,40,50,50,30]) == {10: 4, 20: 4, 40: 2, 50: 2, 30: 1}\n           ^^^^^^^^^^\nNameError: name 'freq_count' is not defined\n"
+      },
+      {
+        "id": "mbpp_89",
+        "ok": true,
+        "sec": 1.05,
+        "err": ""
+      },
+      {
+        "id": "mbpp_90",
+        "ok": true,
+        "sec": 0.33,
+        "err": ""
+      },
+      {
+        "id": "mbpp_91",
+        "ok": true,
+        "sec": 0.63,
+        "err": ""
+      },
+      {
+        "id": "mbpp_92",
+        "ok": true,
+        "sec": 13.73,
+        "err": ""
+      },
+      {
+        "id": "mbpp_93",
+        "ok": true,
+        "sec": 0.62,
+        "err": ""
+      },
+      {
+        "id": "mbpp_94",
+        "ok": true,
+        "sec": 0.24,
+        "err": ""
+      },
+      {
+        "id": "mbpp_95",
+        "ok": true,
+        "sec": 0.45,
+        "err": ""
+      },
+      {
+        "id": "mbpp_96",
+        "ok": true,
+        "sec": 0.84,
+        "err": ""
+      },
+      {
+        "id": "mbpp_97",
+        "ok": true,
+        "sec": 0.36,
+        "err": ""
+      },
+      {
+        "id": "mbpp_98",
+        "ok": true,
+        "sec": 1.51,
+        "err": ""
+      },
+      {
+        "id": "mbpp_99",
+        "ok": true,
+        "sec": 0.72,
+        "err": ""
+      },
+      {
+        "id": "mbpp_100",
+        "ok": true,
+        "sec": 5.57,
+        "err": ""
+      },
+      {
+        "id": "mbpp_101",
+        "ok": true,
+        "sec": 2.05,
+        "err": ""
+      },
+      {
+        "id": "mbpp_102",
+        "ok": true,
+        "sec": 1.08,
+        "err": ""
+      },
+      {
+        "id": "mbpp_103",
+        "ok": true,
+        "sec": 4.52,
+        "err": ""
+      },
+      {
+        "id": "mbpp_104",
+        "ok": true,
+        "sec": 0.82,
+        "err": ""
+      },
+      {
+        "id": "mbpp_105",
+        "ok": true,
+        "sec": 0.91,
+        "err": ""
+      },
+      {
+        "id": "mbpp_106",
+        "ok": true,
+        "sec": 0.56,
+        "err": ""
+      },
+      {
+        "id": "mbpp_108",
+        "ok": false,
+        "sec": 2.26,
+        "err": "  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmppuyrlw09\\sol.py\", line 1\n    > import heapq\n    ^\nSyntaxError: invalid syntax\n"
+      },
+      {
+        "id": "mbpp_109",
+        "ok": true,
+        "sec": 3.27,
+        "err": ""
+      },
+      {
+        "id": "mbpp_111",
+        "ok": true,
+        "sec": 2.55,
+        "err": ""
+      },
+      {
+        "id": "mbpp_113",
+        "ok": false,
+        "sec": 1.09,
+        "err": "\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpoc5xjjx4\\sol.py\", line 1, in <module>\n    assert check_integer(\"python\") == False\n           ^^^^^^^^^^^^^\nNameError: name 'check_integer' is not defined\n"
+      },
+      {
+        "id": "mbpp_115",
+        "ok": false,
+        "sec": 2.89,
+        "err": "call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp_1t668zd\\sol.py\", line 1, in <module>\n    assert empty_dit([{},{},{}]) == True\n           ^^^^^^^^^\nNameError: name 'empty_dit' is not defined\n"
+      },
+      {
+        "id": "mbpp_116",
+        "ok": false,
+        "sec": 0.93,
+        "err": "st):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpmrtvs4kt\\sol.py\", line 1, in <module>\n    assert tuple_to_int((1, 2, 3)) == 123\n           ^^^^^^^^^^^^\nNameError: name 'tuple_to_int' is not defined\n"
+      }
+    ]
+  },
+  "mmlu_pro": {
+    "pass": 51,
+    "total": 60,
+    "pct": 85.0,
+    "results": [
+      {
+        "id": "mmlupro_70",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 2.4
+      },
+      {
+        "id": "mmlupro_71",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 1.86
+      },
+      {
+        "id": "mmlupro_72",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 2.06
+      },
+      {
+        "id": "mmlupro_73",
+        "ok": false,
+        "pred": "H",
+        "gold": "C",
+        "sec": 1.36
+      },
+      {
+        "id": "mmlupro_74",
+        "ok": true,
+        "pred": "G",
+        "gold": "G",
+        "sec": 1.86
+      },
+      {
+        "id": "mmlupro_75",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 7.19
+      },
+      {
+        "id": "mmlupro_76",
+        "ok": true,
+        "pred": "D",
+        "gold": "D",
+        "sec": 0.93
+      },
+      {
+        "id": "mmlupro_77",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 0.89
+      },
+      {
+        "id": "mmlupro_78",
+        "ok": true,
+        "pred": "E",
+        "gold": "E",
+        "sec": 1.2
+      },
+      {
+        "id": "mmlupro_79",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 1.02
+      },
+      {
+        "id": "mmlupro_80",
+        "ok": true,
+        "pred": "E",
+        "gold": "E",
+        "sec": 0.57
+      },
+      {
+        "id": "mmlupro_81",
+        "ok": false,
+        "pred": "C",
+        "gold": "G",
+        "sec": 3.51
+      },
+      {
+        "id": "mmlupro_82",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 1.21
+      },
+      {
+        "id": "mmlupro_83",
+        "ok": false,
+        "pred": "B",
+        "gold": "D",
+        "sec": 3.93
+      },
+      {
+        "id": "mmlupro_84",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 2.89
+      },
+      {
+        "id": "mmlupro_85",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 1.5
+      },
+      {
+        "id": "mmlupro_86",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 8.13
+      },
+      {
+        "id": "mmlupro_87",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 1.76
+      },
+      {
+        "id": "mmlupro_88",
+        "ok": true,
+        "pred": "B",
+        "gold": "B",
+        "sec": 1.64
+      },
+      {
+        "id": "mmlupro_89",
+        "ok": true,
+        "pred": "D",
+        "gold": "D",
+        "sec": 0.62
+      },
+      {
+        "id": "mmlupro_90",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 1.81
+      },
+      {
+        "id": "mmlupro_91",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 0.58
+      },
+      {
+        "id": "mmlupro_92",
+        "ok": false,
+        "pred": "A",
+        "gold": "E",
+        "sec": 1.94
+      },
+      {
+        "id": "mmlupro_93",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 0.64
+      },
+      {
+        "id": "mmlupro_94",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 1.38
+      },
+      {
+        "id": "mmlupro_95",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 0.66
+      },
+      {
+        "id": "mmlupro_96",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 1.43
+      },
+      {
+        "id": "mmlupro_97",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 0.69
+      },
+      {
+        "id": "mmlupro_98",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 1.34
+      },
+      {
+        "id": "mmlupro_99",
+        "ok": true,
+        "pred": "C",
+        "gold": "C",
+        "sec": 0.76
+      },
+      {
+        "id": "mmlupro_100",
+        "ok": true,
+        "pred": "E",
+        "gold": "E",
+        "sec": 0.65
+      },
+      {
+        "id": "mmlupro_101",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 1.08
+      },
+      {
+        "id": "mmlupro_102",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 5.1
+      },
+      {
+        "id": "mmlupro_103",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 0.92
+      },
+      {
+        "id": "mmlupro_104",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 0.69
+      },
+      {
+        "id": "mmlupro_105",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 1.14
+      },
+      {
+        "id": "mmlupro_106",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 2.84
+      },
+      {
+        "id": "mmlupro_107",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 0.62
+      },
+      {
+        "id": "mmlupro_108",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 0.74
+      },
+      {
+        "id": "mmlupro_109",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 14.39
+      },
+      {
+        "id": "mmlupro_110",
+        "ok": true,
+        "pred": "G",
+        "gold": "G",
+        "sec": 1.65
+      },
+      {
+        "id": "mmlupro_111",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 0.84
+      },
+      {
+        "id": "mmlupro_112",
+        "ok": true,
+        "pred": "G",
+        "gold": "G",
+        "sec": 2.52
+      },
+      {
+        "id": "mmlupro_113",
+        "ok": false,
+        "pred": "G",
+        "gold": "A",
+        "sec": 9.41
+      },
+      {
+        "id": "mmlupro_114",
+        "ok": true,
+        "pred": "B",
+        "gold": "B",
+        "sec": 0.76
+      },
+      {
+        "id": "mmlupro_115",
+        "ok": false,
+        "pred": "F",
+        "gold": "J",
+        "sec": 2.84
+      },
+      {
+        "id": "mmlupro_116",
+        "ok": true,
+        "pred": "J",
+        "gold": "J",
+        "sec": 1.96
+      },
+      {
+        "id": "mmlupro_117",
+        "ok": true,
+        "pred": "I",
+        "gold": "I",
+        "sec": 0.45
+      },
+      {
+        "id": "mmlupro_118",
+        "ok": true,
+        "pred": "G",
+        "gold": "G",
+        "sec": 1.3
+      },
+      {
+        "id": "mmlupro_119",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 1.28
+      },
+      {
+        "id": "mmlupro_120",
+        "ok": true,
+        "pred": "H",
+        "gold": "H",
+        "sec": 0.87
+      },
+      {
+        "id": "mmlupro_121",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 7.19
+      },
+      {
+        "id": "mmlupro_122",
+        "ok": true,
+        "pred": "F",
+        "gold": "F",
+        "sec": 0.64
+      },
+      {
+        "id": "mmlupro_123",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 3.49
+      },
+      {
+        "id": "mmlupro_124",
+        "ok": true,
+        "pred": "A",
+        "gold": "A",
+        "sec": 0.95
+      },
+      {
+        "id": "mmlupro_125",
+        "ok": false,
+        "pred": "G",
+        "gold": "B",
+        "sec": 1.84
+      },
+      {
+        "id": "mmlupro_126",
+        "ok": true,
+        "pred": "D",
+        "gold": "D",
+        "sec": 2.09
+      },
+      {
+        "id": "mmlupro_127",
+        "ok": true,
+        "pred": "D",
+        "gold": "D",
+        "sec": 0.68
+      },
+      {
+        "id": "mmlupro_128",
+        "ok": false,
+        "pred": "A",
+        "gold": "J",
+        "sec": 13.49
+      },
+      {
+        "id": "mmlupro_129",
+        "ok": false,
+        "pred": "E",
+        "gold": "I",
+        "sec": 4.84
+      }
+    ]
+  },
+  "wall_s": 220.1
+}

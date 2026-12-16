@@ -1,0 +1,317 @@
+{
+  "metrics": {
+    "passed": 17,
+    "total": 30,
+    "pct": 56.67,
+    "loops": 0,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 4745.4,
+    "elapsed_s": 79.0,
+    "dataset": {
+      "name": "math-ai/aime25",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "id": "0",
+      "passed": true,
+      "pred": "70",
+      "gold": "70",
+      "completion_tokens": 543,
+      "latency_s": 5.47,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "1",
+      "passed": true,
+      "pred": "588",
+      "gold": "588",
+      "completion_tokens": 6733,
+      "latency_s": 61.931,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "2",
+      "passed": true,
+      "pred": "16",
+      "gold": "16",
+      "completion_tokens": 930,
+      "latency_s": 9.378,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3",
+      "passed": true,
+      "pred": "117",
+      "gold": "117",
+      "completion_tokens": 1053,
+      "latency_s": 10.633,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "4",
+      "passed": true,
+      "pred": "279",
+      "gold": "279",
+      "completion_tokens": 6259,
+      "latency_s": 57.977,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "5",
+      "passed": true,
+      "pred": "504",
+      "gold": "504",
+      "completion_tokens": 717,
+      "latency_s": 7.233,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "6",
+      "passed": false,
+      "pred": "331",
+      "gold": "821",
+      "completion_tokens": 3219,
+      "latency_s": 31.673,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "7",
+      "passed": true,
+      "pred": "77",
+      "gold": "77",
+      "completion_tokens": 1952,
+      "latency_s": 19.577,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "8",
+      "passed": false,
+      "pred": "But wait, the problem says y = (a - \u221a",
+      "gold": "62",
+      "completion_tokens": 8192,
+      "latency_s": 73.777,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "9",
+      "passed": false,
+      "pred": "Let's count directly. Row 1: partition [9] into three 3-sets: number of ways = 9!/(3",
+      "gold": "81",
+      "completion_tokens": 8192,
+      "latency_s": 73.779,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "10",
+      "passed": false,
+      "pred": "Hmm, let me reconsider: maybe I should double check the number of intersections. Actually, let me reconsider whether the graph in the Asymptote shows the parabola intersecting the sawtooth. The",
+      "gold": "259",
+      "completion_tokens": 8192,
+      "latency_s": 73.779,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "11",
+      "passed": true,
+      "pred": "510",
+      "gold": "510",
+      "completion_tokens": 5702,
+      "latency_s": 53.165,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "12",
+      "passed": false,
+      "pred": "",
+      "gold": "204",
+      "completion_tokens": 8192,
+      "latency_s": 73.776,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "13",
+      "passed": false,
+      "pred": "- D: (6-3.216666)=2.783334, sq=7.74695; (7-22.285714)=-1",
+      "gold": "60",
+      "completion_tokens": 8192,
+      "latency_s": 73.781,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "14",
+      "passed": false,
+      "pred": "Then $a = 3^k a'$, $b = 3^k b'$, $c = 3^k c'$ with $a',b',c'$ units. But careful: $a$ mod $3^6$ with $v(a) = k$ means $a = 3^k a'$ where $a'$ is a unit mod $3^{6-k}$",
+      "gold": "735",
+      "completion_tokens": 8192,
+      "latency_s": 73.777,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "15",
+      "passed": true,
+      "pred": "468",
+      "gold": "468",
+      "completion_tokens": 945,
+      "latency_s": 9.513,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "16",
+      "passed": true,
+      "pred": "49",
+      "gold": "49",
+      "completion_tokens": 839,
+      "latency_s": 8.439,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "17",
+      "passed": false,
+      "pred": "Actually hold on. I want to double check the N table values used",
+      "gold": "82",
+      "completion_tokens": 8192,
+      "latency_s": 73.771,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "18",
+      "passed": true,
+      "pred": "106",
+      "gold": "106",
+      "completion_tokens": 1180,
+      "latency_s": 11.883,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "19",
+      "passed": false,
+      "pred": "Actually, let's verify via the coordinate angles: F at 174\u00b0, G at 246\u00b0, difference 72\u00b0. \u2713 And chord length 0.587765 \u2248 2(0.5) sin 36\u00b0 = 0.587785",
+      "gold": "336",
+      "completion_tokens": 8192,
+      "latency_s": 73.769,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "20",
+      "passed": true,
+      "pred": "293",
+      "gold": "293",
+      "completion_tokens": 2194,
+      "latency_s": 21.905,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "21",
+      "passed": true,
+      "pred": "237",
+      "gold": "237",
+      "completion_tokens": 1693,
+      "latency_s": 17.011,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "22",
+      "passed": false,
+      "pred": "If r \u2264 4: r - 25 \u2208 [-25, -21], R - 25 = 10(q-3) + (r + 5), r + 5 \u2208 [5,9] \u2713. h(R-25) = (q-3) +",
+      "gold": "610",
+      "completion_tokens": 8192,
+      "latency_s": 73.77,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "23",
+      "passed": true,
+      "pred": "149",
+      "gold": "149",
+      "completion_tokens": 1688,
+      "latency_s": 16.96,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "24",
+      "passed": false,
+      "pred": "Oh I see, the gap representation: with z zeros, there are z+1 gaps, and the ones distributed among them: number of ways = C(k + z, z) = C(n, k)? Let's see: distributing k identical ones into z+1 gaps: C(k + z, z) = C(n, k)? k + z = n, so C(n, z) = C(n, k) \u2713. For n=7, k=4, z=3: C(4+3, 3) = C(7,3",
+      "gold": "907",
+      "completion_tokens": 8192,
+      "latency_s": 70.862,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "25",
+      "passed": true,
+      "pred": "113",
+      "gold": "113",
+      "completion_tokens": 1931,
+      "latency_s": 19.072,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "26",
+      "passed": true,
+      "pred": "19",
+      "gold": "19",
+      "completion_tokens": 2514,
+      "latency_s": 24.459,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "27",
+      "passed": false,
+      "pred": "Hmm wait, but the values are oscillating around 0.5, not converging to 0.5 quickly. Let's see: the even-indexed terms: 0.5709, 0.5698, 0.5687, 0.5687... hmm, x_2 = 0",
+      "gold": "248",
+      "completion_tokens": 8192,
+      "latency_s": 68.505,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "28",
+      "passed": true,
+      "pred": "104",
+      "gold": "104",
+      "completion_tokens": 3966,
+      "latency_s": 36.882,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "29",
+      "passed": false,
+      "pred": "Hmm, wait. Let me redo. For k=8: p = (-k^2 + 376k - 5120)/8 = (-64 +",
+      "gold": "240",
+      "completion_tokens": 8192,
+      "latency_s": 67.669,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "model": "apex-qwen4-35b",
+  "score_100": 100,
+  "wall_clock_s": 51.5,
+  "desktop_receipt": {
+    "approved_clicked": true,
+    "commit_clicked": true,
+    "typed_code": "APEX-CU-9050",
+    "code_matched": true,
+    "click_events": [
+      {
+        "btn": "approve",
+        "x": 360,
+        "y": 215,
+        "t": 1797384194.03
+      },
+      {
+        "btn": "commit",
+        "x": 360,
+        "y": 46,
+        "t": 1797384209.85
+      }
+    ],
+    "token": "CU-VERIFIED-5090"
+  },
+  "expected_sha256": "8e22804c25c6de802f71078e272c539ce98ff11d679fcb29216f25e403df8ce7",
+  "report_verified": true,
+  "telemetry": {
+    "session_id": "local-e63cf0f883e659c6feffa42fa4a09132e52cce86f6eb9808aa5b29723d4f8d6c",
+    "assistant_turns": 21,
+    "avg_think_tokens_per_turn": 205.2,
+    "raw_basalt_tok_s": 467.7,
+    "computer_use_calls": 11,
+    "tool_fail_or_retry": 1,
+    "tool_fail_rate_pct": 4.8,
+    "ctrl_p_misfires": 0,
+    "adhoc_pil_scripts": 0,
+    "patch_calls": 0,
+    "premature_stops": 0,
+    "tool_breakdown": {
+      "tool_describe": 1,
+      "tool_call": 11,
+      "vision_analyze": 6,
+      "terminal": 2,
+      "write_file": 1
+    },
+    "final_reply_preview": "All 4 steps completed autonomously and verified:\n\n1. **Screenshot + code read** \u2014 Located the \"AI90 Apex Desktop Control Panel\" window (python.exe, PID 50316) via screen capture and read the yellow verification code: **APEX-CU-9050** (confirmed by zoomed crop).\n\n2. **Step 1 clicked** \u2014 Injected a click on the emerald button at window coords (360, 255); re-capture confirmed the button changed to \"TELEMETRY APPROVED OK\" with status \"Telemetry Approved!\".\n\n3. **Step 2 + Step 3** \u2014 Clicked the white",
+    "computer_use_actions": [
+      "capture",
+      "list_windows",
+      "capture",
+      "click",
+      "capture",
+      "click",
+      "type",
+      "type",
+      "capture",
+      "click",
+      "capture"
+    ]
+  },
+  "exit_code": 0
+}

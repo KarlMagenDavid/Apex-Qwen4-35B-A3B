@@ -1,0 +1,21 @@
+{
+  "approved_clicked": true,
+  "commit_clicked": true,
+  "typed_code": "APEX-CU-9050",
+  "code_matched": true,
+  "click_events": [
+    {
+      "btn": "approve",
+      "x": 360,
+      "y": 215,
+      "t": 1797384194.03
+    },
+    {
+      "btn": "commit",
+      "x": 360,
+      "y": 46,
+      "t": 1797384209.85
+    }
+  ],
+  "token": "CU-VERIFIED-5090"
+}

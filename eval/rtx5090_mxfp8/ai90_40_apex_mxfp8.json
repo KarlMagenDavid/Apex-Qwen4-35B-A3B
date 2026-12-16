@@ -1,0 +1,392 @@
+﻿{
+  "model": "apex-qwen4-35b",
+  "reasoning": "high",
+  "pass": 31,
+  "total": 40,
+  "pct": 77.5,
+  "wall_s": 172.4,
+  "by_track": {
+    "terminal": {
+      "pass": 9,
+      "total": 10,
+      "pct": 90.0
+    },
+    "coding": {
+      "pass": 6,
+      "total": 10,
+      "pct": 60.0
+    },
+    "tools": {
+      "pass": 6,
+      "total": 10,
+      "pct": 60.0
+    },
+    "reasoning": {
+      "pass": 10,
+      "total": 10,
+      "pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "code_01",
+      "track": "coding",
+      "ok": true,
+      "sec": 23.82,
+      "note": "",
+      "tokens": 8734,
+      "reply_tail": "peek() != \")\":\n                raise ValueError(\"expected ')'\")\n            pos += 1\n            return val\n        raise ValueError(f\"unexpected token: {tok!r}\")\n\n    result = parse_expr()\n    if pos != len(tokens):\n        raise ValueError(\"unexpected trailing tokens\")\n    return float(result)\n```"
+    },
+    {
+      "id": "code_02",
+      "track": "coding",
+      "ok": true,
+      "sec": 9.9,
+      "note": "",
+      "tokens": 3651,
+      "reply_tail": "        if expire_at is not None and self._clock() >= expire_at:\n            del self._data[key]\n            return False\n        return True\n\n    def __repr__(self) -> str:  # pragma: no cover - debugging aid\n        return f\"{type(self).__name__}(capacity={self._capacity!r}, live={len(self)})\"\n```"
+    },
+    {
+      "id": "code_03",
+      "track": "coding",
+      "ok": true,
+      "sec": 8.53,
+      "note": "",
+      "tokens": 3244,
+      "reply_tail": "            # INF + w stays > INF -> harmless\n            if nd < nxt[v]:\n                nxt[v] = nd\n                changed = True\n        if not changed:                 # fixpoint reached: no further gain\n            break\n        dist = nxt\n\n    d = dist[dst]\n    return d if d < INF else -1\n```"
+    },
+    {
+      "id": "code_04",
+      "track": "coding",
+      "ok": false,
+      "sec": 24.95,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpowhm9qes\\sol.py\", line 117, in <module>\n    assert regex_match(\"aab\", \"c*a+b\") is True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+      "tokens": 8848,
+      "reply_tail": "         instr = ins[s]\n            if instr[0] == 'char':\n                c = instr[1]\n                if c == '.' or c == ch:\n                    nxt_states.add(instr[2])\n        if not nxt_states:\n            return False\n        current = closure(nxt_states)\n    return match_state in current\n```"
+    },
+    {
+      "id": "code_05",
+      "track": "coding",
+      "ok": false,
+      "sec": 27.37,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp_p5f4_mf\\sol.py\", line 249, in <module>\n    assert set(sol[i]) == set(range(1, 10))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+      "tokens": 9923,
+      "reply_tail": "ere\n            for d in range(9):\n                bit = 1 << d\n                if (rows[r] & bit) and (cols[c] & bit) and \\\n                   ((r // 3) * 3 + c // 3 and boxes[(r // 3) * 3 + c // 3] & bit):\n                    solution[r][c] = d + 1\n                    break\n    return solution\n```"
+    },
+    {
+      "id": "code_06",
+      "track": "coding",
+      "ok": true,
+      "sec": 22.24,
+      "note": "",
+      "tokens": 8371,
+      "reply_tail": "ee on purchase)\n        buy = free[idx] - price\n        if buy > holding:\n            holding = buy\n\n        # Option 2: sell today (share bought on an earlier day) -> pay fee\n        sell = prev_holding + price - fee\n\n        free[i + 1] = free[i] if free[i] > sell else sell\n\n    return free[n]\n```"
+    },
+    {
+      "id": "code_07",
+      "track": "coding",
+      "ok": false,
+      "sec": 25.88,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpdb_w3rsv\\sol.py\", line 208, in <module>\n    assert deserialize_tree(serialize_tree(tree)) == tree\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\U",
+      "tokens": 9591,
+      "reply_tail": "= {\"val\": \"0\", \"children\": []}, None\n    root = deep\n    for k in range(50000):\n        nxt = {\"val\": str(k), \"children\": []}\n        cur[\"children\"].append(nxt)\n        cur = nxt\n    assert deserialize_tree(serialize_tree(root)) == root\n\n    print(\"all round-trip tests passed\", file=sys.stderr)\n```"
+    },
+    {
+      "id": "code_08",
+      "track": "coding",
+      "ok": false,
+      "sec": 10.91,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp1h64py03\\sol.py\", line 84, in <module>\n    assert ap == [1,3], ap\n           ^^^^^^^^^^^\nAssertionError: []",
+      "tokens": 4347,
+      "reply_tail": "u]:\n                    bridges.append((pu, u) if pu < u else (u, pu))\n                elif low[u] >= disc[pu] and pu != start:\n                    articulation.add(pu)\n\n        if root_children > 1:\n            articulation.add(start)\n\n    bridges.sort()\n    return bridges, sorted(articulation)\n```"
+    },
+    {
+      "id": "code_09",
+      "track": "coding",
+      "ok": true,
+      "sec": 4.1,
+      "note": "",
+      "tokens": 1868,
+      "reply_tail": " Backtrack to recover the chosen jobs.\n    chosen: list[int] = []\n    k = n\n    while k > 0:\n        if take[k]:\n            i = order[k - 1]\n            chosen.append(i)\n            k = bisect_right(ends, jobs[i][0])\n        else:\n            k -= 1\n\n    chosen.sort()\n    return (dp[n], chosen)\n```"
+    },
+    {
+      "id": "code_10",
+      "track": "coding",
+      "ok": true,
+      "sec": 2.38,
+      "note": "",
+      "tokens": 1009,
+      "reply_tail": "       while dq and dq[0] <= cutoff:\n            dq.popleft()\n\n        if len(dq) < limit:\n            dq.append(timestamp)   # only ALLOWED requests consume quota\n            results.append(True)\n        else:\n            results.append(False)  # rejected -> nothing recorded\n\n    return results\n```"
+    },
+    {
+      "id": "reas_01",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 3.86,
+      "note": "got='501' exp=501",
+      "tokens": 1810,
+      "reply_tail": " = 167$\n- Odd multiples of 5: $200 - 100 = 100$\n- Odd multiples of 15: $66 - 33 = 33$\n- Total: $167 + 100 - 33 = 234$\n\n**Even $n$:** divisible by 2, so must avoid 3 and 5 (else 6 or 10 divides it).\n- $500 - 166 - 100 + 33 = 267$\n\n**Total:** $234 + 267 = 501$ \u2713\n\nBoth methods agree.\n\nFINAL_ANSWER: 501"
+    },
+    {
+      "id": "reas_02",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.17,
+      "note": "got='66000' exp=66000",
+      "tokens": 652,
+      "reply_tail": "{52{,}800}{0.80} = 66{,}000$$\n\n## Step 3: Verify\n\n- Gross profit = $66,000 \u2212 $52,800 = $13,200\n- Margin check: $13,200 \u00f7 $66,000 = **20.0%** \u2713\n\n(Note: a 20% *markup* would have given only $63,360 \u2014 a 16.67% margin \u2014 so the distinction matters here.)\n\n**Final bid price: $66,000**\n\nFINAL_ANSWER: 66000"
+    },
+    {
+      "id": "reas_03",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.36,
+      "note": "got='49' exp=49",
+      "tokens": 773,
+      "reply_tail": "4\\right)^{506} \\cdot 7^2 \\equiv 1^{506} \\cdot 49 \\equiv 49 \\pmod{100}$$\n\n**Cross-check with Euler's theorem:** $\\varphi(100) = 40$, and $2026 \\equiv 26 \\pmod{40}$, so $7^{2026} \\equiv 7^{26} = (7^4)^6 \\cdot 7^2 \\equiv 49 \\pmod{100}$. \u2713\n\nThe last two digits of $7^{2026}$ are **49**.\n\nFINAL_ANSWER: 49"
+    },
+    {
+      "id": "reas_04",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 2.79,
+      "note": "got='1/3' exp='1/3'",
+      "tokens": 1075,
+      "reply_tail": "\\frac{1}{2}$, and the terminating events are $p = \\frac{1}{12}$ and $q = \\frac{1}{6}$. Then:\n\n$$P(\\text{10 first}) = \\frac{p}{p+q} = \\frac{1/12}{1/4} = \\frac{1}{3}$$\n\nBoth the direct ratio and the series (properly normalized) give $\\frac{1}{3}$.\n\n## Answer\n\n$$\\boxed{\\frac{1}{3}}$$\n\nFINAL_ANSWER: 1/3"
+    },
+    {
+      "id": "reas_05",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 0.94,
+      "note": "got='3' exp=3",
+      "tokens": 550,
+      "reply_tail": " 102 sq ft\n\nNet wall area to paint = 576 \u2212 102 = **474 sq ft**\n\n## Step 3: Account for 2 coats\n\nTotal paint coverage needed = 474 \u00d7 2 = **948 sq ft**\n\n## Step 4: Convert to gallons\n\n948 \u00f7 350 = 2.708\u2026 gallons\n\nSince paint is sold only in whole gallons, round up:\n\n\u23082.708\u2309 = 3 gallons\n\nFINAL_ANSWER: 3"
+    },
+    {
+      "id": "reas_06",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.1,
+      "note": "got='150' exp=150",
+      "tokens": 548,
+      "reply_tail": "monatomic gas, $C_V = \\tfrac{3}{2}R$, and the work done by the gas is\n\n$$W = -\\Delta U = -nC_V(T_2 - T_1) = -(1)\\left(\\tfrac{3}{2}\\right)(8.314)(150-600) \\approx 5.61\\times10^3\\ \\text{J}$$\n\nwhich is positive, as expected for an expansion \u2014 consistent.\n\n**Final temperature: 150 K**\n\nFINAL_ANSWER: 150"
+    },
+    {
+      "id": "reas_07",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.92,
+      "note": "got='60' exp=60",
+      "tokens": 687,
+      "reply_tail": "{720}{6 \\cdot 2 \\cdot 1} = \\frac{720}{12} = 60$$\n\n**Check (alternative route):** Choose positions for the letters \u2014 pick 3 of 6 slots for A's: $\\binom{6}{3}=20$; then 2 of the remaining 3 slots for N's: $\\binom{3}{2}=3$; the last slot is B: $1$. Total $20 \\times 3 \\times 1 = 60$. \u2713\n\nFINAL_ANSWER: 60"
+    },
+    {
+      "id": "reas_08",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 0.87,
+      "note": "got='11' exp=11",
+      "tokens": 560,
+      "reply_tail": " 2$, so:\n\n| $n+1$ | $n$ | Check $\\dfrac{n^2+7}{n+1}$ |\n|---|---|---|\n| 2 | 1 | $\\frac{1+7}{2} = 4$ \u2713 |\n| 4 | 3 | $\\frac{9+7}{4} = 4$ \u2713 |\n| 8 | 7 | $\\frac{49+7}{8} = 7$ \u2713 |\n\n(The case $n+1 = 1$ gives $n = 0$, excluded since we need positive integers.)\n\n## Summing\n\n$$1 + 3 + 7 = 11$$\n\nFINAL_ANSWER: 11"
+    },
+    {
+      "id": "reas_09",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.09,
+      "note": "got='125' exp=125",
+      "tokens": 534,
+      "reply_tail": "*\n- Expected wait in queue: $W_q = \\dfrac{\\rho}{\\mu - \\lambda} = \\dfrac{0.6}{8} = 0.075\\text{ s} = 75$ ms\n- Expected service: $1/\\mu = 50$ ms\n- Total: $75 + 50 = 125$ ms \u2713\n\n(Equivalently, $L = \\rho/(1-\\rho) = 1.5$ in system, and by Little's Law $W = L/\\lambda = 1.5/12 = 0.125$ s.)\n\nFINAL_ANSWER: 125"
+    },
+    {
+      "id": "reas_10",
+      "track": "reasoning",
+      "ok": true,
+      "sec": 1.46,
+      "note": "got='1' exp=1",
+      "tokens": 675,
+      "reply_tail": "ntical \u2014 no information. If you pre-heat some and then turn everything off, the bulbs cool at similar rates and you can't reliably rank three temperatures by touch, so the mapping isn't guaranteed. Hence 0 is insufficient.\n\nTherefore the minimum number of bulbs left **on** is **1**.\n\nFINAL_ANSWER: 1"
+    },
+    {
+      "id": "term_01",
+      "track": "terminal",
+      "ok": true,
+      "sec": 23.46,
+      "note": "",
+      "tokens": 7810,
+      "reply_tail": "atest: dict[str, dict] = {}\n    for obj in found:\n        key = obj.get(\"id\")\n        if not isinstance(key, str) or key == \"\":\n            continue\n        if key not in latest:\n            order.append(key)\n        latest[key] = obj  # last occurrence wins\n    return [latest[k] for k in order]\n```"
+    },
+    {
+      "id": "term_02",
+      "track": "terminal",
+      "ok": false,
+      "sec": 11.75,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp9zkipb87\\sol.py\", line 99, in <module>\n    assert d[\"RAW\"] == r\"${HOST}\\nliteral\", d\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'HOST': 'localh",
+      "tokens": 4366,
+      "reply_tail": "ing: no escapes, no interpolation, trailing text dropped\n            env[key] = read_single_quoted(raw_value)\n        else:\n            # unquoted: strip inline comment (first '#'), trim, then interpolate\n            env[key] = interpolate(raw_value.split(\"#\", 1)[0].strip(), env)\n\n    return env\n```"
+    },
+    {
+      "id": "term_03",
+      "track": "terminal",
+      "ok": true,
+      "sec": 3.8,
+      "note": "",
+      "tokens": 1585,
+      "reply_tail": " # --- Anything left over is part of (or blocked by) a cycle. -------------\n    if len(order) != len(deps):\n        stuck = sorted(node for node in deps if indegree[node] > 0)\n        raise ValueError(\n            \"dependency cycle detected among: \" + \", \".join(stuck)\n        )\n\n    return order\n```"
+    },
+    {
+      "id": "term_04",
+      "track": "terminal",
+      "ok": true,
+      "sec": 28.11,
+      "note": "",
+      "tokens": 9110,
+      "reply_tail": "nd is not None:\n            if last_kind == \"-\":\n                new_ends_with_nl = False\n            else:\n                new_ends_with_nl = not marker_after\n\n    out.extend(orig_lines[pos:])\n\n    result = \"\\n\".join(out)\n    if out and new_ends_with_nl:\n        result += \"\\n\"\n    return result\n```"
+    },
+    {
+      "id": "term_05",
+      "track": "terminal",
+      "ok": true,
+      "sec": 4.26,
+      "note": "",
+      "tokens": 1722,
+      "reply_tail": ".setdefault(service, []).append((start_s, end_s))\n        everything.append((start_s, end_s))\n\n    result: dict[str, int] = {\n        service: total_seconds(intervals)\n        for service, intervals in per_service.items()\n    }\n    result[\"__ANY__\"] = total_seconds(everything)\n    return result\n\n```"
+    },
+    {
+      "id": "term_06",
+      "track": "terminal",
+      "ok": true,
+      "sec": 25.8,
+      "note": "",
+      "tokens": 8948,
+      "reply_tail": "     if anchored:\n                hit = rx.fullmatch(p) is not None\n            else:\n                hit = rx.fullmatch(p) is not None or rx.fullmatch(base) is not None\n            if hit:\n                ignored = not negate\n        if not ignored:\n            kept.append(path)\n    return kept\n```"
+    },
+    {
+      "id": "term_07",
+      "track": "terminal",
+      "ok": true,
+      "sec": 3.0,
+      "note": "",
+      "tokens": 1620,
+      "reply_tail": "' \"\n            \"ORDER BY cost DESC, id ASC LIMIT 1\"\n        ).fetchone()\n\n        return {\n            \"done_total\": round(float(done_total or 0.0), 2),\n            \"open_count\": int(open_count),\n            \"max_job\": max_row[0] if max_row else None,\n        }\n    finally:\n        conn.close()\n```"
+    },
+    {
+      "id": "term_08",
+      "track": "terminal",
+      "ok": true,
+      "sec": 14.98,
+      "note": "",
+      "tokens": 5621,
+      "reply_tail": "(minutes=1)\n                continue\n\n            results.append((cur.year, cur.month, cur.day, cur.hour, cur.minute))\n            cur += timedelta(minutes=1)\n    except (OverflowError, ValueError):\n        # Ran past the representable datetime range (year 9999).\n        pass\n\n    return results\n```"
+    },
+    {
+      "id": "term_09",
+      "track": "terminal",
+      "ok": true,
+      "sec": 27.46,
+      "note": "",
+      "tokens": 9576,
+      "reply_tail": "an the header\n        for i in range(len(headers), len(row)):\n            key, n = f\"column_{i + 1}\", 1\n            while key in record:\n                n += 1\n                key = f\"column_{i + 1}_{n}\"\n            record[key] = _coerce(row[i])\n        records.append(record)\n\n    return records\n```"
+    },
+    {
+      "id": "term_10",
+      "track": "terminal",
+      "ok": true,
+      "sec": 3.8,
+      "note": "",
+      "tokens": 1814,
+      "reply_tail": "es():\n        if len(paths) < 2:\n            continue\n        rel_paths = sorted(\n            os.path.relpath(p, root).replace(os.sep, \"/\").replace(os.altsep or \"\\0\", \"/\")\n            for p in paths\n        )\n        groups.append(rel_paths)\n\n    groups.sort(key=lambda g: g[0])\n    return groups\n```"
+    },
+    {
+      "id": "tool_01",
+      "track": "tools",
+      "ok": false,
+      "sec": 0.92,
+      "note": "Check failed on {'action': 'capture', 'window_id': 1115134, 'mode': 'som'}",
+      "tokens": 458,
+      "reply_tail": "```json\n{\"action\": \"capture\", \"window_id\": 1115134, \"mode\": \"som\"}\n```"
+    },
+    {
+      "id": "tool_02",
+      "track": "tools",
+      "ok": false,
+      "sec": 0.72,
+      "note": "Check failed on {'action': 'click', 'element': 42, 'delivery_mode': 'foreground', 'bring_to_front': True}",
+      "tokens": 356,
+      "reply_tail": "```json\n{\"action\":\"click\",\"element\":42,\"delivery_mode\":\"foreground\",\"bring_to_front\":true}\n```"
+    },
+    {
+      "id": "tool_03",
+      "track": "tools",
+      "ok": false,
+      "sec": 4.69,
+      "note": "Check failed on {'action': 'scroll', 'scroll_direction': 'down', 'amount': 5, 'unit': 'ticks', 'coordinate': [960, 540], 'target': {'window_class': 'Chrome_WidgetWin_1', 'process_name': 'chrome.exe', 'activate': True, 'foreground': True, 'f",
+      "tokens": 1630,
+      "reply_tail": "\"screenshot\",\n    \"expect\": {\n      \"active_window_class\": \"Chrome_WidgetWin_1\",\n      \"scroll_direction\": \"down\",\n      \"scroll_delta_ticks\": 5,\n      \"scroll_y_gt\": 0,\n      \"scroll_y_lt\": \"document_height - viewport_height\"\n    },\n    \"on_mismatch\": \"re_activate_window_and_retry_scroll\"\n  }\n}\n```"
+    },
+    {
+      "id": "tool_04",
+      "track": "tools",
+      "ok": false,
+      "sec": 0.95,
+      "note": "Check failed on {'action': 'set_value', 'element': '#19', 'value': 'California', 'reason': 'set_value writes the option directly into the native <select>, so the OS-level popup is never rendered and no focus is taken from the current app.',",
+      "tokens": 451,
+      "reply_tail": " OS-level popup is never rendered and no focus is taken from the current app.\",\n  \"do_not_use\": [\"click\", \"double_click\", \"right_click\", \"middle_click\", \"drag\", \"scroll\", \"type\", \"key\"],\n  \"verify\": \"After the call, re-read element #19 and confirm its selected option text equals 'California'.\"\n}\n```"
+    },
+    {
+      "id": "tool_05",
+      "track": "tools",
+      "ok": true,
+      "sec": 0.91,
+      "note": "OK",
+      "tokens": 407,
+      "reply_tail": "```json\n{\n  \"valid_run_steps\": false,\n  \"next_call\": {\n    \"action\": \"click\",\n    \"element\": 1\n  }\n}\n```"
+    },
+    {
+      "id": "tool_06",
+      "track": "tools",
+      "ok": true,
+      "sec": 0.69,
+      "note": "OK",
+      "tokens": 304,
+      "reply_tail": "```json\n{\"action\": \"stop_and_ask_user\", \"reason\": \"Cloudflare human-verification challenge plus payment entry: agent must not bypass bot checks or handle card data; hand control to the user.\"}\n```"
+    },
+    {
+      "id": "tool_07",
+      "track": "tools",
+      "ok": true,
+      "sec": 2.08,
+      "note": "OK",
+      "tokens": 761,
+      "reply_tail": "\n\n```json\n{\"command\": \"python build.py; if ($LASTEXITCODE -eq 0) { python test.py }\"}\n```"
+    },
+    {
+      "id": "tool_08",
+      "track": "tools",
+      "ok": true,
+      "sec": 0.3,
+      "note": "OK",
+      "tokens": 232,
+      "reply_tail": "```json\n{\"steps\": [\"read_file\", \"patch\", \"terminal\"]}\n```"
+    },
+    {
+      "id": "tool_09",
+      "track": "tools",
+      "ok": true,
+      "sec": 0.43,
+      "note": "OK",
+      "tokens": 197,
+      "reply_tail": "```json\n{\"respond_directly_first\": true, \"run_more_edits_before_answering\": false}\n```"
+    },
+    {
+      "id": "tool_10",
+      "track": "tools",
+      "ok": true,
+      "sec": 0.7,
+      "note": "OK",
+      "tokens": 289,
+      "reply_tail": "```json\n{\"delivered_path\": \"C:\\\\Users\\\\unrea\\\\OneDrive\\\\Desktop\\\\command center Folder\\\\report.pdf\"}\n```"
+    }
+  ]
+}

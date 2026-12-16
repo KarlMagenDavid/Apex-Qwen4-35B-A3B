@@ -1,0 +1,17 @@
+{
+  "base_target_model": "/workspace/v3_work/outputs_v3/apex_v3_bf16",
+  "stock_dflash2_dir": "/workspace/v3_work/dflash2",
+  "output_dir": "/workspace/v3_work/outputs_v3/dflash2_v3_aligned",
+  "steps": 180,
+  "world_size": 6,
+  "grad_accum": 2,
+  "sequences_seen": 2160,
+  "val_loss_before": 1.67788,
+  "val_loss_after_best": 1.29113,
+  "val_acc_before": 261.37714,
+  "val_acc_after_final": 263.5756,
+  "improved": true,
+  "saved_tensors": 81,
+  "elapsed_s": 110.9,
+  "utc": "2026-12-15T23:37:48Z"
+}

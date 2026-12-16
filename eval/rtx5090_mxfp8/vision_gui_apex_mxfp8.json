@@ -1,0 +1,17 @@
+{
+  "elapsed_s": 1.443,
+  "tok_s": 347.9,
+  "point_1000": [
+    773,
+    847
+  ],
+  "target_bbox_1000": [
+    672,
+    806,
+    875,
+    889
+  ],
+  "click_inside_bbox": true,
+  "ocr_verified": true,
+  "raw": "```json\n{\n  \"point_1000\": [773, 847],\n  \"bbox_1000\": [672, 805, 875, 890],\n  \"element_type\": \"button\",\n  \"bullet_points\": [\n    \"- Turn on low-beam headlights in heavy fog.\",\n    \"- Increase following distance to 5 seconds.\"\n  ]\n}\n```"
+}

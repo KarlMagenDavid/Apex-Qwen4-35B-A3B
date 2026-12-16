@@ -1,0 +1,144 @@
+{
+  "model": "qwen4-stock-bf16",
+  "seed": 42,
+  "utc": "2026-12-15T04:14:53Z",
+  "suites": {
+    "aime25": {
+      "passed": 15,
+      "total": 30,
+      "pct": 50.0,
+      "loops": 0,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 860.6,
+      "elapsed_s": 729.1,
+      "dataset": {
+        "name": "math-ai/aime25",
+        "split": "test"
+      }
+    },
+    "humaneval_plus": {
+      "passed": 149,
+      "total": 164,
+      "pct": 90.85,
+      "loops": 1,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 396.6,
+      "elapsed_s": 333.7,
+      "dataset": {
+        "name": "evalplus/humanevalplus",
+        "split": "test"
+      }
+    },
+    "mbpp_plus": {
+      "passed": 290,
+      "total": 378,
+      "pct": 76.72,
+      "loops": 3,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 489.0,
+      "elapsed_s": 557.7,
+      "dataset": {
+        "name": "evalplus/mbppplus",
+        "split": "test"
+      }
+    },
+    "gpqa_diamond": {
+      "passed": 147,
+      "total": 198,
+      "pct": 74.24,
+      "loops": 0,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 988.7,
+      "elapsed_s": 1905.9,
+      "dataset": {
+        "name": "fingertap/GPQA-Diamond",
+        "split": "test"
+      }
+    },
+    "math500": {
+      "passed": 332,
+      "total": 500,
+      "pct": 66.4,
+      "loops": 2,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 613.7,
+      "elapsed_s": 1371.7,
+      "dataset": {
+        "name": "HuggingFaceH4/MATH-500",
+        "split": "test"
+      }
+    },
+    "mmlu_pro": {
+      "passed": 233,
+      "total": 294,
+      "pct": 79.25,
+      "loops": 9,
+      "cjk_leaks": 1,
+      "avg_completion_tokens": 743.0,
+      "elapsed_s": 566.1,
+      "dataset": {
+        "name": "TIGER-Lab/MMLU-Pro",
+        "split": "test"
+      }
+    },
+    "ifeval": {
+      "passed": 108,
+      "total": 250,
+      "pct": 43.2,
+      "loops": 4,
+      "cjk_leaks": 5,
+      "avg_completion_tokens": 1182.2,
+      "elapsed_s": 665.5,
+      "dataset": {
+        "name": "google/IFEval",
+        "split": "train"
+      }
+    },
+    "livecodebench": {
+      "passed": 6,
+      "total": 100,
+      "pct": 6.0,
+      "loops": 0,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 454.6,
+      "elapsed_s": 1666.7,
+      "dataset": {
+        "name": "livecodebench/code_generation_lite",
+        "file": "test6.jsonl",
+        "count": 100
+      }
+    },
+    "gui_vision": {
+      "passed": 44,
+      "total": 80,
+      "pct": 55.0,
+      "loops": 0,
+      "cjk_leaks": 3,
+      "avg_completion_tokens": 476.3,
+      "elapsed_s": 236.9,
+      "dataset": {
+        "name": "rootsautomation/ScreenSpot",
+        "split": "test"
+      }
+    },
+    "niah_128k": {
+      "passed": 15,
+      "total": 15,
+      "pct": 100.0,
+      "loops": 0,
+      "cjk_leaks": 0,
+      "avg_completion_tokens": 99.1,
+      "elapsed_s": 35.2,
+      "dataset": {
+        "name": "synthetic_niah_32k_64k_128k",
+        "seed": 42
+      }
+    }
+  },
+  "hygiene_gate": {
+    "total_eval_samples": 2009,
+    "total_repetition_loops": 19,
+    "total_cjk_leaks": 9,
+    "avg_completion_tokens": 685.6
+  }
+}

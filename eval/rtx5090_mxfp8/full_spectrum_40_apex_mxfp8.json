@@ -1,0 +1,496 @@
+﻿{
+  "model": "apex-qwen4-35b",
+  "reasoning": "high",
+  "pass": 37,
+  "total": 40,
+  "pct": 92.5,
+  "wall_s": 55.7,
+  "avg_sec": 2.6,
+  "avg_completion_tokens": 928.4,
+  "cjk_leaks": 0,
+  "loops": 0,
+  "by_track": {
+    "algo_coding": {
+      "pass": 3,
+      "total": 5,
+      "pct": 60.0
+    },
+    "debug_swe": {
+      "pass": 4,
+      "total": 5,
+      "pct": 80.0
+    },
+    "data_audit": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "comp_math": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "deductive_logic": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "ifeval_strict": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "agent_tools": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "phd_stem": {
+      "pass": 5,
+      "total": 5,
+      "pct": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "algo_01",
+      "track": "algo_coding",
+      "ok": false,
+      "sec": 13.32,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmppkidnf0e\\sol.py\", line 41, in <module>\n    w, idx = max_weighted_intervals([(1, 4, 5), (3, 5, 6), (0, 6, 8), (4, 7, 5), (5, 9, 4)])\n        ",
+      "completion_tokens": 3516,
+      "total_tokens": 3666,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "algo_02",
+      "track": "algo_coding",
+      "ok": false,
+      "sec": 2.01,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmpteks4g_e\\sol.py\", line 45, in <module>\n    assert regex_match(\"aaab\", \"a+b\") is True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertion",
+      "completion_tokens": 799,
+      "total_tokens": 932,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "algo_03",
+      "track": "algo_coding",
+      "ok": true,
+      "sec": 4.3,
+      "note": "",
+      "completion_tokens": 1923,
+      "total_tokens": 2124,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "algo_04",
+      "track": "algo_coding",
+      "ok": true,
+      "sec": 1.19,
+      "note": "",
+      "completion_tokens": 441,
+      "total_tokens": 614,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "algo_05",
+      "track": "algo_coding",
+      "ok": true,
+      "sec": 1.93,
+      "note": "",
+      "completion_tokens": 858,
+      "total_tokens": 1072,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "data_01",
+      "track": "data_audit",
+      "ok": true,
+      "sec": 9.19,
+      "note": "",
+      "completion_tokens": 3091,
+      "total_tokens": 3429,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "data_02",
+      "track": "data_audit",
+      "ok": true,
+      "sec": 3.65,
+      "note": "",
+      "completion_tokens": 1620,
+      "total_tokens": 1839,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "data_03",
+      "track": "data_audit",
+      "ok": true,
+      "sec": 3.22,
+      "note": "",
+      "completion_tokens": 1273,
+      "total_tokens": 1537,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "data_04",
+      "track": "data_audit",
+      "ok": true,
+      "sec": 2.2,
+      "note": "",
+      "completion_tokens": 767,
+      "total_tokens": 995,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "data_05",
+      "track": "data_audit",
+      "ok": true,
+      "sec": 0.46,
+      "note": "pred='-16000' gold='-16000'",
+      "completion_tokens": 178,
+      "total_tokens": 386,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "debug_01",
+      "track": "debug_swe",
+      "ok": true,
+      "sec": 7.01,
+      "note": "",
+      "completion_tokens": 2659,
+      "total_tokens": 3034,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "debug_02",
+      "track": "debug_swe",
+      "ok": false,
+      "sec": 7.26,
+      "note": "Traceback (most recent call last):\n  File \"<USER_HOME>\\AppData\\Local\\Temp\\tmp40haz_cu\\sol.py\", line 46, in <module>\n    assert prorate_cents(3000, 1, 30, 30, []) == 3000\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "completion_tokens": 2333,
+      "total_tokens": 2551,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "debug_03",
+      "track": "debug_swe",
+      "ok": true,
+      "sec": 1.78,
+      "note": "",
+      "completion_tokens": 704,
+      "total_tokens": 906,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "debug_04",
+      "track": "debug_swe",
+      "ok": true,
+      "sec": 2.87,
+      "note": "",
+      "completion_tokens": 1212,
+      "total_tokens": 1379,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "debug_05",
+      "track": "debug_swe",
+      "ok": true,
+      "sec": 1.28,
+      "note": "",
+      "completion_tokens": 405,
+      "total_tokens": 539,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "ifeval_01",
+      "track": "ifeval_strict",
+      "ok": true,
+      "sec": 0.42,
+      "note": "OK",
+      "completion_tokens": 85,
+      "total_tokens": 221,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "ifeval_02",
+      "track": "ifeval_strict",
+      "ok": true,
+      "sec": 2.43,
+      "note": "OK (73 words)",
+      "completion_tokens": 926,
+      "total_tokens": 1073,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "ifeval_03",
+      "track": "ifeval_strict",
+      "ok": true,
+      "sec": 0.67,
+      "note": "OK",
+      "completion_tokens": 228,
+      "total_tokens": 385,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "ifeval_04",
+      "track": "ifeval_strict",
+      "ok": true,
+      "sec": 1.22,
+      "note": "OK",
+      "completion_tokens": 483,
+      "total_tokens": 625,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "ifeval_05",
+      "track": "ifeval_strict",
+      "ok": true,
+      "sec": 0.63,
+      "note": "OK",
+      "completion_tokens": 114,
+      "total_tokens": 242,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "logic_01",
+      "track": "deductive_logic",
+      "ok": true,
+      "sec": 2.23,
+      "note": "pred='Eve' gold='Eve'",
+      "completion_tokens": 617,
+      "total_tokens": 831,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "logic_02",
+      "track": "deductive_logic",
+      "ok": true,
+      "sec": 1.98,
+      "note": "pred='Knave, Knight, Knight' gold='Knave, Knight, Knight'",
+      "completion_tokens": 611,
+      "total_tokens": 772,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "logic_03",
+      "track": "deductive_logic",
+      "ok": true,
+      "sec": 0.77,
+      "note": "pred='15' gold='15'",
+      "completion_tokens": 311,
+      "total_tokens": 457,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "logic_04",
+      "track": "deductive_logic",
+      "ok": true,
+      "sec": 1.34,
+      "note": "pred='X' gold='X'",
+      "completion_tokens": 463,
+      "total_tokens": 609,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "logic_05",
+      "track": "deductive_logic",
+      "ok": true,
+      "sec": 0.72,
+      "note": "pred='91.5' gold='91.5'",
+      "completion_tokens": 285,
+      "total_tokens": 464,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "math_01",
+      "track": "comp_math",
+      "ok": true,
+      "sec": 1.66,
+      "note": "pred='269' gold='269'",
+      "completion_tokens": 924,
+      "total_tokens": 1032,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "math_02",
+      "track": "comp_math",
+      "ok": true,
+      "sec": 9.93,
+      "note": "pred='128' gold='128'",
+      "completion_tokens": 3576,
+      "total_tokens": 3674,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "math_03",
+      "track": "comp_math",
+      "ok": true,
+      "sec": 5.36,
+      "note": "pred='7' gold='7'",
+      "completion_tokens": 1820,
+      "total_tokens": 1920,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "math_04",
+      "track": "comp_math",
+      "ok": true,
+      "sec": 1.35,
+      "note": "pred='31' gold='31'",
+      "completion_tokens": 680,
+      "total_tokens": 800,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "math_05",
+      "track": "comp_math",
+      "ok": true,
+      "sec": 0.93,
+      "note": "pred='15' gold='15'",
+      "completion_tokens": 435,
+      "total_tokens": 532,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "stem_01",
+      "track": "phd_stem",
+      "ok": true,
+      "sec": 2.43,
+      "note": "pred='A' gold='A'",
+      "completion_tokens": 1029,
+      "total_tokens": 1216,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "stem_02",
+      "track": "phd_stem",
+      "ok": true,
+      "sec": 0.57,
+      "note": "pred='H' gold='H'",
+      "completion_tokens": 179,
+      "total_tokens": 408,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "stem_03",
+      "track": "phd_stem",
+      "ok": true,
+      "sec": 2.15,
+      "note": "pred='G' gold='G'",
+      "completion_tokens": 762,
+      "total_tokens": 989,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "stem_04",
+      "track": "phd_stem",
+      "ok": true,
+      "sec": 0.75,
+      "note": "pred='D' gold='D'",
+      "completion_tokens": 215,
+      "total_tokens": 449,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "stem_05",
+      "track": "phd_stem",
+      "ok": true,
+      "sec": 1.68,
+      "note": "pred='C' gold='C'",
+      "completion_tokens": 936,
+      "total_tokens": 1206,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "tool_01",
+      "track": "agent_tools",
+      "ok": true,
+      "sec": 0.54,
+      "note": "OK",
+      "completion_tokens": 119,
+      "total_tokens": 274,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "tool_02",
+      "track": "agent_tools",
+      "ok": true,
+      "sec": 1.33,
+      "note": "OK",
+      "completion_tokens": 259,
+      "total_tokens": 407,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "tool_03",
+      "track": "agent_tools",
+      "ok": true,
+      "sec": 0.36,
+      "note": "OK",
+      "completion_tokens": 80,
+      "total_tokens": 254,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "tool_04",
+      "track": "agent_tools",
+      "ok": true,
+      "sec": 0.51,
+      "note": "OK",
+      "completion_tokens": 141,
+      "total_tokens": 310,
+      "cjk_leak": false,
+      "loop": false
+    },
+    {
+      "id": "tool_05",
+      "track": "agent_tools",
+      "ok": true,
+      "sec": 0.38,
+      "note": "OK",
+      "completion_tokens": 79,
+      "total_tokens": 221,
+      "cjk_leak": false,
+      "loop": false
+    }
+  ]
+}

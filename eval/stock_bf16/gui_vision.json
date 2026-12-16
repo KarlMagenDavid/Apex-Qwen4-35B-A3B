@@ -1,0 +1,577 @@
+{
+  "metrics": {
+    "passed": 44,
+    "total": 80,
+    "pct": 55.0,
+    "loops": 0,
+    "cjk_leaks": 3,
+    "avg_completion_tokens": 476.3,
+    "elapsed_s": 236.9,
+    "dataset": {
+      "name": "rootsautomation/ScreenSpot",
+      "split": "test"
+    }
+  },
+  "results": [
+    {
+      "passed": false,
+      "completion_tokens": 151,
+      "latency_s": 12.874,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 286,
+      "latency_s": 22.362,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 1024,
+      "latency_s": 70.819,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 378,
+      "latency_s": 28.144,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 575,
+      "latency_s": 40.583,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 503,
+      "latency_s": 36.026,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 183,
+      "latency_s": 15.474,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 1024,
+      "latency_s": 71.014,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 172,
+      "latency_s": 14.658,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 211,
+      "latency_s": 17.59,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 171,
+      "latency_s": 14.548,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 327,
+      "latency_s": 24.966,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 71.051,
+      "loop": false,
+      "cjk": true
+    },
+    {
+      "passed": true,
+      "completion_tokens": 264,
+      "latency_s": 20.935,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 482,
+      "latency_s": 34.704,
+      "loop": false,
+      "cjk": true
+    },
+    {
+      "passed": true,
+      "completion_tokens": 247,
+      "latency_s": 19.856,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 236,
+      "latency_s": 16.042,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 128,
+      "latency_s": 8.756,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 457,
+      "latency_s": 29.405,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 67.563,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 299,
+      "latency_s": 19.103,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 794,
+      "latency_s": 52.839,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 1024,
+      "latency_s": 67.236,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 117,
+      "latency_s": 7.505,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 208,
+      "latency_s": 13.27,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 662,
+      "latency_s": 43.487,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 993,
+      "latency_s": 65.162,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 115,
+      "latency_s": 7.347,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 706,
+      "latency_s": 47.309,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 301,
+      "latency_s": 19.073,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 632,
+      "latency_s": 42.675,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 269,
+      "latency_s": 16.992,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 330,
+      "latency_s": 20.887,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 66.875,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 201,
+      "latency_s": 12.695,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 177,
+      "latency_s": 11.315,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 392,
+      "latency_s": 27.617,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 424,
+      "latency_s": 29.62,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 367,
+      "latency_s": 25.979,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 214,
+      "latency_s": 15.871,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 208,
+      "latency_s": 15.98,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 315,
+      "latency_s": 20.86,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 66.45,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 256,
+      "latency_s": 16.645,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 478,
+      "latency_s": 30.335,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 66.264,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 275,
+      "latency_s": 17.398,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 1024,
+      "latency_s": 65.787,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 469,
+      "latency_s": 29.169,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 202,
+      "latency_s": 12.673,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 540,
+      "latency_s": 33.55,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 218,
+      "latency_s": 13.683,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 226,
+      "latency_s": 14.16,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 378,
+      "latency_s": 23.543,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 253,
+      "latency_s": 15.808,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 906,
+      "latency_s": 58.287,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 252,
+      "latency_s": 15.74,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 820,
+      "latency_s": 52.993,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 127,
+      "latency_s": 7.928,
+      "loop": false,
+      "cjk": true
+    },
+    {
+      "passed": false,
+      "completion_tokens": 227,
+      "latency_s": 14.195,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 260,
+      "latency_s": 16.173,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 509,
+      "latency_s": 32.012,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 65.274,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 264,
+      "latency_s": 16.417,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 668,
+      "latency_s": 43.583,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 1024,
+      "latency_s": 65.11,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 361,
+      "latency_s": 22.442,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 233,
+      "latency_s": 14.409,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 65.042,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 524,
+      "latency_s": 34.626,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 65.006,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 286,
+      "latency_s": 19.0,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 284,
+      "latency_s": 20.073,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 252,
+      "latency_s": 18.106,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 384,
+      "latency_s": 25.991,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 191,
+      "latency_s": 13.63,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": true,
+      "completion_tokens": 281,
+      "latency_s": 18.379,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 333,
+      "latency_s": 20.541,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 816,
+      "latency_s": 50.662,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "passed": false,
+      "completion_tokens": 1024,
+      "latency_s": 65.218,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}

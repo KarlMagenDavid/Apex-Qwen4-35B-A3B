@@ -1,0 +1,918 @@
+{
+  "metrics": {
+    "passed": 6,
+    "total": 100,
+    "pct": 6.0,
+    "loops": 0,
+    "cjk_leaks": 0,
+    "avg_completion_tokens": 454.6,
+    "elapsed_s": 1666.7,
+    "dataset": {
+      "name": "livecodebench/code_generation_lite",
+      "file": "test6.jsonl",
+      "count": 100
+    }
+  },
+  "results": [
+    {
+      "id": "abc399_a",
+      "passed": true,
+      "difficulty": "easy",
+      "completion_tokens": 74,
+      "latency_s": 4.742,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc399_c",
+      "passed": true,
+      "difficulty": "medium",
+      "completion_tokens": 372,
+      "latency_s": 24.2,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc399_f",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.196,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc399_b",
+      "passed": true,
+      "difficulty": "easy",
+      "completion_tokens": 131,
+      "latency_s": 8.478,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_c",
+      "passed": true,
+      "difficulty": "medium",
+      "completion_tokens": 1637,
+      "latency_s": 106.248,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_d",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.288,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_a",
+      "passed": true,
+      "difficulty": "easy",
+      "completion_tokens": 75,
+      "latency_s": 4.926,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_b",
+      "passed": true,
+      "difficulty": "easy",
+      "completion_tokens": 246,
+      "latency_s": 15.699,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_e",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.25,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "abc400_g",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 1177,
+      "latency_s": 77.363,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc190_c",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.214,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc190_a",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.245,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc190_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.205,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc191_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.206,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc191_c",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.304,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc191_a",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.285,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc192_e",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.303,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc192_b",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.289,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc192_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.113,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc192_a",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.191,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc193_b",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.197,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc193_a",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.249,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc193_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.273,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc194_c",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.229,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc194_b",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc194_e",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.214,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc194_a",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.303,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc194_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.297,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc195_e",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.225,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc195_b",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.304,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc195_c",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.304,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc195_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.144,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc195_a",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.174,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc196_b",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.166,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc196_c",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.075,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc196_a",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.18,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "arc196_d",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.259,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3708",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 849,
+      "latency_s": 53.375,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3677",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.182,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3720",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.303,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3674",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 1414,
+      "latency_s": 333.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3731",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 219,
+      "latency_s": 14.04,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3714",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 3155,
+      "latency_s": 203.311,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3737",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 2398,
+      "latency_s": 648.057,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3725",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.303,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3704",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 342,
+      "latency_s": 21.873,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3721",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 794,
+      "latency_s": 50.495,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3751",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1411,
+      "latency_s": 333.056,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3753",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 596,
+      "latency_s": 37.952,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3754",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.234,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3697",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 2207,
+      "latency_s": 385.331,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3748",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 473,
+      "latency_s": 30.22,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3760",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 3337,
+      "latency_s": 214.793,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3696",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.249,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3762",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.189,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3709",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 329,
+      "latency_s": 21.026,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3779",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.219,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3771",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.272,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3733",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.034,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3768",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 367,
+      "latency_s": 23.43,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3764",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1054,
+      "latency_s": 66.897,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3781",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.197,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3705",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 602,
+      "latency_s": 38.378,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3786",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.085,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3722",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.147,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3770",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.235,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3759",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 2282,
+      "latency_s": 146.44,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3791",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1122,
+      "latency_s": 71.164,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3789",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.195,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3788",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 699,
+      "latency_s": 44.409,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3750",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 708,
+      "latency_s": 44.945,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3795",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1230,
+      "latency_s": 77.717,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3801",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.197,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3817",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 119,
+      "latency_s": 7.671,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3809",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 494,
+      "latency_s": 31.41,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3794",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.202,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3744",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 1819,
+      "latency_s": 117.217,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3832",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 230,
+      "latency_s": 14.761,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3793",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 2838,
+      "latency_s": 182.901,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3717",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.236,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3773",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 886,
+      "latency_s": 55.747,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3777",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.132,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3747",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 198,
+      "latency_s": 12.629,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3687",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.126,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3739",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 1524,
+      "latency_s": 98.792,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3736",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 320,
+      "latency_s": 20.147,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3743",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.142,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3701",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.209,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3723",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 350,
+      "latency_s": 22.043,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3763",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1102,
+      "latency_s": 73.154,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3692",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.129,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3778",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 232,
+      "latency_s": 16.133,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3785",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 1029,
+      "latency_s": 67.802,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3776",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.165,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3783",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 3319,
+      "latency_s": 213.313,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3799",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 594,
+      "latency_s": 38.881,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3784",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 0,
+      "latency_s": 726.207,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3811",
+      "passed": false,
+      "difficulty": "easy",
+      "completion_tokens": 122,
+      "latency_s": 7.823,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3805",
+      "passed": false,
+      "difficulty": "medium",
+      "completion_tokens": 0,
+      "latency_s": 726.205,
+      "loop": false,
+      "cjk": false
+    },
+    {
+      "id": "3765",
+      "passed": false,
+      "difficulty": "hard",
+      "completion_tokens": 986,
+      "latency_s": 62.594,
+      "loop": false,
+      "cjk": false
+    }
+  ]
+}
