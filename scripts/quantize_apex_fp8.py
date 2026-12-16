@@ -31,9 +31,10 @@ def quantize_block128_fp8(w: torch.Tensor):
 
 
 def main():
+    workdir = os.environ.get("APEX_WORKDIR", "./work")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", default="/workspace/v3_work/outputs_v3/apex_v3_bf16")
-    ap.add_argument("--out", default="/workspace/v3_work/release/apex_v3_fp8")
+    ap.add_argument("--src", default=f"{workdir}/outputs_v3/apex_v3_bf16")
+    ap.add_argument("--out", default=f"{workdir}/release/apex_v3_fp8")
     args = ap.parse_args()
 
     t0 = time.time()

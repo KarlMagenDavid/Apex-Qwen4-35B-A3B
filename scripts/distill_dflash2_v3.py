@@ -24,7 +24,7 @@ from safetensors import safe_open
 from safetensors.torch import save_file
 from transformers import AutoConfig, AutoModelForImageTextToText, AutoTokenizer, Qwen3Config
 
-WORKDIR = "/workspace/v3_work"
+WORKDIR = os.environ.get("APEX_WORKDIR", "./work")
 APEX_DIR = f"{WORKDIR}/outputs_v3/apex_v3_bf16"
 STOCK_DFLASH_DIR = f"{WORKDIR}/dflash2"
 OUT_DFLASH_DIR = f"{WORKDIR}/outputs_v3/dflash2_v3_aligned"

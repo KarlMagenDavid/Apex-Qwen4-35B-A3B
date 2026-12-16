@@ -5,9 +5,11 @@ Builds & scores 3 concrete candidates simultaneously across GPUs (0,1), (2,3), (
   - Cand A: 100% Stage 4 DAPO (outputs_v3/stage4_merged)
   - Cand B: 90% Stage 4 DAPO + 10% Stock BF16
   - Cand C: 85% Stage 4 DAPO + 10% Stage 2 Vision + 5% Stock BF16
-Scores all 3 on a held-out 120-task Coding (40 HumanEval+/MBPP+) + MMLU-Pro STEM (60) + ScreenSpot Vision (20)
-sanity slice, enforces ZERO STEM/Coding/Vision regression vs. Stock, and promotes the objective winner to:
-  /workspace/v3_work/outputs_v3/apex_v3_bf16
+Scores all 3 on a validation slice of Coding (HumanEval+/MBPP+), MMLU-Pro STEM, and ScreenSpot Vision,
+applies a soft MMLU-Pro regression filter vs. Stock (falling back to all candidates if none clear it),
+and promotes the highest composite candidate to $APEX_WORKDIR/outputs_v3/apex_v3_bf16.
+Note: Because these benchmarks overlap with the reported evaluation suites, treat candidate selection
+as validation-on-test rather than a strictly held-out split.
 """
 import concurrent.futures, json, os, shutil, subprocess, sys, time
 import torch
@@ -15,7 +17,7 @@ from safetensors import safe_open
 from safetensors.torch import save_file
 from huggingface_hub import snapshot_download
 
-WORKDIR = "/workspace/v3_work"
+WORKDIR = os.environ.get("APEX_WORKDIR", "./work")
 STAGE4_DIR = f"{WORKDIR}/outputs_v3/stage4_merged"
 STAGE2_DIR = f"{WORKDIR}/outputs_v3/stage2_merged"
 OUT_FINAL = f"{WORKDIR}/outputs_v3/apex_v3_bf16"

@@ -5,7 +5,7 @@ description: End-to-end Full-BF16 post-training, split-tower multimodal rescue, 
 
 # AI90 Autonomous Model Foundry — Operator Playbook
 
-This skill encodes the battle-tested, zero-BS engineering methodology developed by **Karl (`unreal36`)** to build **`Apex-Qwen4-35B-A3B`** (`79.80%` GPQA Diamond, `+18.75%` ScreenSpot GUI Vision, `+6.67%` AIME 2025, `100%` 128K NIAH, up to `776.9 tok/s` on a single RTX 5090).
+This skill encodes the battle-tested, zero-BS engineering methodology developed by **Karl (`unreal36`)** to build **`Apex-Qwen4-35B-A3B`** (`+18.75%` ScreenSpot GUI Vision with `54%` fewer tokens, `83.84%` 3-seed GPQA Diamond, `80.41%` official `lm-eval` IFEval with `-16.8%` tokens & `1.27×` speedup, `100%` 244K NIAH, custom `DFlash 2` `-23.0%` val loss → up to `776.9 tok/s` on a single RTX 5090).
 
 Use this playbook whenever you are tasked with autonomously training, auditing, merging, aligning, quantizing, benchmarking, or publishing an open-weight model.
 
@@ -20,9 +20,11 @@ Use this playbook whenever you are tasked with autonomously training, auditing, 
    - Maintain a hard `>=$40` safety buffer before launching multi-GPU phases, log cumulative spend at every phase boundary, and terminate GPU pods + Network Volume (`$0.00/hr`) the moment uploads & SHA-256 pulls are verified.
 3. **100% Open-License Clean + Strict 13-Gram Decontamination:**
    - Only ingest MIT / Apache 2.0 / CC-BY-4.0 datasets and open-weight teachers (zero closed-model ToS risk).
-   - Run normalized 13-gram exact hash (`>=2` overlapping 13-grams) + 100-char prefix filtering against every target eval suite BEFORE training, and publish `decontamination_report.json`.
-4. **Scientific Gate Before Shipping (Zero Blind Merges):**
-   - Never promote a checkpoint without running an apples-to-apples held-out sanity slice (`HumanEval+`, `MBPP+`, `MMLU-Pro`, `ScreenSpot GUI`, `CJK leaks`, `repetition loops`) against clean Stock BF16.
+   - Run normalized 13-gram exact hash (`>=2` overlapping 13-grams) + 100-char prefix filtering against **every** reported text benchmark (including `GPQA Diamond` and **both** `AIME 2025` Parts I & II, not just Part I) BEFORE training, and publish `decontamination_report.json` with exact coverage disclosures (including image-based suites like `ScreenSpot` that cannot be checked via text n-grams alone).
+4. **Scientific Gate & Clean Eval Parity (Zero Blind Merges, Zero Prompt Confounds):**
+   - **Never tune merge ratios on the reported test sets:** Use a strictly held-out validation split for Phase 5 checkpoint/soup selection, separate from the final reported benchmarks.
+   - **Pass `reasoning_effort` strictly through the official API parameter**, never as a custom system-prompt line (which only the fine-tuned model responds to and silently under-allocates Stock's thinking budget).
+   - **Use official evaluators + multi-seed runs** (`lm-eval` for IFEval, `>=3` seeds with paired bootstrap 95% CIs on small sets like `AIME 2025` and `GPQA Diamond`).
    - Always keep Hugging Face repos `private=True` until all local hardware telemetry, benchmark tables, and Model Cards are verified and the human approves flipping public.
 
 ---
@@ -67,8 +69,8 @@ Use this playbook whenever you are tasked with autonomously training, auditing, 
 - **Qwen4 Architecture Taps:** Extract exact 2048-wide residual streams from `layers[l+1].attn_hyper_connection` (`out[0]`, `l ∈ {19, 23, 27, 31, 35}`) + final `model(...).last_hidden_state` (`verifier_norm = nn.Identity()`). Disable `torch._dynamo` and use `sdpa` + `torch.no_grad()` (not `inference_mode`) for clean autograd.
 - Gate on held-out validation loss strictly dropping (`-20%+` target; `Apex` achieved `-23.0%` in `110.9s`).
 
-### Phase 6 — Official Contamination-Free Worldwide Benchmark Suite (Same-Session Stock Parity)
-- Evaluate all 10 official suites (`ScreenSpot GUI`, `GPQA Diamond`, `AIME 2025`, `LiveCodeBench`, `MBPP+`, `MATH-500`, `MMLU-Pro`, `HumanEval+`, `IFEval`, `128K NIAH`) plus automated **CJK-leak** and **repetition-loop** counters using identical seeds (`seed=42`), prompts, and `max_tokens` as clean Stock BF16.
+### Phase 6 — Official Benchmark Suite (Same-Session API-Parameter Parity)
+- Evaluate all target suites using **official evaluators** (`lm-eval` for `IFEval`, EvalPlus for `HumanEval+`/`MBPP+`, official `LiveCodeBench`, multi-seed `GPQA Diamond` & `AIME 2025`, `MATH-500`, `MMLU-Pro`, `ScreenSpot GUI`, `128K NIAH`) plus automated **CJK-leak**, **repetition-loop**, and **avg completion-token** parity checks against Stock using identical API `reasoning_effort` parameters and `max_tokens`.
 - **IMMEDIATELY TERMINATE** the multi-GPU pod once Phase 6 completes and raw JSONs are backed up locally!
 
 ### Phase 7 — Day-0 6-Format Drop + Norm-Preserving Abliterated Twin + Local Hardware Proof (Cheap 1-GPU Pod)

@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-14T22:26:27Z",
+  "method": "Normalized 13-gram exact hash (>=2 overlapping 13-grams) + 100-char prompt prefix match",
+  "benchmarks_indexed": {
+    "HumanEval": 164,
+    "MBPP": 256,
+    "MATH-500": 479,
+    "MMLU-Pro": 11614,
+    "IFEval": 541,
+    "AIME-2024": 30,
+    "AIME-2025": 15,
+    "SWE-bench-Verified": 500,
+    "run_eval.py": 143,
+    "full_spectrum_eval.py": 201
+  },
+  "datasets": {
+    "apex_v3_sft.jsonl": {
+      "before": 44779,
+      "removed": 337,
+      "after": 44442,
+      "removed_pct": 0.753,
+      "by_benchmark": {
+        "SWE-bench-Verified": 334,
+        "AIME-2024": 3
+      }
+    },
+    "apex_v3_dpo.jsonl": {
+      "before": 4686,
+      "removed": 18,
+      "after": 4668,
+      "removed_pct": 0.384,
+      "by_benchmark": {
+        "SWE-bench-Verified": 17,
+        "MMLU-Pro": 1
+      }
+    },
+    "apex_v3_grpo.jsonl": {
+      "before": 21011,
+      "removed": 16,
+      "after": 20995,
+      "removed_pct": 0.076,
+      "by_benchmark": {
+        "AIME-2024": 7,
+        "SWE-bench-Verified": 7,
+        "AIME-2025": 1,
+        "MATH-500": 1
+      }
+    }
+  }
+}

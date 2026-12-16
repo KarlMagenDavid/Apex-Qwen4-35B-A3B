@@ -22,7 +22,7 @@ import argparse, json, math, os, re, shutil, time
 import torch
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
-WORKDIR = "/workspace/v3_work"
+WORKDIR = os.environ.get("APEX_WORKDIR", "./work")
 SRC_DIR = f"{WORKDIR}/outputs_v3/apex_v3_bf16"
 OUT_DIR = f"{WORKDIR}/outputs_v3/apex_v3_abliterated_bf16"
 REPORT_PATH = f"{WORKDIR}/outputs_v3/PHASE7B_ABLIT_REPORT.json"

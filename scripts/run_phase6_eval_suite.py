@@ -1,17 +1,17 @@
 ﻿#!/usr/bin/env python3
 """
-AI90-Apex-Qwen4-35B Official Contamination-Free Worldwide Benchmark Suite (Phase 6)
-100% Reproducible Apples-to-Apples Harness for Stock Qwen4-35B-A3B vs. AI90-Apex-Qwen4-35B!
-Covers:
-  1. EvalPlus HumanEval+ (164) & MBPP+ (378) — Real Python test execution
-  2. LiveCodeBench (recent contamination-free competitive coding) — Real stdin/stdout execution
-  3. AIME 2025 (30) & MATH-500 (500) — SymPy + exact answer grading
-  4. GPQA Diamond (198) & MMLU-Pro (300 stratified incl. STEM) — Deterministic MCQ grading
-  5. IFEval (541) — Programmatic strict constraint verification
-  6. BFCL v3 (200) — Function-calling JSON/AST schema + argument verification
-  7. ScreenSpot / GUI Grounding (100 multimodal screenshots) — Native Qwen4VL bbox hit-rate
-  8. Long-Context NIAH (32K / 64K / 128K across 5 depths each) — Native long-context retention
-  9. Automated Anti-Slop, Repetition-Loop Rate, CN/EN CJK Purity & Token-Efficiency Telemetry!
+AI90-Apex-Qwen4-35B Cloud BF16 Benchmark Harness (Phase 6 — Archived for Reproducibility)
+
+METHODOLOGY NOTE (2026-12-16):
+  This archived script passed `"Reasoning effort is set to {effort}."` as a system-prompt line
+  rather than via the OpenAI/vLLM API `reasoning_effort` parameter. Because Apex was trained on
+  effort-prompted instructions and Stock Qwen4 was not, Stock generated far fewer reasoning tokens
+  on AIME 2025 (861 vs. 4,745 avg tok) and GPQA Diamond (989 vs. 1,904 avg tok), inflating those
+  two BF16 deltas. In addition, the built-in IFEval and LiveCodeBench evaluators are lightweight
+  local parsers and are retired from headline comparisons.
+
+  For clean API-parameter `reasoning_effort` parity (3-seed AIME 2025, 3-seed GPQA Diamond, and
+  official `lm-eval` IFEval n=541), use `scripts/run_5090_multiseed_and_ifeval.py`.
 """
 import argparse, base64, concurrent.futures, hashlib, io, json, math, os, random, re, subprocess, sys, tempfile, time
 from collections import Counter

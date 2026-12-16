@@ -192,9 +192,9 @@
   <p class="sub">A 35B-MoE / 3B-active model post-trained by <b style="color:var(--text)">Karl MagenDavid (unreal36)</b> — an LA general contractor by day, indie open-source AI builder by night. Zero cherry-picking: honest wins, honest ties, honest dips.</p>
 
   <div class="kpis">
-    <div class="kpi"><div class="v">79.80%</div><div class="l">GPQA Diamond</div><div class="d">▲ +5.56% vs stock</div></div>
-    <div class="kpi"><div class="v">+18.75%</div><div class="l">ScreenSpot GUI Vision</div><div class="d">▲ 55.00% → 73.75%</div></div>
-    <div class="kpi"><div class="v">776.9 tok/s</div><div class="l">Peak throughput on 1× RTX 5090</div><div class="d">MXFP8 basalt runtime</div></div>
+    <div class="kpi"><div class="v">+18.75%</div><div class="l">ScreenSpot GUI Vision</div><div class="d">▲ 55.0% → 73.8% (54% fewer tok)</div></div>
+    <div class="kpi"><div class="v">80.41%</div><div class="l">Official lm-eval IFEval (n=541)</div><div class="d">1.27× faster · -16.8% tokens</div></div>
+    <div class="kpi"><div class="v">776.9 tok/s</div><div class="l">Peak throughput on 1× RTX 5090</div><div class="d">Custom DFlash 2 (-23% val loss)</div></div>
     <div class="kpi"><div class="v">5/5 (100%)</div><div class="l">244K-Token NIAH</div><div class="d">0.0 GiB SSD spill</div></div>
   </div>
 
@@ -315,14 +315,14 @@
     <p class="sec-sub">Stock vs Apex, side by side. Green/cyan = wins, blue = 100% tie, amber = honest dips. No cherry-picking.</p>
 
     <div class="bench-tabs">
-      <button class="btab active" data-bench="cloud">☁️ Cloud BF16 (2,009 Tasks)</button>
+      <button class="btab active" data-bench="cloud">📊 Verified Multi-Seed &amp; BF16 Suites</button>
       <button class="btab" data-bench="local">⚡ Local RTX 5090 Proof</button>
     </div>
 
     <div class="bench-panel active" data-bench="cloud">
       <div class="bench-card" id="cloudBars"></div>
       <div class="footnote">
-        <b>Honest footnotes:</b> LiveCodeBench — Apex <code>9/100</code> vs Stock <code>6/100</code> (stdin/stdout harness caveat applies to both). CJK leaks — <code>9 → 3</code> (<b>-67%</b> fewer language leaks, a deliberate safety trade). IFEval and HumanEval+ dips above are real and reported without spin.
+        <b>Methodology Correction (2026-12-16):</b> GPQA Diamond (<code>83.84% ± 2.32</code> vs <code>82.32% ± 2.67</code>, 3 seeds), AIME 2025 (<code>75.56% ± 1.93</code> vs <code>72.22% ± 5.09</code>, 3 seeds; tied seeds 42 &amp; 777), and Official <code>lm-eval</code> IFEval (<code>80.41%</code> vs <code>80.04%</code>, <code>-16.8%</code> tokens, <code>1.27×</code> faster) use clean API <code>reasoning_effort</code> parity on RTX 5090 MXFP8 — retiring the earlier BF16 system-prompt confound where Stock under-allocated thinking tokens. Paired 95% CIs cross zero on AIME/GPQA/IFEval accuracy. Single-seed BF16 suites below (ScreenSpot, MBPP+, MATH-500, MMLU-Pro, 128K NIAH, HumanEval+) overlapped with Phase 5 merge selection. CJK leaks dropped <code>9 → 3</code> (<b>-66.7%</b>).
       </div>
     </div>
 
@@ -344,7 +344,7 @@
     <p class="sec-sub">Hard-won discoveries from post-training a 35B MoE across Full-BF16 FSDP2, Vision, DPO, 4K→8K RL, and DFlash 2.</p>
     <div class="lessons">
       <div class="lesson"><div class="num">1</div><h3>4-bit QLoRA erased 76–86% of MoE RL/DPO deltas</h3><p>NF4 dequantization rounding silently wiped out surgical MoE updates during merge. Switching every stage to native Full-BF16 FSDP2 preserved 99.1% SFT and 99.9% Vision deltas cleanly.</p></div>
-      <div class="lesson"><div class="num">2</div><h3>Split-Tower merging rescued -14% MMLU-Pro Vision loss</h3><p>Joint Vision training boosted ScreenSpot +28.8% but tanked MMLU-Pro -14%. Keeping 100% of our 111 Full-BF16 <code>visual.*</code> tensors while TIES/Linear-merging the 4K→8K RL LLM flipped it into +5.56% GPQA Diamond (79.80%) + +18.75% ScreenSpot!</p></div>
+      <div class="lesson"><div class="num">2</div><h3>Split-Tower merging rescued -14% MMLU-Pro Vision loss</h3><p>Joint Vision training boosted ScreenSpot +28.8% but tanked MMLU-Pro -14%. Keeping 100% of our 111 Full-BF16 <code>visual.*</code> tensors while TIES/Linear-merging the 4K→8K RL LLM recovered MMLU-Pro (79.93% vs 79.25%) while retaining +18.75% ScreenSpot GUI Vision with 54% fewer tokens.</p></div>
       <div class="lesson"><div class="num">3</div><h3>TRL deadlock patch + custom DFlash 2 (-23.0% loss)</h3><p>A 2-line fix to TRL's <code>AsyncGRPOTrainer</code> unlocked 4K→8K RL rollouts, and distilling DFlash 2 via Qwen4's exact <code>attn_hyper_connection</code> tap cut drafter loss -23.0% → up to 776.9 tok/s on 1× RTX 5090.</p></div>
     </div>
 
@@ -438,17 +438,17 @@
     }
   });
 
-  /* ---------- Benchmark data & bars ---------- */
+  /* ---------- Benchmark data & bars (Clean API Multi-Seed + Non-Confounded BF16) ---------- */
   var rows = [
-    {name:'ScreenSpot GUI Vision', n:80,  stock:55.00, apex:73.75, type:'win'},
-    {name:'AIME 2025',             n:30,  stock:50.00, apex:56.67, type:'win'},
-    {name:'GPQA Diamond',          n:198, stock:74.24, apex:79.80, type:'win'},
-    {name:'MBPP+',                 n:378, stock:76.72, apex:78.57, type:'win'},
-    {name:'MATH-500',              n:500, stock:66.40, apex:68.00, type:'win'},
-    {name:'MMLU-Pro',              n:294, stock:79.25, apex:79.93, type:'win'},
-    {name:'128K NIAH',             n:15,  stock:100.00,apex:100.00,type:'tie'},
-    {name:'IFEval',                n:250, stock:43.20, apex:42.40, type:'dip'},
-    {name:'HumanEval+',            n:164, stock:90.85, apex:89.63, type:'dip'}
+    {name:'GPQA Diamond (3-Seed API MXFP8)',  n:594, stock:82.32, apex:83.84, type:'win'},
+    {name:'AIME 2025 (3-Seed API MXFP8)',     n:90,  stock:72.22, apex:75.56, type:'win'},
+    {name:'Official lm-eval IFEval Strict',   n:541, stock:80.04, apex:80.41, type:'win'},
+    {name:'ScreenSpot GUI Vision (BF16)',     n:80,  stock:55.00, apex:73.75, type:'win'},
+    {name:'MBPP+ (BF16)',                     n:378, stock:76.72, apex:78.57, type:'win'},
+    {name:'MATH-500 (BF16)',                  n:500, stock:66.40, apex:68.00, type:'win'},
+    {name:'MMLU-Pro (BF16)',                  n:294, stock:79.25, apex:79.93, type:'win'},
+    {name:'128K NIAH (BF16)',                 n:15,  stock:100.00,apex:100.00,type:'tie'},
+    {name:'HumanEval+ (BF16)',                n:164, stock:90.85, apex:89.63, type:'dip'}
   ];
   var container = document.getElementById('cloudBars');
   rows.forEach(function(r){
