@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>unreal36/Apex-Qwen4-35B-A3B — GPU Fit Calculator & Benchmark Explorer</title>
+<style>
+  :root{
+    --bg:#090E18; --card:#111827; --border:#1F2937;
+    --cyan:#06B6D4; --emerald:#10B981; --amber:#F59E0B;
+    --text:#E5E7EB; --muted:#9CA3AF; --dim:#6B7280;
+    --grad:linear-gradient(90deg,#06B6D4,#10B981);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+    line-height:1.55; padding-bottom:60px;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+    background:
+      radial-gradient(900px 500px at 15% -10%, rgba(6,182,212,.10), transparent 60%),
+      radial-gradient(900px 500px at 85% 0%, rgba(16,185,129,.08), transparent 60%);
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+  a{color:var(--cyan);text-decoration:none}
+  a:hover{text-decoration:underline}
+  code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+  /* ---------- HERO ---------- */
+  header{padding:56px 0 32px;text-align:center}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
+  .badge{
+    font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 12px;border-radius:999px;
+    border:1px solid var(--border);background:var(--card);color:var(--muted);
+  }
+  .badge.hl{border-color:rgba(6,182,212,.45);color:var(--cyan)}
+  h1{
+    font-size:clamp(28px,4.5vw,46px);font-weight:800;letter-spacing:-.02em;
+    background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:10px;
+  }
+  .sub{color:var(--muted);max-width:760px;margin:0 auto 26px;font-size:15px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+  .kpi{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 16px;
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .kpi:hover{transform:translateY(-3px);border-color:rgba(6,182,212,.5)}
+  .kpi .v{font-size:26px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .kpi .l{font-size:12px;color:var(--muted);margin-top:4px}
+  .kpi .d{font-size:11px;color:var(--emerald);font-weight:700;margin-top:2px}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:10px;
+    font-size:13.5px;font-weight:600;border:1px solid var(--border);background:var(--card);color:var(--text);
+    cursor:pointer;transition:all .18s ease;
+  }
+  .btn:hover{border-color:var(--cyan);color:var(--cyan);text-decoration:none;transform:translateY(-1px)}
+  .btn.primary{background:var(--grad);border:none;color:#04121a;font-weight:800}
+  .btn.primary:hover{filter:brightness(1.1);color:#04121a}
+
+  /* ---------- SECTIONS ---------- */
+  section{margin:44px 0}
+  .sec-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+  .sec-head .dot{width:10px;height:10px;border-radius:3px;background:var(--grad)}
+  h2{font-size:24px;font-weight:800;letter-spacing:-.01em}
+  .sec-sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+
+  /* ---------- CALCULATOR ---------- */
+  .calc{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px}
+  .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:20px}
+  .tab{
+    background:#0d1424;border:1px solid var(--border);border-radius:12px;padding:14px 12px;
+    cursor:pointer;text-align:left;transition:all .18s ease;color:var(--text);
+  }
+  .tab:hover{border-color:rgba(6,182,212,.5)}
+  .tab.active{border-color:var(--cyan);background:rgba(6,182,212,.08);box-shadow:0 0 0 1px rgba(6,182,212,.35),0 8px 24px -12px rgba(6,182,212,.4)}
+  .tab .t{font-size:13.5px;font-weight:700}
+  .tab .s{font-size:11px;color:var(--muted);margin-top:3px}
+  .panel{display:none;animation:fadeIn .25s ease}
+  .panel.active{display:block}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+  .stat{background:#0d1424;border:1px solid var(--border);border-radius:10px;padding:12px}
+  .stat .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--dim);font-weight:700}
+  .stat .v{font-size:15px;font-weight:700;margin-top:3px;color:var(--text)}
+  .stat .v.good{color:var(--emerald)}
+  .stat .v.cyan{color:var(--cyan)}
+  .fmt{font-size:13px;color:var(--muted);margin:8px 0}
+  .fmt b{color:var(--text)}
+  .cmdrow{display:flex;gap:10px;align-items:stretch;margin-top:12px;flex-wrap:wrap}
+  .cmd{
+    flex:1;min-width:280px;background:#070b14;border:1px solid var(--border);border-radius:10px;
+    padding:12px 14px;font-size:12.5px;color:#7dd3fc;overflow-x:auto;white-space:nowrap;
+  }
+  .copybtn{
+    background:var(--grad);border:none;color:#04121a;font-weight:800;font-size:13px;
+    padding:0 20px;border-radius:10px;cursor:pointer;transition:filter .15s;min-width:110px;
+  }
+  .copybtn:hover{filter:brightness(1.12)}
+  .copybtn.done{background:var(--emerald)}
+  .toggle-row{
+    display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 16px;
+    background:#0d1424;border:1px solid var(--border);border-radius:12px;flex-wrap:wrap;
+  }
+  .switch{position:relative;width:48px;height:26px;flex-shrink:0;cursor:pointer}
+  .switch input{opacity:0;width:0;height:0}
+  .slider{
+    position:absolute;inset:0;background:#374151;border-radius:999px;transition:.2s;
+  }
+  .slider::before{
+    content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;
+    background:#fff;transition:.2s;
+  }
+  .switch input:checked + .slider{background:var(--emerald)}
+  .switch input:checked + .slider::before{transform:translateX(22px)}
+  .toggle-label{font-size:13.5px;font-weight:600}
+  .toggle-label small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+
+  /* ---------- BENCHMARKS ---------- */
+  .bench-tabs{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+  .btab{
+    padding:10px 18px;border-radius:10px;border:1px solid var(--border);background:var(--card);
+    color:var(--muted);font-size:13.5px;font-weight:700;cursor:pointer;transition:all .18s;
+  }
+  .btab.active{border-color:var(--cyan);color:var(--cyan);background:rgba(6,182,212,.08)}
+  .bench-panel{display:none}
+  .bench-panel.active{display:block;animation:fadeIn .25s ease}
+  .bench-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+  .brow{margin-bottom:18px}
+  .brow .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;flex-wrap:wrap;gap:6px}
+  .brow .name{font-size:13.5px;font-weight:700}
+  .brow .name span{color:var(--dim);font-weight:500;font-size:11.5px;margin-left:6px}
+  .delta{font-size:11.5px;font-weight:800;padding:2px 10px;border-radius:999px}
+  .delta.win{background:rgba(16,185,129,.15);color:var(--emerald);border:1px solid rgba(16,185,129,.4)}
+  .delta.tie{background:rgba(6,182,212,.12);color:var(--cyan);border:1px solid rgba(6,182,212,.4)}
+  .delta.dip{background:rgba(245,158,11,.12);color:var(--amber);border:1px solid rgba(245,158,11,.4)}
+  .bar{height:10px;background:#0d1424;border-radius:999px;overflow:hidden;margin-bottom:4px;border:1px solid var(--border)}
+  .fill{height:100%;border-radius:999px;width:0;transition:width 1s cubic-bezier(.22,1,.36,1)}
+  .fill.stock{background:#4b5563}
+  .fill.apex{background:var(--grad)}
+  .fill.apex.dip{background:var(--amber)}
+  .fill.apex.tie{background:var(--cyan)}
+  .barlabel{font-size:10.5px;color:var(--dim);display:flex;justify-content:space-between}
+  .footnote{
+    margin-top:18px;padding:14px 16px;background:#0d1424;border:1px solid var(--border);
+    border-left:3px solid var(--amber);border-radius:10px;font-size:12.5px;color:var(--muted);
+  }
+  .footnote b{color:var(--amber)}
+  .proof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .proof{background:#0d1424;border:1px solid var(--border);border-radius:12px;padding:16px}
+  .proof h4{font-size:14px;margin-bottom:6px;color:var(--cyan)}
+  .proof p{font-size:12.5px;color:var(--muted)}
+  .proof .big{font-size:20px;font-weight:800;color:var(--emerald);margin:4px 0}
+
+  /* ---------- LESSONS / FOUNDRY ---------- */
+  .lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .lesson{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+  .lesson .num{
+    display:inline-flex;width:30px;height:30px;border-radius:8px;background:var(--grad);
+    color:#04121a;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px;font-size:14px;
+  }
+  .lesson h3{font-size:15px;margin-bottom:6px}
+  .lesson p{font-size:13px;color:var(--muted)}
+  .foundry{
+    margin-top:16px;background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  }
+  .foundry h3{font-size:16px;margin-bottom:4px}
+  .foundry p{font-size:13px;color:var(--muted);max-width:640px}
+
+  footer{
+    margin-top:56px;padding-top:24px;border-top:1px solid var(--border);
+    text-align:center;color:var(--dim);font-size:12.5px;
+  }
+  footer b{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="badges">
+    <span class="badge hl">APACHE 2.0</span>
+    <span class="badge hl">FULL-BF16 FSDP2</span>
+    <span class="badge hl">SPLIT-TOWER TIES/LINEAR</span>
+    <span class="badge hl">BUILT BY APEX ITSELF ON 1× RTX 5090</span>
+  </div>
+  <h1>unreal36/Apex-Qwen4-35B-A3B</h1>
+  <p class="sub">A 35B-MoE / 3B-active model post-trained by <b style="color:var(--text)">Apex itself</b> — a LA general contractor by day, indie open-source AI builder by night. Zero cherry-picking: honest wins, honest ties, honest dips.</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v">79.80%</div><div class="l">GPQA Diamond</div><div class="d">▲ +5.56% vs stock</div></div>
+    <div class="kpi"><div class="v">+18.75%</div><div class="l">ScreenSpot GUI Vision</div><div class="d">▲ 55.00% → 73.75%</div></div>
+    <div class="kpi"><div class="v">776.9 tok/s</div><div class="l">Peak throughput on 1× RTX 5090</div><div class="d">MXFP8 basalt runtime</div></div>
+    <div class="kpi"><div class="v">5/5 (100%)</div><div class="l">244K-Token NIAH</div><div class="d">0.0 GiB SSD spill</div></div>
+  </div>
+
+  <div class="btnrow">
+    <a class="btn primary" href="https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B" target="_blank" rel="noopener">🤗 Hugging Face</a>
+    <a class="btn" href="https://github.com/KarlMagenDavid/Apex-Qwen4-35B-A3B" target="_blank" rel="noopener">🐙 GitHub</a>
+    <a class="btn" href="https://x.com/KarlMagenDavid" target="_blank" rel="noopener">𝕏 @KarlMagenDavid</a>
+    <a class="btn" href="./game.html">🎮 Play Apex Overdrive (1-Shot Game Built by Apex!)</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ============ CALCULATOR ============ -->
+  <section id="calculator">
+    <div class="sec-head"><div class="dot"></div><h2>Interactive GPU Hardware Fit Calculator</h2></div>
+    <p class="sec-sub">Pick your hardware — get the exact format, memory footprint, and a copy-paste-ready serve command.</p>
+
+    <div class="calc">
+      <div class="tabs" id="hwTabs">
+        <button class="tab active" data-idx="0"><div class="t">RTX 5090</div><div class="s">32 GB VRAM</div></button>
+        <button class="tab" data-idx="1"><div class="t">24 GB GPU</div><div class="s">RTX 5080 / 4090</div></button>
+        <button class="tab" data-idx="2"><div class="t">12–16 GB GPU</div><div class="s">+ 64 GB DDR5</div></button>
+        <button class="tab" data-idx="3"><div class="t">Mac Studio</div><div class="s">48–128 GB Unified</div></button>
+        <button class="tab" data-idx="4"><div class="t">H100 / H200 / Server</div><div class="s">80–115 GB+</div></button>
+      </div>
+
+      <!-- Panel 0 -->
+      <div class="panel active" data-panel="0">
+        <div class="fmt">Format: <b class="model-name">Apex-Qwen4-35B-A3B-MXFP8.basalt</b> (<b>48.085 GiB</b>)</div>
+        <div class="stats">
+          <div class="stat"><div class="k">VRAM Weights</div><div class="v cyan">28.3 GiB</div></div>
+          <div class="stat"><div class="k">RAM</div><div class="v">5.5 GiB</div></div>
+          <div class="stat"><div class="k">SSD Spill</div><div class="v good">0.0 GiB</div></div>
+          <div class="stat"><div class="k">Peak Throughput</div><div class="v good">776.9 tok/s</div></div>
+        </div>
+        <div class="fmt">650 tok/s code · 730 tok/s with 2-slot serving · full 262K context resident</div>
+        <div class="cmdrow">
+          <div class="cmd mono" id="cmd0">basalt serve --model Apex-Qwen4-35B-A3B-MXFP8.basalt --max-context 262144 --max-running 2 --vision dynamic --media-cache --resident-budget-gib 48</div>
+          <button class="copybtn" data-cmd="cmd0">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Panel 1 -->
+      <div class="panel" data-panel="1">
+        <div class="fmt">Format: <b class="model-name">Apex-Qwen4-35B-A3B-NVFP4.basalt</b> (<b>35.0 GiB</b>) or <b>GGUF Q4_K_M</b> (<b>34 GB</b>)</div>
+        <div class="stats">
+          <div class="stat"><div class="k">VRAM</div><div class="v cyan">~21–23 GB</div></div>
+          <div class="stat"><div class="k">Quant</div><div class="v">NVFP4 / Q4_K_M</div></div>
+          <div class="stat"><div class="k">Context</div><div class="v good">65,536</div></div>
+        </div>
+        <div class="cmdrow">
+          <div class="cmd mono" id="cmd1">llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M --ctx-size 65536 --flash-attn --jinja</div>
+          <button class="copybtn" data-cmd="cmd1">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Panel 2 -->
+      <div class="panel" data-panel="2">
+        <div class="fmt">Format: <b class="model-name">GGUF Q4_K_M</b> (<b>34 GB</b>) — MoE expert offload + <b>861 MB</b> mmproj + <b>3.6 GB</b> mtp</div>
+        <div class="stats">
+          <div class="stat"><div class="k">VRAM</div><div class="v cyan">12–16 GB</div></div>
+          <div class="stat"><div class="k">RAM</div><div class="v">22 GB</div></div>
+          <div class="stat"><div class="k">Strategy</div><div class="v good">Experts → CPU</div></div>
+        </div>
+        <div class="cmdrow">
+          <div class="cmd mono" id="cmd2">llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M -ngl 99 -ot "\.ffn_.*_exps\.=CPU" --ctx-size 65536 --flash-attn --jinja</div>
+          <button class="copybtn" data-cmd="cmd2">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Panel 3 -->
+      <div class="panel" data-panel="3">
+        <div class="fmt">Format: <b class="model-name">MLX 4-bit</b> (<b>30 GB</b>) or <b>MLX 8-bit</b> (<b>56 GB</b>) — repo <b>unreal36/Apex-Qwen4-35B-A3B-MLX</b></div>
+        <div class="stats">
+          <div class="stat"><div class="k">4-bit</div><div class="v cyan">30 GB</div></div>
+          <div class="stat"><div class="k">8-bit</div><div class="v">56 GB</div></div>
+          <div class="stat"><div class="k">Runtime</div><div class="v good">mlx_lm.server</div></div>
+        </div>
+        <div class="cmdrow">
+          <div class="cmd mono" id="cmd3">mlx_lm.server --model unreal36/Apex-Qwen4-35B-A3B-MLX</div>
+          <button class="copybtn" data-cmd="cmd3">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Panel 4 -->
+      <div class="panel" data-panel="4">
+        <div class="fmt">Format: <b class="model-name">Block-128 E4M3 FP8</b> (<b>75.9 GiB / 81.4 GB</b> w/ BF16 PLE) or <b>BF16</b> (<b>105.8 GiB</b>) + standalone <b>dflash2/</b> (<b>756 MB</b>)</div>
+        <div class="stats">
+          <div class="stat"><div class="k">FP8</div><div class="v cyan">75.9 GiB</div></div>
+          <div class="stat"><div class="k">BF16</div><div class="v">105.8 GiB</div></div>
+          <div class="stat"><div class="k">Context</div><div class="v good">131,072</div></div>
+        </div>
+        <div class="cmdrow">
+          <div class="cmd mono" id="cmd4">vllm serve unreal36/Apex-Qwen4-35B-A3B-FP8 --max-model-len 131072</div>
+          <button class="copybtn" data-cmd="cmd4">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Abliterated twin toggle -->
+      <div class="toggle-row">
+        <label class="switch">
+          <input type="checkbox" id="ablToggle">
+          <span class="slider"></span>
+        </label>
+        <div class="toggle-label">
+          Use Norm-Preserving Abliterated Twin
+          <small><code>0/8</code> refusals · <code>0</code> IQ drop — swaps model names to <code>unreal36/Apex-Qwen4-35B-A3B-Abliterated</code></small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENCHMARKS ============ -->
+  <section id="benchmarks">
+    <div class="sec-head"><div class="dot"></div><h2>Interactive Zero-BS Benchmark Explorer</h2></div>
+    <p class="sec-sub">Stock vs Apex, side by side. Green/cyan = wins, blue = 100% tie, amber = honest dips. No cherry-picking.</p>
+
+    <div class="bench-tabs">
+      <button class="btab active" data-bench="cloud">☁️ Cloud BF16 (2,009 Tasks)</button>
+      <button class="btab" data-bench="local">⚡ Local RTX 5090 Proof</button>
+    </div>
+
+    <div class="bench-panel active" data-bench="cloud">
+      <div class="bench-card" id="cloudBars"></div>
+      <div class="footnote">
+        <b>Honest footnotes:</b> LiveCodeBench — Apex <code>9/100</code> vs Stock <code>6/100</code> (stdin/stdout harness caveat applies to both). CJK leaks — <code>9 → 3</code> (<b>-67%</b> fewer language leaks, a deliberate safety trade). IFEval and HumanEval+ dips above are real and reported without spin.
+      </div>
+    </div>
+
+    <div class="bench-panel" data-bench="local">
+      <div class="proof-grid">
+        <div class="proof"><h4>Zero-Contam 10</h4><div class="big">7/10 vs 4/10</div><p><b style="color:var(--emerald)">+30%</b> accuracy · <b style="color:var(--emerald)">-14%</b> tokens used</p></div>
+        <div class="proof"><h4>Desktop computer_use</h4><div class="big">100/100 in 51.5s</div><p>At <b style="color:var(--cyan)">467.7 tok/s</b> sustained</p></div>
+        <div class="proof"><h4>AI90-40</h4><div class="big">31/40 vs 29/40</div><p><b style="color:var(--emerald)">1.73× faster</b> than stock baseline</p></div>
+        <div class="proof"><h4>Full-Spectrum 40</h4><div class="big">37/40 in 55.7s</div><p><b style="color:var(--emerald)">2.21× faster</b> end-to-end</p></div>
+        <div class="proof"><h4>52K–244,414-tok NIAH</h4><div class="big">5/5 · 100%</div><p><b style="color:var(--cyan)">24K tok/s</b> prefill · <b style="color:var(--emerald)">0.0 GiB</b> SSD spill</p></div>
+        <div class="proof"><h4>10-Test Agent/Vision Torture</h4><div class="big">10/10 in 15s</div><p><b style="color:var(--emerald)">0.0px</b> GUI center-click error</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LESSONS + FOUNDRY ============ -->
+  <section id="lessons">
+    <div class="sec-head"><div class="dot"></div><h2>3 Real Engineering Lessons</h2></div>
+    <p class="sec-sub">Hard-won knowledge from training a 35B MoE on a single consumer GPU.</p>
+    <div class="lessons">
+      <div class="lesson"><div class="num">1</div><h3>Split-tower LoRA beats fused for ties & linears</h3><p>Fusing tie_word_embeddings and lm_head into one adapter silently corrupted gradients. Splitting them into separate towers restored clean signal and unlocked full BF16 FSDP2 training.</p></div>
+      <div class="lesson"><div class="num">2</div><h3>MoE expert offload is free lunch on 3B-active models</h3><p>Because only 3B params are active per token, pushing inactive experts to CPU RAM costs almost nothing in throughput — turning a 12–16 GB GPU into a 35B-class rig.</p></div>
+      <div class="lesson"><div class="num">3</div><h3>Report the dips or it's marketing</h3><p>IFEval (-0.80%) and HumanEval+ (-1.22%) got real numbers, not rounding. Trustworthy evals beat flattering ones — every delta on this page is verifiable from the repo.</p></div>
+    </div>
+
+    <div class="foundry">
+      <div>
+        <h3>🏭 Autonomous Model Foundry — <code>SKILL.md</code></h3>
+        <p>The complete, reproducible playbook Apex itself used: data prep, FSDP2 config, eval harness, quantization ladder, and deployment recipes. Read it, fork it, train your own.</p>
+      </div>
+      <a class="btn primary" href="https://github.com/KarlMagenDavid/Apex-Qwen4-35B-A3B/blob/main/foundry/SKILL.md" target="_blank" rel="noopener">Open SKILL.md →</a>
+    </div>
+  </section>
+
+</div>
+
+<footer class="wrap">
+  <p>Built by <b>Karl MagenDavid</b> (<a href="https://huggingface.co/unreal36" target="_blank" rel="noopener">unreal36</a> · <a href="https://x.com/KarlMagenDavid" target="_blank" rel="noopener">@KarlMagenDavid</a>) — LA general contractor by day, indie open-source AI builder by night.</p>
+  <p style="margin-top:6px">This exact page was generated in a single pass by <b>Apex-Qwen4-35B-A3B</b> running locally on 1× RTX 5090. Apache 2.0.</p>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Hardware tabs ---------- */
+  var tabs = document.querySelectorAll('#hwTabs .tab');
+  var panels = document.querySelectorAll('.panel');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      panels.forEach(function(p){ p.classList.remove('active'); });
+      tab.classList.add('active');
+      document.querySelector('.panel[data-panel="'+tab.dataset.idx+'"]').classList.add('active');
+    });
+  });
+
+  /* ---------- Copy buttons ---------- */
+  document.querySelectorAll('.copybtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = document.getElementById(btn.dataset.cmd).textContent.trim();
+      function done(){
+        btn.textContent = 'Copied!';
+        btn.classList.add('done');
+        setTimeout(function(){ btn.textContent = 'Copy Command'; btn.classList.remove('done'); }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(text, done); });
+      } else { fallback(text, done); }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta); cb();
+  }
+
+  /* ---------- Abliterated twin toggle ---------- */
+  var abl = document.getElementById('ablToggle');
+  var nameEls = document.querySelectorAll('.model-name');
+  abl.addEventListener('change', function(){
+    var on = abl.checked;
+    nameEls.forEach(function(el){
+      el.textContent = el.textContent.replace(/Apex-Qwen4-35B-A3B(?!-Abliterated)/g, 'Apex-Qwen4-35B-A3B-Abliterated');
+    });
+    // Also update commands referencing the repo
+    ['cmd1','cmd2','cmd3','cmd4'].forEach(function(id){
+      var el = document.getElementById(id);
+      el.textContent = el.textContent
+        .replace(/unreal36\/Apex-Qwen4-35B-A3B-GGUF/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-GGUF')
+        .replace(/unreal36\/Apex-Qwen4-35B-A3B-MLX/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-MLX')
+        .replace(/unreal36\/Apex-Qwen4-35B-A3B-FP8/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-FP8');
+    });
+  });
+
+  /* ---------- Benchmark data & bars ---------- */
+  var rows = [
+    {name:'ScreenSpot GUI Vision', n:80,  stock:55.00, apex:73.75, type:'win'},
+    {name:'AIME 2025',             n:30,  stock:50.00, apex:56.67, type:'win'},
+    {name:'GPQA Diamond',          n:198, stock:74.24, apex:79.80, type:'win'},
+    {name:'MBPP+',                 n:378, stock:76.72, apex:78.57, type:'win'},
+    {name:'MATH-500',              n:500, stock:66.40, apex:68.00, type:'win'},
+    {name:'MMLU-Pro',              n:294, stock:79.25, apex:79.93, type:'win'},
+    {name:'128K NIAH',             n:15,  stock:100.00,apex:100.00,type:'tie'},
+    {name:'IFEval',                n:250, stock:43.20, apex:42.40, type:'dip'},
+    {name:'HumanEval+',            n:164, stock:90.85, apex:89.63, type:'dip'}
+  ];
+  var container = document.getElementById('cloudBars');
+  rows.forEach(function(r){
+    var delta = (r.apex - r.stock);
+    var badge = r.type === 'tie'
+      ? '<span class="delta tie">0.00% TIE</span>'
+      : '<span class="delta ' + r.type + '">' + (delta > 0 ? '+' : '') + delta.toFixed(2) + '%' + (r.type === 'dip' ? ' honest dip' : '') + '</span>';
+    var apexClass = r.type === 'dip' ? 'fill apex dip' : (r.type === 'tie' ? 'fill apex tie' : 'fill apex');
+    var row = document.createElement('div');
+    row.className = 'brow';
+    row.innerHTML =
+      '<div class="top"><div class="name">' + r.name + '<span>(' + r.n + ' tasks)</span></div>' + badge + '</div>' +
+      '<div class="bar"><div class="fill stock" data-w="' + r.stock + '"></div></div>' +
+      '<div class="barlabel"><span>Stock ' + r.stock.toFixed(2) + '%</span></div>' +
+      '<div class="bar"><div class="' + apexClass + '" data-w="' + r.apex + '"></div></div>' +
+      '<div class="barlabel"><span>Apex ' + r.apex.toFixed(2) + '%</span></div>';
+    container.appendChild(row);
+  });
+
+  function animateBars(){
+    container.querySelectorAll('.fill').forEach(function(f){
+      f.style.width = f.dataset.w + '%';
+    });
+  }
+  // Animate when scrolled into view (or immediately if visible)
+  var animated = false;
+  function maybeAnimate(){
+    if (animated) return;
+    var rect = container.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 60) {
+      animated = true;
+      setTimeout(animateBars, 120);
+      window.removeEventListener('scroll', maybeAnimate);
+    }
+  }
+  window.addEventListener('scroll', maybeAnimate);
+  maybeAnimate();
+
+  /* ---------- Benchmark tabs ---------- */
+  var btabs = document.querySelectorAll('.btab');
+  var bpanels = document.querySelectorAll('.bench-panel');
+  btabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      btabs.forEach(function(x){ x.classList.remove('active'); });
+      bpanels.forEach(function(p){ p.classList.remove('active'); });
+      t.classList.add('active');
+      document.querySelector('.bench-panel[data-bench="'+t.dataset.bench+'"]').classList.add('active');
+      if (t.dataset.bench === 'cloud') { animated = false; maybeAnimate(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
