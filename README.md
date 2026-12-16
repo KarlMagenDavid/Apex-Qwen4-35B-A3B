@@ -28,7 +28,7 @@ This repository contains every raw per-question benchmark JSON, training/eval/me
 | **MATH-500** | `500` (full) | `66.40%` (`332/500`) | **`68.00%`** (`340/500`) | **`+1.60%`** | `+8` extra exact symbolic wins |
 | **MMLU-Pro** | `294` (stratified subset) | `79.25%` (`233/294`) | **`79.93%`** (`235/294`) | **`+0.68%`** | Rescued from `-14%` Vision drop (`9→4` loops) |
 | **128K NIAH** | `15` (32K–128K) | `100.00%` (`15/15`) | **`100.00%`** (`15/15`) | **`0.00%`** | 100% long-context retention |
-| **IFEval** *(custom strict parser*)* | `250` (subset) | **`43.20%`** (`108/250`) | `42.40%` (`106/250`) | `-0.80%` | `-2` tasks (`4→9` loops) |
+| **IFEval** *(custom strict parser\*)* | `250` (subset) | **`43.20%`** (`108/250`) | `42.40%` (`106/250`) | `-0.80%` | `-2` tasks (`4→9` loops) |
 | **HumanEval+** | `164` (full) | **`90.85%`** (`149/164`) | `89.63%` (`147/164`) | `-1.22%` | `-2` tasks (`1→0` loops) |
 | **9-Suite Unweighted Mean** | `1,909` tasks | `70.63%` | **`74.31%`** | **`+3.68 pts`** | Exact `n` printed above; single `seed=42` |
 | **CJK Language Leaks** | `2,009` outputs | `9` (`0.45%`) | **`3` (`0.15%`)** | **`-66.7%`** | 3× cleaner English purity |
