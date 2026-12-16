@@ -1,0 +1,83 @@
+{
+  "model": "Apex-Qwen4-35B-A3B-MXFP8.basalt",
+  "endpoint": "http://127.0.0.1:8090/v1/chat/completions",
+  "passed": 5,
+  "total": 5,
+  "pct": 100.0,
+  "results": [
+    {
+      "label": "32K_single_mid",
+      "ok": true,
+      "prompt_tokens": 52752,
+      "completion_tokens": 206,
+      "wall_s": 3.13,
+      "prompt_per_second": 22730.1,
+      "predicted_per_second": 333.5,
+      "gpu_after": "31311 MiB, 32607 MiB, 94 %, 50.80",
+      "answer": "The secret launch verification code recorded in the logs is **APEX-OMEGA-4817**, found in LOG-00421 (\"CRITICAL VERIFICATION RECORD\").\n\nNote that this entry is formatted differently from all other log lines \u2014 it lacks the standard `REF-xxx | val=xxxx` fields \u2014 so it may warrant verification against y",
+      "expected": [
+        "APEX-OMEGA-4817"
+      ]
+    },
+    {
+      "label": "64K_single_deep",
+      "ok": true,
+      "prompt_tokens": 105849,
+      "completion_tokens": 31,
+      "wall_s": 4.66,
+      "prompt_per_second": 24089.4,
+      "predicted_per_second": 313.4,
+      "gpu_after": "31375 MiB, 32607 MiB, 89 %, 52.88",
+      "answer": "CALI-ORBIT-9274 \u2014 recorded in LOG-01313 as a \"CRITICAL VERIFICATION RECORD.\"",
+      "expected": [
+        "CALI-ORBIT-9274"
+      ]
+    },
+    {
+      "label": "128K_single_early",
+      "ok": true,
+      "prompt_tokens": 211619,
+      "completion_tokens": 34,
+      "wall_s": 9.53,
+      "prompt_per_second": 23107.8,
+      "predicted_per_second": 300.4,
+      "gpu_after": "31375 MiB, 32607 MiB, 84 %, 57.34",
+      "answer": "BLACKWELL-5090-3319 \u2014 recorded in LOG-00606 as a \"CRITICAL VERIFICATION RECORD.\"",
+      "expected": [
+        "BLACKWELL-5090-3319"
+      ]
+    },
+    {
+      "label": "128K_multi_3x",
+      "ok": true,
+      "prompt_tokens": 201238,
+      "completion_tokens": 93,
+      "wall_s": 9.83,
+      "prompt_per_second": 23031.8,
+      "predicted_per_second": 103.3,
+      "gpu_after": "31345 MiB, 32607 MiB, 92 %, 59.68",
+      "answer": "ALPHA=7741, BETA=3092, GAMMA=8845, SUM=19678",
+      "expected": [
+        "7741",
+        "3092",
+        "8845",
+        "19678"
+      ]
+    },
+    {
+      "label": "248K_ceiling_deep",
+      "ok": true,
+      "prompt_tokens": 244414,
+      "completion_tokens": 13,
+      "wall_s": 16.53,
+      "prompt_per_second": 15054.4,
+      "predicted_per_second": 76.7,
+      "gpu_after": "31325 MiB, 32607 MiB, 91 %, 64.11",
+      "answer": "HYPER-DFLASH-6604",
+      "expected": [
+        "HYPER-DFLASH-6604"
+      ]
+    }
+  ],
+  "utc": "2026-12-16T02:13:30Z"
+}

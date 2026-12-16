@@ -45,6 +45,8 @@ This repository contains **every raw per-question benchmark JSON, training/eval/
 | **Full-Spectrum 40** (`high`) | `38/40` (`95.0%`, `123.0s`) | `37/40` (`92.5%`, **`55.7s`**) | **`2.21×` faster**, `0` loops, `0` CJK, `5/5` on 6/8 axes |
 | **Local 280-Task Quant Proof** (`high`) | `239/280` (`85.4%`) | **`242/280` (`86.4%`)** | `HumanEval 75/80 (+6.3%)`, `MBPP 48/60`, `MMLU-STEM 51/60` |
 | **Custom `DFlash 2` Peak Speed** | ~488–519 tok/s | **Up to `776.9 tok/s`** *(650 code / 730 2-slot)* | **`77–94%` acceptance**, `0.0 GiB` SSD spill, `0.0%` PCIe |
+| **RTX 5090 `52K–244K` NIAH** | Live `262K`-Ctx Stress (`MXFP8`) | — | **`5/5 (100.0%)`** *(up to **`244,414` tok**)* | **`24,089 tok/s` pp!** | `201K` 3-needle sum in `9.8s`; `244K` in `16.5s`, `0.0 GiB` SSD |
+| **10-Test Agent/Vision Torture** | 35-Tool, Prompt-Inj, Sycophancy, 4-Img Vision | — | **`10/10 (100.0%)`** in **`15s`** | **`0.0px` GUI center!** | Up to `636 tok/s` vision invoice audit; `531 tok/s` exec TTL-LRU |
 | **Abliterated Twin Sanity Gate** | — | **`0/8` refusals, `3/4 → 3/4` IQ** | `52` matrices (L10–35, `max_rel_delta=0.0290`), `0` loops/CJK |
 
 ---
