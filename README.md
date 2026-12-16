@@ -59,7 +59,7 @@ This repository contains **every raw per-question benchmark JSON, training/eval/
 | **RTX 5080 / 4090 (24 GB)** | `NVFP4 .basalt` (`35 GB`) or `GGUF Q4_K_M` (`34 GB`) | `~21–23 GB` VRAM | `llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M --ctx-size 65536 --flash-attn --jinja` |
 | **12–16 GB GPU + DDR5** | `GGUF Q4_K_M` (`34 GB`, MoE offload) | `12–16 GB` VRAM + `22 GB` RAM | `llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M -ngl 99 -ot "\.ffn_.*_exps\.=CPU" --ctx-size 65536 --flash-attn --jinja` |
 | **Mac Studio (48–64 GB+ Unified)** | `MLX 4-bit` (`30 GB`) / `8-bit` (`56 GB`) | `30–56 GB` Unified | [`unreal36/Apex-Qwen4-35B-A3B-MLX`](https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B-MLX) |
-| **H100 / H200 / Server** | `BF16` (`70 GB`) / `FP8` (`37 GB`) + `dflash2/` | `38–76 GB` VRAM | [`unreal36/Apex-Qwen4-35B-A3B-FP8`](https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B-FP8) |
+| **H100 / H200 / Server** | `BF16` (`105.8 GiB`) / `FP8` (`75.9 GiB`, `81.4 GB` w/ BF16 PLE) + `dflash2/` | `80–115 GB` VRAM | [`unreal36/Apex-Qwen4-35B-A3B-FP8`](https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B-FP8) |
 | **Unrestricted Companion** | Norm-Preserving `BF16` + `MXFP8 .basalt` (`47.794 GiB`) + `GGUF` | `0/8` refusals, `0` IQ drop | [`unreal36/Apex-Qwen4-35B-A3B-Abliterated`](https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B-Abliterated) |
 
 ---
