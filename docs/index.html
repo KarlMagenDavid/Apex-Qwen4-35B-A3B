@@ -186,10 +186,10 @@
     <span class="badge hl">APACHE 2.0</span>
     <span class="badge hl">FULL-BF16 FSDP2</span>
     <span class="badge hl">SPLIT-TOWER TIES/LINEAR</span>
-    <span class="badge hl">BUILT BY APEX ITSELF ON 1× RTX 5090</span>
+    <span class="badge hl">PAGE CODED BY APEX ON 1× RTX 5090</span>
   </div>
   <h1>unreal36/Apex-Qwen4-35B-A3B</h1>
-  <p class="sub">A 35B-MoE / 3B-active model post-trained by <b style="color:var(--text)">Apex itself</b> — a LA general contractor by day, indie open-source AI builder by night. Zero cherry-picking: honest wins, honest ties, honest dips.</p>
+  <p class="sub">A 35B-MoE / 3B-active model post-trained by <b style="color:var(--text)">Karl MagenDavid (unreal36)</b> — an LA general contractor by day, indie open-source AI builder by night. Zero cherry-picking: honest wins, honest ties, honest dips.</p>
 
   <div class="kpis">
     <div class="kpi"><div class="v">79.80%</div><div class="l">GPQA Diamond</div><div class="d">▲ +5.56% vs stock</div></div>
@@ -224,7 +224,7 @@
 
       <!-- Panel 0 -->
       <div class="panel active" data-panel="0">
-        <div class="fmt">Format: <b class="model-name">Apex-Qwen4-35B-A3B-MXFP8.basalt</b> (<b>48.085 GiB</b>)</div>
+        <div class="fmt" id="fmt0">Format: <b>Apex-Qwen4-35B-A3B-MXFP8.basalt</b> (<b>48.085 GiB</b>)</div>
         <div class="stats">
           <div class="stat"><div class="k">VRAM Weights</div><div class="v cyan">28.3 GiB</div></div>
           <div class="stat"><div class="k">RAM</div><div class="v">5.5 GiB</div></div>
@@ -240,7 +240,7 @@
 
       <!-- Panel 1 -->
       <div class="panel" data-panel="1">
-        <div class="fmt">Format: <b class="model-name">Apex-Qwen4-35B-A3B-NVFP4.basalt</b> (<b>35.0 GiB</b>) or <b>GGUF Q4_K_M</b> (<b>34 GB</b>)</div>
+        <div class="fmt" id="fmt1">Format: <b>Apex-Qwen4-35B-A3B-NVFP4.basalt</b> (<b>35.0 GiB</b>) or <b>GGUF Q4_K_M</b> (<b>34 GB</b>)</div>
         <div class="stats">
           <div class="stat"><div class="k">VRAM</div><div class="v cyan">~21–23 GB</div></div>
           <div class="stat"><div class="k">Quant</div><div class="v">NVFP4 / Q4_K_M</div></div>
@@ -254,7 +254,7 @@
 
       <!-- Panel 2 -->
       <div class="panel" data-panel="2">
-        <div class="fmt">Format: <b class="model-name">GGUF Q4_K_M</b> (<b>34 GB</b>) — MoE expert offload + <b>861 MB</b> mmproj + <b>3.6 GB</b> mtp</div>
+        <div class="fmt" id="fmt2">Format: <b>GGUF Q4_K_M</b> (<b>34 GB</b>) — MoE expert offload + <b>861 MB</b> mmproj + <b>3.6 GB</b> mtp</div>
         <div class="stats">
           <div class="stat"><div class="k">VRAM</div><div class="v cyan">12–16 GB</div></div>
           <div class="stat"><div class="k">RAM</div><div class="v">22 GB</div></div>
@@ -268,7 +268,7 @@
 
       <!-- Panel 3 -->
       <div class="panel" data-panel="3">
-        <div class="fmt">Format: <b class="model-name">MLX 4-bit</b> (<b>30 GB</b>) or <b>MLX 8-bit</b> (<b>56 GB</b>) — repo <b>unreal36/Apex-Qwen4-35B-A3B-MLX</b></div>
+        <div class="fmt" id="fmt3">Format: <b>MLX 4-bit</b> (<b>30 GB</b>) or <b>MLX 8-bit</b> (<b>56 GB</b>) — repo <b>unreal36/Apex-Qwen4-35B-A3B-MLX</b></div>
         <div class="stats">
           <div class="stat"><div class="k">4-bit</div><div class="v cyan">30 GB</div></div>
           <div class="stat"><div class="k">8-bit</div><div class="v">56 GB</div></div>
@@ -282,7 +282,7 @@
 
       <!-- Panel 4 -->
       <div class="panel" data-panel="4">
-        <div class="fmt">Format: <b class="model-name">Block-128 E4M3 FP8</b> (<b>75.9 GiB / 81.4 GB</b> w/ BF16 PLE) or <b>BF16</b> (<b>105.8 GiB</b>) + standalone <b>dflash2/</b> (<b>756 MB</b>)</div>
+        <div class="fmt" id="fmt4">Format: <b>Block-128 E4M3 FP8</b> (<b>75.9 GiB / 81.4 GB</b> w/ BF16 PLE) or <b>BF16</b> (<b>105.8 GiB</b>) + standalone <b>dflash2/</b> (<b>756 MB</b>)</div>
         <div class="stats">
           <div class="stat"><div class="k">FP8</div><div class="v cyan">75.9 GiB</div></div>
           <div class="stat"><div class="k">BF16</div><div class="v">105.8 GiB</div></div>
@@ -340,11 +340,11 @@
   <!-- ============ LESSONS + FOUNDRY ============ -->
   <section id="lessons">
     <div class="sec-head"><div class="dot"></div><h2>3 Real Engineering Lessons</h2></div>
-    <p class="sec-sub">Hard-won knowledge from training a 35B MoE on a single consumer GPU.</p>
+    <p class="sec-sub">Hard-won discoveries from post-training a 35B MoE across Full-BF16 FSDP2, Vision, DPO, 4K→8K RL, and DFlash 2.</p>
     <div class="lessons">
-      <div class="lesson"><div class="num">1</div><h3>Split-tower LoRA beats fused for ties & linears</h3><p>Fusing tie_word_embeddings and lm_head into one adapter silently corrupted gradients. Splitting them into separate towers restored clean signal and unlocked full BF16 FSDP2 training.</p></div>
-      <div class="lesson"><div class="num">2</div><h3>MoE expert offload is free lunch on 3B-active models</h3><p>Because only 3B params are active per token, pushing inactive experts to CPU RAM costs almost nothing in throughput — turning a 12–16 GB GPU into a 35B-class rig.</p></div>
-      <div class="lesson"><div class="num">3</div><h3>Report the dips or it's marketing</h3><p>IFEval (-0.80%) and HumanEval+ (-1.22%) got real numbers, not rounding. Trustworthy evals beat flattering ones — every delta on this page is verifiable from the repo.</p></div>
+      <div class="lesson"><div class="num">1</div><h3>4-bit QLoRA erased 76–86% of MoE RL/DPO deltas</h3><p>NF4 dequantization rounding silently wiped out surgical MoE updates during merge. Switching every stage to native Full-BF16 FSDP2 preserved 99.1% SFT and 99.9% Vision deltas cleanly.</p></div>
+      <div class="lesson"><div class="num">2</div><h3>Split-Tower merging rescued -14% MMLU-Pro Vision loss</h3><p>Joint Vision training boosted ScreenSpot +28.8% but tanked MMLU-Pro -14%. Keeping 100% of our 111 Full-BF16 <code>visual.*</code> tensors while TIES/Linear-merging the 4K→8K RL LLM flipped it into +5.56% GPQA Diamond (79.80%) + +18.75% ScreenSpot!</p></div>
+      <div class="lesson"><div class="num">3</div><h3>TRL deadlock patch + custom DFlash 2 (-23.0% loss)</h3><p>A 2-line fix to TRL's <code>AsyncGRPOTrainer</code> unlocked 4K→8K RL rollouts, and distilling DFlash 2 via Qwen4's exact <code>attn_hyper_connection</code> tap cut drafter loss -23.0% → up to 776.9 tok/s on 1× RTX 5090.</p></div>
     </div>
 
     <div class="foundry">
@@ -401,22 +401,40 @@
     document.body.removeChild(ta); cb();
   }
 
-  /* ---------- Abliterated twin toggle ---------- */
+  /* ---------- Abliterated twin toggle (bidirectional & exact repo paths) ---------- */
   var abl = document.getElementById('ablToggle');
-  var nameEls = document.querySelectorAll('.model-name');
+  var cfg = {
+    base: {
+      fmt0: 'Format: <b>Apex-Qwen4-35B-A3B-MXFP8.basalt</b> (<b>48.085 GiB</b>)',
+      cmd0: 'basalt serve --model Apex-Qwen4-35B-A3B-MXFP8.basalt --max-context 262144 --max-running 2 --vision dynamic --media-cache --resident-budget-gib 48',
+      fmt1: 'Format: <b>Apex-Qwen4-35B-A3B-NVFP4.basalt</b> (<b>35.0 GiB</b>) or <b>GGUF Q4_K_M</b> (<b>34 GB</b>)',
+      cmd1: 'llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M --ctx-size 65536 --flash-attn --jinja',
+      fmt2: 'Format: <b>GGUF Q4_K_M</b> (<b>34 GB</b>) — MoE expert offload + <b>861 MB</b> mmproj + <b>3.6 GB</b> mtp',
+      cmd2: 'llama-server -hf unreal36/Apex-Qwen4-35B-A3B-GGUF:Q4_K_M -ngl 99 -ot "\\.ffn_.*_exps\\.=CPU" --ctx-size 65536 --flash-attn --jinja',
+      fmt3: 'Format: <b>MLX 4-bit</b> (<b>30 GB</b>) or <b>MLX 8-bit</b> (<b>56 GB</b>) — repo <b>unreal36/Apex-Qwen4-35B-A3B-MLX</b>',
+      cmd3: 'mlx_lm.server --model unreal36/Apex-Qwen4-35B-A3B-MLX',
+      fmt4: 'Format: <b>Block-128 E4M3 FP8</b> (<b>75.9 GiB / 81.4 GB</b> w/ BF16 PLE) or <b>BF16</b> (<b>105.8 GiB</b>) + standalone <b>dflash2/</b> (<b>756 MB</b>)',
+      cmd4: 'vllm serve unreal36/Apex-Qwen4-35B-A3B-FP8 --max-model-len 131072'
+    },
+    ablit: {
+      fmt0: 'Format: <b>Apex-Qwen4-35B-A3B-Abliterated-MXFP8.basalt</b> (<b>47.794 GiB</b>) — 0/8 refusals, 0 IQ drop',
+      cmd0: 'basalt serve --model Apex-Qwen4-35B-A3B-Abliterated-MXFP8.basalt --max-context 262144 --max-running 2 --vision dynamic --media-cache --resident-budget-gib 48',
+      fmt1: 'Format: <b>Abliterated GGUF Q4_K_M</b> (inside <b>unreal36/Apex-Qwen4-35B-A3B-Abliterated</b>)',
+      cmd1: 'llama-server -hf unreal36/Apex-Qwen4-35B-A3B-Abliterated:Q4_K_M --ctx-size 65536 --flash-attn --jinja',
+      fmt2: 'Format: <b>Abliterated GGUF Q4_K_M</b> — MoE expert offload (<b>unreal36/Apex-Qwen4-35B-A3B-Abliterated</b>)',
+      cmd2: 'llama-server -hf unreal36/Apex-Qwen4-35B-A3B-Abliterated:Q4_K_M -ngl 99 -ot "\\.ffn_.*_exps\\.=CPU" --ctx-size 65536 --flash-attn --jinja',
+      fmt3: 'Format: <b>Abliterated GGUF Q4_K_M / Q8_0</b> on macOS llama.cpp (MLX 4-bit/8-bit is flagship repo; convert from Abliterated BF16 if needed)',
+      cmd3: 'llama-server -hf unreal36/Apex-Qwen4-35B-A3B-Abliterated:Q8_0 --ctx-size 65536 --flash-attn --jinja',
+      fmt4: 'Format: <b>Abliterated BF16</b> (<b>105.8 GiB</b>) — repo <b>unreal36/Apex-Qwen4-35B-A3B-Abliterated</b>',
+      cmd4: 'vllm serve unreal36/Apex-Qwen4-35B-A3B-Abliterated --max-model-len 131072'
+    }
+  };
   abl.addEventListener('change', function(){
-    var on = abl.checked;
-    nameEls.forEach(function(el){
-      el.textContent = el.textContent.replace(/Apex-Qwen4-35B-A3B(?!-Abliterated)/g, 'Apex-Qwen4-35B-A3B-Abliterated');
-    });
-    // Also update commands referencing the repo
-    ['cmd1','cmd2','cmd3','cmd4'].forEach(function(id){
-      var el = document.getElementById(id);
-      el.textContent = el.textContent
-        .replace(/unreal36\/Apex-Qwen4-35B-A3B-GGUF/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-GGUF')
-        .replace(/unreal36\/Apex-Qwen4-35B-A3B-MLX/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-MLX')
-        .replace(/unreal36\/Apex-Qwen4-35B-A3B-FP8/g, 'unreal36/Apex-Qwen4-35B-A3B-Abliterated-FP8');
-    });
+    var mode = abl.checked ? cfg.ablit : cfg.base;
+    for (var i = 0; i <= 4; i++) {
+      document.getElementById('fmt' + i).innerHTML = mode['fmt' + i];
+      document.getElementById('cmd' + i).textContent = mode['cmd' + i];
+    }
   });
 
   /* ---------- Benchmark data & bars ---------- */
