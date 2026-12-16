@@ -1,0 +1,8176 @@
+{
+  "suite": "ifeval_official_lm_eval",
+  "model": "qwen4-35b-mxfp8",
+  "n_prompts": 541,
+  "n_instructions": 834,
+  "elapsed_s": 886.11,
+  "metrics": {
+    "prompt_level_strict_acc": 80.04,
+    "inst_level_strict_acc": 85.85,
+    "prompt_level_loose_acc": 83.92,
+    "inst_level_loose_acc": 88.85,
+    "total_tokens": 450026
+  },
+  "results": [
+    {
+      "key": 1000,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        false,
+        true
+      ],
+      "completion_tokens": 2033,
+      "latency_s": 26.119
+    },
+    {
+      "key": 1001,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1075,
+      "latency_s": 22.737
+    },
+    {
+      "key": 1005,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 667,
+      "latency_s": 2.022
+    },
+    {
+      "key": 1012,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 301,
+      "latency_s": 1.028
+    },
+    {
+      "key": 1019,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 106,
+      "latency_s": 0.523
+    },
+    {
+      "key": 102,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 610,
+      "latency_s": 2.358
+    },
+    {
+      "key": 1021,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 765,
+      "latency_s": 4.003
+    },
+    {
+      "key": 1040,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true,
+        true
+      ],
+      "completion_tokens": 623,
+      "latency_s": 2.569
+    },
+    {
+      "key": 1051,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 286,
+      "latency_s": 1.413
+    },
+    {
+      "key": 1069,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1242,
+      "latency_s": 5.043
+    },
+    {
+      "key": 1072,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1030,
+      "latency_s": 4.514
+    },
+    {
+      "key": 1075,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.811
+    },
+    {
+      "key": 1082,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 458,
+      "latency_s": 2.154
+    },
+    {
+      "key": 1087,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1373,
+      "latency_s": 6.728
+    },
+    {
+      "key": 1092,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 367,
+      "latency_s": 1.57
+    },
+    {
+      "key": 1094,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 520,
+      "latency_s": 2.205
+    },
+    {
+      "key": 1098,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 78,
+      "latency_s": 0.399
+    },
+    {
+      "key": 1107,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 132,
+      "latency_s": 0.607
+    },
+    {
+      "key": 1108,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 706,
+      "latency_s": 3.249
+    },
+    {
+      "key": 1122,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 197,
+      "latency_s": 0.78
+    },
+    {
+      "key": 1127,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 381,
+      "latency_s": 1.851
+    },
+    {
+      "key": 1128,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 85,
+      "latency_s": 0.349
+    },
+    {
+      "key": 1129,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 411,
+      "latency_s": 1.751
+    },
+    {
+      "key": 1130,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1687,
+      "latency_s": 6.007
+    },
+    {
+      "key": 1131,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 883,
+      "latency_s": 3.569
+    },
+    {
+      "key": 1132,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 1067,
+      "latency_s": 4.385
+    },
+    {
+      "key": 1137,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 625,
+      "latency_s": 2.627
+    },
+    {
+      "key": 1139,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 268,
+      "latency_s": 0.691
+    },
+    {
+      "key": 1147,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 302,
+      "latency_s": 1.145
+    },
+    {
+      "key": 1148,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 270,
+      "latency_s": 1.095
+    },
+    {
+      "key": 1153,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 649,
+      "latency_s": 3.042
+    },
+    {
+      "key": 1154,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.251
+    },
+    {
+      "key": 1162,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 374,
+      "latency_s": 1.748
+    },
+    {
+      "key": 1174,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        false,
+        true
+      ],
+      "completion_tokens": 493,
+      "latency_s": 1.964
+    },
+    {
+      "key": 1180,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 593,
+      "latency_s": 2.971
+    },
+    {
+      "key": 1187,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 168,
+      "latency_s": 0.599
+    },
+    {
+      "key": 1203,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.421
+    },
+    {
+      "key": 1216,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false
+      ],
+      "inst_loose": [
+        false,
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 9.826
+    },
+    {
+      "key": 1217,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 272,
+      "latency_s": 1.093
+    },
+    {
+      "key": 1219,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 511,
+      "latency_s": 2.278
+    },
+    {
+      "key": 122,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 911,
+      "latency_s": 3.587
+    },
+    {
+      "key": 1220,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 448,
+      "latency_s": 1.8
+    },
+    {
+      "key": 1233,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 286,
+      "latency_s": 0.91
+    },
+    {
+      "key": 1236,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 472,
+      "latency_s": 2.325
+    },
+    {
+      "key": 1237,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 511,
+      "latency_s": 2.387
+    },
+    {
+      "key": 1242,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 84,
+      "latency_s": 0.333
+    },
+    {
+      "key": 1246,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 921,
+      "latency_s": 3.632
+    },
+    {
+      "key": 1248,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 594,
+      "latency_s": 2.726
+    },
+    {
+      "key": 1251,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.0
+    },
+    {
+      "key": 1258,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 980,
+      "latency_s": 4.065
+    },
+    {
+      "key": 1259,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1570,
+      "latency_s": 5.238
+    },
+    {
+      "key": 1262,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 174,
+      "latency_s": 0.972
+    },
+    {
+      "key": 1265,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1038,
+      "latency_s": 4.865
+    },
+    {
+      "key": 1268,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 237,
+      "latency_s": 1.116
+    },
+    {
+      "key": 127,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1560,
+      "latency_s": 6.715
+    },
+    {
+      "key": 1281,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 809,
+      "latency_s": 2.8
+    },
+    {
+      "key": 1286,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 578,
+      "latency_s": 2.452
+    },
+    {
+      "key": 1287,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 755,
+      "latency_s": 3.228
+    },
+    {
+      "key": 13,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.218
+    },
+    {
+      "key": 1300,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        false,
+        true
+      ],
+      "completion_tokens": 1910,
+      "latency_s": 5.365
+    },
+    {
+      "key": 1305,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 145,
+      "latency_s": 0.607
+    },
+    {
+      "key": 1307,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 9.071
+    },
+    {
+      "key": 1314,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1080,
+      "latency_s": 4.557
+    },
+    {
+      "key": 1322,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 878,
+      "latency_s": 3.374
+    },
+    {
+      "key": 1325,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 820,
+      "latency_s": 3.908
+    },
+    {
+      "key": 1332,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 682,
+      "latency_s": 2.372
+    },
+    {
+      "key": 1342,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        false,
+        true
+      ],
+      "completion_tokens": 892,
+      "latency_s": 4.004
+    },
+    {
+      "key": 1348,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 432,
+      "latency_s": 1.481
+    },
+    {
+      "key": 136,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 121,
+      "latency_s": 0.456
+    },
+    {
+      "key": 1361,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1507,
+      "latency_s": 5.159
+    },
+    {
+      "key": 1367,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.25
+    },
+    {
+      "key": 1372,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 860,
+      "latency_s": 3.807
+    },
+    {
+      "key": 1375,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 612,
+      "latency_s": 2.069
+    },
+    {
+      "key": 1377,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1817,
+      "latency_s": 6.981
+    },
+    {
+      "key": 1379,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 576,
+      "latency_s": 2.057
+    },
+    {
+      "key": 1381,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 548,
+      "latency_s": 2.318
+    },
+    {
+      "key": 1389,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1025,
+      "latency_s": 3.276
+    },
+    {
+      "key": 1392,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 746,
+      "latency_s": 2.939
+    },
+    {
+      "key": 1393,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 583,
+      "latency_s": 2.312
+    },
+    {
+      "key": 1402,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1440,
+      "latency_s": 4.725
+    },
+    {
+      "key": 1418,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 572,
+      "latency_s": 1.596
+    },
+    {
+      "key": 142,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 461,
+      "latency_s": 2.093
+    },
+    {
+      "key": 143,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 342,
+      "latency_s": 0.959
+    },
+    {
+      "key": 1436,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 1395,
+      "latency_s": 5.959
+    },
+    {
+      "key": 1446,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1195,
+      "latency_s": 5.151
+    },
+    {
+      "key": 1466,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 940,
+      "latency_s": 4.281
+    },
+    {
+      "key": 1476,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 113,
+      "latency_s": 0.506
+    },
+    {
+      "key": 1477,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 859,
+      "latency_s": 2.943
+    },
+    {
+      "key": 1480,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1010,
+      "latency_s": 4.403
+    },
+    {
+      "key": 1481,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 738,
+      "latency_s": 3.069
+    },
+    {
+      "key": 1498,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 924,
+      "latency_s": 3.669
+    },
+    {
+      "key": 1508,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 162,
+      "latency_s": 0.501
+    },
+    {
+      "key": 1512,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1107,
+      "latency_s": 3.433
+    },
+    {
+      "key": 1516,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 135,
+      "latency_s": 0.56
+    },
+    {
+      "key": 1518,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1917,
+      "latency_s": 6.35
+    },
+    {
+      "key": 152,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1544,
+      "latency_s": 7.108
+    },
+    {
+      "key": 1531,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1385,
+      "latency_s": 4.614
+    },
+    {
+      "key": 1535,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 118,
+      "latency_s": 0.51
+    },
+    {
+      "key": 1537,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1237,
+      "latency_s": 5.84
+    },
+    {
+      "key": 1546,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1027,
+      "latency_s": 3.647
+    },
+    {
+      "key": 1548,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 977,
+      "latency_s": 3.797
+    },
+    {
+      "key": 1551,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1083,
+      "latency_s": 4.065
+    },
+    {
+      "key": 1561,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 601,
+      "latency_s": 2.229
+    },
+    {
+      "key": 1566,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2006,
+      "latency_s": 7.903
+    },
+    {
+      "key": 1571,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 198,
+      "latency_s": 0.846
+    },
+    {
+      "key": 1580,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1094,
+      "latency_s": 4.224
+    },
+    {
+      "key": 1582,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 338,
+      "latency_s": 1.921
+    },
+    {
+      "key": 1591,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.87
+    },
+    {
+      "key": 1592,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 87,
+      "latency_s": 0.4
+    },
+    {
+      "key": 1593,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 269,
+      "latency_s": 1.088
+    },
+    {
+      "key": 16,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1031,
+      "latency_s": 4.296
+    },
+    {
+      "key": 1601,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 169,
+      "latency_s": 0.782
+    },
+    {
+      "key": 1609,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 532,
+      "latency_s": 2.098
+    },
+    {
+      "key": 1619,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 463,
+      "latency_s": 1.996
+    },
+    {
+      "key": 1620,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 481,
+      "latency_s": 1.872
+    },
+    {
+      "key": 1627,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true,
+        false
+      ],
+      "inst_loose": [
+        false,
+        true,
+        false
+      ],
+      "completion_tokens": 1476,
+      "latency_s": 6.385
+    },
+    {
+      "key": 1629,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 169,
+      "latency_s": 0.636
+    },
+    {
+      "key": 163,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 4.875
+    },
+    {
+      "key": 1634,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 376,
+      "latency_s": 1.827
+    },
+    {
+      "key": 164,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 737,
+      "latency_s": 2.808
+    },
+    {
+      "key": 1643,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.484
+    },
+    {
+      "key": 1644,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 469,
+      "latency_s": 2.186
+    },
+    {
+      "key": 1645,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 425,
+      "latency_s": 1.094
+    },
+    {
+      "key": 1646,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 709,
+      "latency_s": 2.985
+    },
+    {
+      "key": 1653,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 425,
+      "latency_s": 1.733
+    },
+    {
+      "key": 1656,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 307,
+      "latency_s": 1.373
+    },
+    {
+      "key": 1658,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 617,
+      "latency_s": 2.505
+    },
+    {
+      "key": 1659,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 663,
+      "latency_s": 2.776
+    },
+    {
+      "key": 1667,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1162,
+      "latency_s": 5.362
+    },
+    {
+      "key": 167,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.272
+    },
+    {
+      "key": 1670,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 971,
+      "latency_s": 3.93
+    },
+    {
+      "key": 1675,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 420,
+      "latency_s": 1.6
+    },
+    {
+      "key": 168,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1103,
+      "latency_s": 4.358
+    },
+    {
+      "key": 1686,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.53
+    },
+    {
+      "key": 1691,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.309
+    },
+    {
+      "key": 1705,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 528,
+      "latency_s": 1.581
+    },
+    {
+      "key": 1713,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1988,
+      "latency_s": 8.81
+    },
+    {
+      "key": 1730,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 731,
+      "latency_s": 3.015
+    },
+    {
+      "key": 1733,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1169,
+      "latency_s": 4.655
+    },
+    {
+      "key": 1738,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 290,
+      "latency_s": 0.899
+    },
+    {
+      "key": 1739,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 91,
+      "latency_s": 0.634
+    },
+    {
+      "key": 1746,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.826
+    },
+    {
+      "key": 1759,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.137
+    },
+    {
+      "key": 1773,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 526,
+      "latency_s": 2.287
+    },
+    {
+      "key": 1776,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 422,
+      "latency_s": 1.084
+    },
+    {
+      "key": 1779,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1223,
+      "latency_s": 5.638
+    },
+    {
+      "key": 1781,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1907,
+      "latency_s": 7.774
+    },
+    {
+      "key": 179,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.441
+    },
+    {
+      "key": 1793,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 704,
+      "latency_s": 2.809
+    },
+    {
+      "key": 1800,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 460,
+      "latency_s": 1.807
+    },
+    {
+      "key": 1802,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 509,
+      "latency_s": 1.976
+    },
+    {
+      "key": 181,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 792,
+      "latency_s": 3.897
+    },
+    {
+      "key": 1813,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 249,
+      "latency_s": 0.64
+    },
+    {
+      "key": 1823,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1416,
+      "latency_s": 3.801
+    },
+    {
+      "key": 1825,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        false
+      ],
+      "completion_tokens": 883,
+      "latency_s": 3.601
+    },
+    {
+      "key": 1834,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 844,
+      "latency_s": 3.744
+    },
+    {
+      "key": 1837,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1468,
+      "latency_s": 4.016
+    },
+    {
+      "key": 1843,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 80,
+      "latency_s": 0.351
+    },
+    {
+      "key": 1845,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 473,
+      "latency_s": 2.102
+    },
+    {
+      "key": 1857,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 234,
+      "latency_s": 0.841
+    },
+    {
+      "key": 1858,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 564,
+      "latency_s": 2.605
+    },
+    {
+      "key": 1879,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 5.541
+    },
+    {
+      "key": 1880,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1788,
+      "latency_s": 5.405
+    },
+    {
+      "key": 1883,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 1797,
+      "latency_s": 5.695
+    },
+    {
+      "key": 1886,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 215,
+      "latency_s": 0.95
+    },
+    {
+      "key": 1893,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 550,
+      "latency_s": 2.522
+    },
+    {
+      "key": 1897,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1455,
+      "latency_s": 4.325
+    },
+    {
+      "key": 19,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.74
+    },
+    {
+      "key": 1902,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 567,
+      "latency_s": 2.33
+    },
+    {
+      "key": 1906,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 169,
+      "latency_s": 0.833
+    },
+    {
+      "key": 1908,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1352,
+      "latency_s": 4.232
+    },
+    {
+      "key": 1922,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 325,
+      "latency_s": 1.138
+    },
+    {
+      "key": 1927,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 301,
+      "latency_s": 1.123
+    },
+    {
+      "key": 1928,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        false,
+        true
+      ],
+      "completion_tokens": 747,
+      "latency_s": 3.237
+    },
+    {
+      "key": 1934,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 219,
+      "latency_s": 1.028
+    },
+    {
+      "key": 1936,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 314,
+      "latency_s": 1.303
+    },
+    {
+      "key": 1939,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 444,
+      "latency_s": 1.804
+    },
+    {
+      "key": 1943,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 427,
+      "latency_s": 1.714
+    },
+    {
+      "key": 1944,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1285,
+      "latency_s": 5.472
+    },
+    {
+      "key": 1954,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 657,
+      "latency_s": 2.86
+    },
+    {
+      "key": 1964,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 1344,
+      "latency_s": 3.14
+    },
+    {
+      "key": 1967,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 290,
+      "latency_s": 1.578
+    },
+    {
+      "key": 1980,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 924,
+      "latency_s": 3.808
+    },
+    {
+      "key": 1996,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1632,
+      "latency_s": 7.023
+    },
+    {
+      "key": 1999,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 218,
+      "latency_s": 0.96
+    },
+    {
+      "key": 201,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.084
+    },
+    {
+      "key": 2010,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 859,
+      "latency_s": 3.806
+    },
+    {
+      "key": 2015,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 117,
+      "latency_s": 0.49
+    },
+    {
+      "key": 202,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 108,
+      "latency_s": 0.534
+    },
+    {
+      "key": 2023,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 803,
+      "latency_s": 3.568
+    },
+    {
+      "key": 2028,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 700,
+      "latency_s": 2.569
+    },
+    {
+      "key": 2034,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 192,
+      "latency_s": 0.901
+    },
+    {
+      "key": 2035,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 274,
+      "latency_s": 0.996
+    },
+    {
+      "key": 2041,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1167,
+      "latency_s": 5.264
+    },
+    {
+      "key": 2063,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 379,
+      "latency_s": 1.244
+    },
+    {
+      "key": 2069,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 196,
+      "latency_s": 0.806
+    },
+    {
+      "key": 2070,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 516,
+      "latency_s": 2.02
+    },
+    {
+      "key": 2071,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 313,
+      "latency_s": 1.293
+    },
+    {
+      "key": 2078,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 517,
+      "latency_s": 2.16
+    },
+    {
+      "key": 2084,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 699,
+      "latency_s": 2.662
+    },
+    {
+      "key": 209,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1118,
+      "latency_s": 4.305
+    },
+    {
+      "key": 2097,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 462,
+      "latency_s": 1.85
+    },
+    {
+      "key": 2100,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 191,
+      "latency_s": 0.924
+    },
+    {
+      "key": 2107,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 596,
+      "latency_s": 1.591
+    },
+    {
+      "key": 2118,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 787,
+      "latency_s": 3.316
+    },
+    {
+      "key": 2136,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 429,
+      "latency_s": 1.753
+    },
+    {
+      "key": 2139,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1323,
+      "latency_s": 5.094
+    },
+    {
+      "key": 2142,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1306,
+      "latency_s": 5.21
+    },
+    {
+      "key": 2143,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 260,
+      "latency_s": 1.102
+    },
+    {
+      "key": 2162,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 630,
+      "latency_s": 2.69
+    },
+    {
+      "key": 2164,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 547,
+      "latency_s": 2.19
+    },
+    {
+      "key": 2169,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 766,
+      "latency_s": 3.329
+    },
+    {
+      "key": 218,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1106,
+      "latency_s": 4.226
+    },
+    {
+      "key": 2180,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1391,
+      "latency_s": 4.152
+    },
+    {
+      "key": 219,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 145,
+      "latency_s": 0.709
+    },
+    {
+      "key": 2192,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 220,
+      "latency_s": 0.732
+    },
+    {
+      "key": 2195,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 392,
+      "latency_s": 1.989
+    },
+    {
+      "key": 2207,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 353,
+      "latency_s": 1.305
+    },
+    {
+      "key": 2209,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1435,
+      "latency_s": 5.615
+    },
+    {
+      "key": 2215,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 336,
+      "latency_s": 1.396
+    },
+    {
+      "key": 2216,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1644,
+      "latency_s": 6.573
+    },
+    {
+      "key": 2225,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 589,
+      "latency_s": 2.742
+    },
+    {
+      "key": 2229,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 854,
+      "latency_s": 3.746
+    },
+    {
+      "key": 2230,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 137,
+      "latency_s": 0.639
+    },
+    {
+      "key": 2239,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 118,
+      "latency_s": 0.498
+    },
+    {
+      "key": 2243,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 676,
+      "latency_s": 2.656
+    },
+    {
+      "key": 2245,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 452,
+      "latency_s": 1.599
+    },
+    {
+      "key": 2246,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 834,
+      "latency_s": 3.588
+    },
+    {
+      "key": 2247,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1395,
+      "latency_s": 6.662
+    },
+    {
+      "key": 2250,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 793,
+      "latency_s": 3.041
+    },
+    {
+      "key": 2253,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1768,
+      "latency_s": 6.47
+    },
+    {
+      "key": 2265,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 875,
+      "latency_s": 3.464
+    },
+    {
+      "key": 2266,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 253,
+      "latency_s": 0.937
+    },
+    {
+      "key": 2268,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 421,
+      "latency_s": 1.814
+    },
+    {
+      "key": 227,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 218,
+      "latency_s": 0.853
+    },
+    {
+      "key": 2273,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 5.937
+    },
+    {
+      "key": 2275,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.732
+    },
+    {
+      "key": 2284,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 586,
+      "latency_s": 2.765
+    },
+    {
+      "key": 2292,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1223,
+      "latency_s": 4.479
+    },
+    {
+      "key": 2299,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 860,
+      "latency_s": 3.344
+    },
+    {
+      "key": 2303,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 733,
+      "latency_s": 3.318
+    },
+    {
+      "key": 2304,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1535,
+      "latency_s": 6.298
+    },
+    {
+      "key": 2305,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 291,
+      "latency_s": 0.999
+    },
+    {
+      "key": 2309,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 943,
+      "latency_s": 3.824
+    },
+    {
+      "key": 2311,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 421,
+      "latency_s": 1.55
+    },
+    {
+      "key": 2314,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 31,
+      "latency_s": 0.166
+    },
+    {
+      "key": 2323,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 621,
+      "latency_s": 2.695
+    },
+    {
+      "key": 2324,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 314,
+      "latency_s": 1.176
+    },
+    {
+      "key": 2328,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1438,
+      "latency_s": 5.87
+    },
+    {
+      "key": 2337,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 524,
+      "latency_s": 1.693
+    },
+    {
+      "key": 2341,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 302,
+      "latency_s": 1.402
+    },
+    {
+      "key": 2350,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1911,
+      "latency_s": 5.012
+    },
+    {
+      "key": 2355,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 562,
+      "latency_s": 2.826
+    },
+    {
+      "key": 2357,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 752,
+      "latency_s": 3.744
+    },
+    {
+      "key": 2359,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 410,
+      "latency_s": 1.397
+    },
+    {
+      "key": 2362,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 393,
+      "latency_s": 1.321
+    },
+    {
+      "key": 2372,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 466,
+      "latency_s": 2.216
+    },
+    {
+      "key": 2374,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1224,
+      "latency_s": 4.677
+    },
+    {
+      "key": 2380,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 157,
+      "latency_s": 0.656
+    },
+    {
+      "key": 2381,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 662,
+      "latency_s": 2.534
+    },
+    {
+      "key": 2383,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 266,
+      "latency_s": 0.958
+    },
+    {
+      "key": 2386,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 346,
+      "latency_s": 1.588
+    },
+    {
+      "key": 2391,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 579,
+      "latency_s": 2.434
+    },
+    {
+      "key": 2392,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1945,
+      "latency_s": 4.692
+    },
+    {
+      "key": 2395,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 417,
+      "latency_s": 1.659
+    },
+    {
+      "key": 2396,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1408,
+      "latency_s": 4.717
+    },
+    {
+      "key": 2398,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 427,
+      "latency_s": 1.57
+    },
+    {
+      "key": 24,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 674,
+      "latency_s": 3.097
+    },
+    {
+      "key": 240,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 574,
+      "latency_s": 3.227
+    },
+    {
+      "key": 2404,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 324,
+      "latency_s": 1.109
+    },
+    {
+      "key": 2416,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 656,
+      "latency_s": 3.238
+    },
+    {
+      "key": 2417,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 454,
+      "latency_s": 1.397
+    },
+    {
+      "key": 2422,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 593,
+      "latency_s": 2.876
+    },
+    {
+      "key": 2432,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 365,
+      "latency_s": 1.327
+    },
+    {
+      "key": 2436,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 475,
+      "latency_s": 2.347
+    },
+    {
+      "key": 2439,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 196,
+      "latency_s": 0.81
+    },
+    {
+      "key": 2441,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 274,
+      "latency_s": 1.101
+    },
+    {
+      "key": 2447,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1908,
+      "latency_s": 6.017
+    },
+    {
+      "key": 2449,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.612
+    },
+    {
+      "key": 2457,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 318,
+      "latency_s": 1.416
+    },
+    {
+      "key": 2464,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1260,
+      "latency_s": 5.67
+    },
+    {
+      "key": 2465,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 492,
+      "latency_s": 1.744
+    },
+    {
+      "key": 2467,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 572,
+      "latency_s": 2.401
+    },
+    {
+      "key": 247,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.697
+    },
+    {
+      "key": 2471,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.31
+    },
+    {
+      "key": 2475,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 353,
+      "latency_s": 1.352
+    },
+    {
+      "key": 2482,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 294,
+      "latency_s": 1.142
+    },
+    {
+      "key": 2485,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 284,
+      "latency_s": 1.053
+    },
+    {
+      "key": 2497,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1001,
+      "latency_s": 3.911
+    },
+    {
+      "key": 2505,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 255,
+      "latency_s": 0.837
+    },
+    {
+      "key": 251,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1794,
+      "latency_s": 5.435
+    },
+    {
+      "key": 2515,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 561,
+      "latency_s": 2.572
+    },
+    {
+      "key": 2517,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 217,
+      "latency_s": 0.646
+    },
+    {
+      "key": 2531,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 437,
+      "latency_s": 1.769
+    },
+    {
+      "key": 2532,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 566,
+      "latency_s": 2.482
+    },
+    {
+      "key": 2534,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 706,
+      "latency_s": 2.677
+    },
+    {
+      "key": 2549,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 613,
+      "latency_s": 2.736
+    },
+    {
+      "key": 2563,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1283,
+      "latency_s": 4.439
+    },
+    {
+      "key": 2567,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1297,
+      "latency_s": 5.156
+    },
+    {
+      "key": 2571,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 310,
+      "latency_s": 1.591
+    },
+    {
+      "key": 2577,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 769,
+      "latency_s": 3.525
+    },
+    {
+      "key": 2583,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 274,
+      "latency_s": 1.077
+    },
+    {
+      "key": 2585,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 453,
+      "latency_s": 2.099
+    },
+    {
+      "key": 2589,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 484,
+      "latency_s": 1.935
+    },
+    {
+      "key": 2590,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1447,
+      "latency_s": 6.046
+    },
+    {
+      "key": 2591,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.228
+    },
+    {
+      "key": 2596,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 704,
+      "latency_s": 3.551
+    },
+    {
+      "key": 260,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 277,
+      "latency_s": 0.751
+    },
+    {
+      "key": 2602,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 690,
+      "latency_s": 2.501
+    },
+    {
+      "key": 2605,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1010,
+      "latency_s": 3.02
+    },
+    {
+      "key": 2616,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 528,
+      "latency_s": 2.191
+    },
+    {
+      "key": 2617,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 206,
+      "latency_s": 0.971
+    },
+    {
+      "key": 2622,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 601,
+      "latency_s": 2.502
+    },
+    {
+      "key": 2628,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 486,
+      "latency_s": 2.226
+    },
+    {
+      "key": 2637,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1494,
+      "latency_s": 6.123
+    },
+    {
+      "key": 2649,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 163,
+      "latency_s": 0.603
+    },
+    {
+      "key": 2653,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 662,
+      "latency_s": 2.905
+    },
+    {
+      "key": 2662,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 354,
+      "latency_s": 1.348
+    },
+    {
+      "key": 2667,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 150,
+      "latency_s": 0.665
+    },
+    {
+      "key": 2674,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 558,
+      "latency_s": 2.147
+    },
+    {
+      "key": 2677,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 674,
+      "latency_s": 2.556
+    },
+    {
+      "key": 2683,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        false
+      ],
+      "completion_tokens": 981,
+      "latency_s": 4.325
+    },
+    {
+      "key": 2685,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.885
+    },
+    {
+      "key": 2691,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 902,
+      "latency_s": 3.667
+    },
+    {
+      "key": 2704,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 608,
+      "latency_s": 2.011
+    },
+    {
+      "key": 2713,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 1102,
+      "latency_s": 3.785
+    },
+    {
+      "key": 2716,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 891,
+      "latency_s": 2.608
+    },
+    {
+      "key": 2724,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 9.731
+    },
+    {
+      "key": 2728,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 590,
+      "latency_s": 2.059
+    },
+    {
+      "key": 2736,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 584,
+      "latency_s": 2.73
+    },
+    {
+      "key": 2739,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 829,
+      "latency_s": 2.804
+    },
+    {
+      "key": 2749,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 731,
+      "latency_s": 2.857
+    },
+    {
+      "key": 2751,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1096,
+      "latency_s": 4.153
+    },
+    {
+      "key": 2752,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 522,
+      "latency_s": 2.121
+    },
+    {
+      "key": 2759,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 325,
+      "latency_s": 1.575
+    },
+    {
+      "key": 2765,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.311
+    },
+    {
+      "key": 2768,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 463,
+      "latency_s": 1.506
+    },
+    {
+      "key": 2779,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 498,
+      "latency_s": 1.341
+    },
+    {
+      "key": 2780,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 160,
+      "latency_s": 0.648
+    },
+    {
+      "key": 2785,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1384,
+      "latency_s": 5.78
+    },
+    {
+      "key": 2787,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 871,
+      "latency_s": 3.618
+    },
+    {
+      "key": 279,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 623,
+      "latency_s": 1.69
+    },
+    {
+      "key": 2790,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 773,
+      "latency_s": 3.613
+    },
+    {
+      "key": 2798,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 679,
+      "latency_s": 2.251
+    },
+    {
+      "key": 2801,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 66,
+      "latency_s": 0.234
+    },
+    {
+      "key": 2807,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 349,
+      "latency_s": 1.68
+    },
+    {
+      "key": 281,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 71,
+      "latency_s": 0.281
+    },
+    {
+      "key": 2811,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 903,
+      "latency_s": 3.393
+    },
+    {
+      "key": 2817,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 731,
+      "latency_s": 2.889
+    },
+    {
+      "key": 2820,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 857,
+      "latency_s": 2.782
+    },
+    {
+      "key": 2825,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 435,
+      "latency_s": 1.951
+    },
+    {
+      "key": 2828,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 9.126
+    },
+    {
+      "key": 2829,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 272,
+      "latency_s": 0.915
+    },
+    {
+      "key": 2832,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 470,
+      "latency_s": 1.948
+    },
+    {
+      "key": 2844,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1032,
+      "latency_s": 3.607
+    },
+    {
+      "key": 2849,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1829,
+      "latency_s": 6.701
+    },
+    {
+      "key": 2853,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 459,
+      "latency_s": 2.043
+    },
+    {
+      "key": 2857,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.751
+    },
+    {
+      "key": 2859,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 204,
+      "latency_s": 0.704
+    },
+    {
+      "key": 286,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 391,
+      "latency_s": 1.853
+    },
+    {
+      "key": 2870,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 913,
+      "latency_s": 3.019
+    },
+    {
+      "key": 2871,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.825
+    },
+    {
+      "key": 288,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 246,
+      "latency_s": 0.824
+    },
+    {
+      "key": 2880,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1191,
+      "latency_s": 4.091
+    },
+    {
+      "key": 2887,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 743,
+      "latency_s": 3.095
+    },
+    {
+      "key": 2889,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 217,
+      "latency_s": 0.838
+    },
+    {
+      "key": 2904,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.575
+    },
+    {
+      "key": 2905,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 636,
+      "latency_s": 2.709
+    },
+    {
+      "key": 2908,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 536,
+      "latency_s": 2.312
+    },
+    {
+      "key": 2909,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 727,
+      "latency_s": 3.014
+    },
+    {
+      "key": 2912,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1710,
+      "latency_s": 4.147
+    },
+    {
+      "key": 2918,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1346,
+      "latency_s": 4.412
+    },
+    {
+      "key": 292,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1306,
+      "latency_s": 5.598
+    },
+    {
+      "key": 2921,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 167,
+      "latency_s": 0.507
+    },
+    {
+      "key": 2925,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 485,
+      "latency_s": 1.988
+    },
+    {
+      "key": 2929,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 212,
+      "latency_s": 0.926
+    },
+    {
+      "key": 2941,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1891,
+      "latency_s": 5.959
+    },
+    {
+      "key": 2943,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 873,
+      "latency_s": 3.611
+    },
+    {
+      "key": 295,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1243,
+      "latency_s": 6.452
+    },
+    {
+      "key": 2957,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 561,
+      "latency_s": 1.685
+    },
+    {
+      "key": 296,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 237,
+      "latency_s": 0.881
+    },
+    {
+      "key": 2969,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 578,
+      "latency_s": 2.362
+    },
+    {
+      "key": 2977,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 311,
+      "latency_s": 1.31
+    },
+    {
+      "key": 2985,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 612,
+      "latency_s": 2.73
+    },
+    {
+      "key": 2997,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 664,
+      "latency_s": 2.613
+    },
+    {
+      "key": 30,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1543,
+      "latency_s": 6.601
+    },
+    {
+      "key": 3001,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 298,
+      "latency_s": 1.186
+    },
+    {
+      "key": 301,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 607,
+      "latency_s": 2.336
+    },
+    {
+      "key": 3025,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 210,
+      "latency_s": 0.944
+    },
+    {
+      "key": 3035,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1181,
+      "latency_s": 3.271
+    },
+    {
+      "key": 3041,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 495,
+      "latency_s": 2.028
+    },
+    {
+      "key": 3048,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.166
+    },
+    {
+      "key": 3057,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 326,
+      "latency_s": 1.542
+    },
+    {
+      "key": 3063,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1975,
+      "latency_s": 8.299
+    },
+    {
+      "key": 3069,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 480,
+      "latency_s": 1.862
+    },
+    {
+      "key": 3071,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.967
+    },
+    {
+      "key": 3073,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 453,
+      "latency_s": 1.827
+    },
+    {
+      "key": 3079,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 718,
+      "latency_s": 2.64
+    },
+    {
+      "key": 3081,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.183
+    },
+    {
+      "key": 3084,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 385,
+      "latency_s": 1.197
+    },
+    {
+      "key": 3089,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.479
+    },
+    {
+      "key": 3091,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 919,
+      "latency_s": 2.938
+    },
+    {
+      "key": 3098,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false,
+        false
+      ],
+      "completion_tokens": 517,
+      "latency_s": 2.107
+    },
+    {
+      "key": 3109,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 847,
+      "latency_s": 3.594
+    },
+    {
+      "key": 3112,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 564,
+      "latency_s": 2.567
+    },
+    {
+      "key": 3114,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1504,
+      "latency_s": 6.095
+    },
+    {
+      "key": 3126,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1474,
+      "latency_s": 5.562
+    },
+    {
+      "key": 3130,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1088,
+      "latency_s": 5.033
+    },
+    {
+      "key": 3131,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1416,
+      "latency_s": 5.311
+    },
+    {
+      "key": 3150,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 729,
+      "latency_s": 2.937
+    },
+    {
+      "key": 3156,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 522,
+      "latency_s": 1.98
+    },
+    {
+      "key": 3166,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1432,
+      "latency_s": 4.551
+    },
+    {
+      "key": 3186,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1513,
+      "latency_s": 6.952
+    },
+    {
+      "key": 3188,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1834,
+      "latency_s": 5.288
+    },
+    {
+      "key": 3191,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 943,
+      "latency_s": 4.044
+    },
+    {
+      "key": 3195,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 913,
+      "latency_s": 3.229
+    },
+    {
+      "key": 3198,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 285,
+      "latency_s": 1.032
+    },
+    {
+      "key": 32,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 857,
+      "latency_s": 3.171
+    },
+    {
+      "key": 3203,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 636,
+      "latency_s": 2.69
+    },
+    {
+      "key": 3204,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1081,
+      "latency_s": 5.415
+    },
+    {
+      "key": 321,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.393
+    },
+    {
+      "key": 322,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 482,
+      "latency_s": 1.753
+    },
+    {
+      "key": 3221,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1208,
+      "latency_s": 4.163
+    },
+    {
+      "key": 3223,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.631
+    },
+    {
+      "key": 3224,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 715,
+      "latency_s": 2.563
+    },
+    {
+      "key": 3241,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 666,
+      "latency_s": 4.001
+    },
+    {
+      "key": 3243,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 440,
+      "latency_s": 1.998
+    },
+    {
+      "key": 3245,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 992,
+      "latency_s": 4.445
+    },
+    {
+      "key": 3256,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 561,
+      "latency_s": 1.429
+    },
+    {
+      "key": 3263,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 704,
+      "latency_s": 2.603
+    },
+    {
+      "key": 3272,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 259,
+      "latency_s": 0.816
+    },
+    {
+      "key": 3276,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 272,
+      "latency_s": 1.14
+    },
+    {
+      "key": 3280,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 415,
+      "latency_s": 1.574
+    },
+    {
+      "key": 3281,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1019,
+      "latency_s": 3.741
+    },
+    {
+      "key": 3287,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 786,
+      "latency_s": 3.39
+    },
+    {
+      "key": 3294,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 388,
+      "latency_s": 1.449
+    },
+    {
+      "key": 3305,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1270,
+      "latency_s": 5.84
+    },
+    {
+      "key": 331,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1245,
+      "latency_s": 3.767
+    },
+    {
+      "key": 3311,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 598,
+      "latency_s": 2.959
+    },
+    {
+      "key": 3315,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.753
+    },
+    {
+      "key": 332,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 419,
+      "latency_s": 0.935
+    },
+    {
+      "key": 3323,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 92,
+      "latency_s": 0.352
+    },
+    {
+      "key": 3324,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 9.128
+    },
+    {
+      "key": 3326,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 888,
+      "latency_s": 3.08
+    },
+    {
+      "key": 3327,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 1542,
+      "latency_s": 5.766
+    },
+    {
+      "key": 3329,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1207,
+      "latency_s": 4.954
+    },
+    {
+      "key": 3335,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 956,
+      "latency_s": 4.633
+    },
+    {
+      "key": 334,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 85,
+      "latency_s": 0.406
+    },
+    {
+      "key": 3345,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 430,
+      "latency_s": 1.821
+    },
+    {
+      "key": 3350,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 551,
+      "latency_s": 2.06
+    },
+    {
+      "key": 3351,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 222,
+      "latency_s": 1.15
+    },
+    {
+      "key": 3362,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 218,
+      "latency_s": 0.82
+    },
+    {
+      "key": 3367,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 378,
+      "latency_s": 1.705
+    },
+    {
+      "key": 3369,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1290,
+      "latency_s": 4.782
+    },
+    {
+      "key": 337,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1680,
+      "latency_s": 6.666
+    },
+    {
+      "key": 3371,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 449,
+      "latency_s": 1.46
+    },
+    {
+      "key": 3376,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 265,
+      "latency_s": 1.026
+    },
+    {
+      "key": 3380,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 425,
+      "latency_s": 1.876
+    },
+    {
+      "key": 3386,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 371,
+      "latency_s": 1.245
+    },
+    {
+      "key": 340,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 156,
+      "latency_s": 0.535
+    },
+    {
+      "key": 3401,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.559
+    },
+    {
+      "key": 3407,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1686,
+      "latency_s": 3.699
+    },
+    {
+      "key": 3409,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 295,
+      "latency_s": 1.104
+    },
+    {
+      "key": 3414,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 403,
+      "latency_s": 1.936
+    },
+    {
+      "key": 3415,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 313,
+      "latency_s": 1.311
+    },
+    {
+      "key": 3424,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1403,
+      "latency_s": 6.123
+    },
+    {
+      "key": 3425,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.966
+    },
+    {
+      "key": 3428,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 489,
+      "latency_s": 1.66
+    },
+    {
+      "key": 3429,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false
+      ],
+      "inst_loose": [
+        false,
+        false
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.377
+    },
+    {
+      "key": 343,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 693,
+      "latency_s": 2.769
+    },
+    {
+      "key": 3434,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 470,
+      "latency_s": 2.275
+    },
+    {
+      "key": 3439,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.588
+    },
+    {
+      "key": 3442,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 91,
+      "latency_s": 0.35
+    },
+    {
+      "key": 3445,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 651,
+      "latency_s": 2.107
+    },
+    {
+      "key": 3453,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 918,
+      "latency_s": 3.719
+    },
+    {
+      "key": 3455,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 873,
+      "latency_s": 4.336
+    },
+    {
+      "key": 3456,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        false
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 4.331
+    },
+    {
+      "key": 3478,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 1794,
+      "latency_s": 5.251
+    },
+    {
+      "key": 3479,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 829,
+      "latency_s": 2.921
+    },
+    {
+      "key": 3484,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1490,
+      "latency_s": 5.518
+    },
+    {
+      "key": 349,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 124,
+      "latency_s": 0.503
+    },
+    {
+      "key": 3494,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 247,
+      "latency_s": 0.998
+    },
+    {
+      "key": 3502,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 512,
+      "latency_s": 2.94
+    },
+    {
+      "key": 3505,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 567,
+      "latency_s": 2.395
+    },
+    {
+      "key": 3506,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        false,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 7.162
+    },
+    {
+      "key": 3513,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1596,
+      "latency_s": 6.125
+    },
+    {
+      "key": 3518,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 751,
+      "latency_s": 2.251
+    },
+    {
+      "key": 3534,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        false
+      ],
+      "completion_tokens": 753,
+      "latency_s": 3.124
+    },
+    {
+      "key": 3536,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 713,
+      "latency_s": 2.263
+    },
+    {
+      "key": 3538,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1365,
+      "latency_s": 5.837
+    },
+    {
+      "key": 3540,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 691,
+      "latency_s": 2.663
+    },
+    {
+      "key": 3549,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 605,
+      "latency_s": 1.869
+    },
+    {
+      "key": 3557,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 705,
+      "latency_s": 2.786
+    },
+    {
+      "key": 3563,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 105,
+      "latency_s": 0.38
+    },
+    {
+      "key": 3565,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 442,
+      "latency_s": 2.037
+    },
+    {
+      "key": 3567,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1363,
+      "latency_s": 5.999
+    },
+    {
+      "key": 3569,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 652,
+      "latency_s": 2.832
+    },
+    {
+      "key": 357,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 524,
+      "latency_s": 2.185
+    },
+    {
+      "key": 3572,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 125,
+      "latency_s": 0.532
+    },
+    {
+      "key": 3595,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 84,
+      "latency_s": 0.412
+    },
+    {
+      "key": 3606,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1452,
+      "latency_s": 6.042
+    },
+    {
+      "key": 3608,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.871
+    },
+    {
+      "key": 3615,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 955,
+      "latency_s": 4.433
+    },
+    {
+      "key": 3617,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        false
+      ],
+      "inst_loose": [
+        false
+      ],
+      "completion_tokens": 106,
+      "latency_s": 0.426
+    },
+    {
+      "key": 3619,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 818,
+      "latency_s": 2.225
+    },
+    {
+      "key": 3623,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        false,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 183,
+      "latency_s": 0.969
+    },
+    {
+      "key": 3624,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 621,
+      "latency_s": 2.514
+    },
+    {
+      "key": 3629,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 771,
+      "latency_s": 3.328
+    },
+    {
+      "key": 3631,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 378,
+      "latency_s": 1.407
+    },
+    {
+      "key": 3633,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1584,
+      "latency_s": 5.919
+    },
+    {
+      "key": 3644,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.66
+    },
+    {
+      "key": 3653,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 6.914
+    },
+    {
+      "key": 3669,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1699,
+      "latency_s": 7.093
+    },
+    {
+      "key": 3672,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 107,
+      "latency_s": 0.516
+    },
+    {
+      "key": 3680,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        false
+      ],
+      "completion_tokens": 1027,
+      "latency_s": 4.71
+    },
+    {
+      "key": 3682,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1099,
+      "latency_s": 3.803
+    },
+    {
+      "key": 3690,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1032,
+      "latency_s": 3.867
+    },
+    {
+      "key": 3691,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 652,
+      "latency_s": 2.073
+    },
+    {
+      "key": 3697,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 2048,
+      "latency_s": 8.152
+    },
+    {
+      "key": 3703,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 166,
+      "latency_s": 0.678
+    },
+    {
+      "key": 3709,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 219,
+      "latency_s": 0.911
+    },
+    {
+      "key": 371,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 365,
+      "latency_s": 1.346
+    },
+    {
+      "key": 3710,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 832,
+      "latency_s": 3.754
+    },
+    {
+      "key": 3718,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": false,
+      "inst_strict": [
+        true,
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true,
+        false
+      ],
+      "completion_tokens": 882,
+      "latency_s": 3.612
+    },
+    {
+      "key": 3719,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 725,
+      "latency_s": 2.784
+    },
+    {
+      "key": 3724,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true,
+        true
+      ],
+      "completion_tokens": 121,
+      "latency_s": 0.579
+    },
+    {
+      "key": 3732,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 1900,
+      "latency_s": 7.378
+    },
+    {
+      "key": 3739,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 135,
+      "latency_s": 0.466
+    },
+    {
+      "key": 374,
+      "passed": false,
+      "prompt_strict": false,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        false
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 325,
+      "latency_s": 0.989
+    },
+    {
+      "key": 3743,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 367,
+      "latency_s": 1.275
+    },
+    {
+      "key": 3744,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1872,
+      "latency_s": 8.678
+    },
+    {
+      "key": 3748,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true,
+        true
+      ],
+      "inst_loose": [
+        true,
+        true
+      ],
+      "completion_tokens": 1133,
+      "latency_s": 3.251
+    },
+    {
+      "key": 3749,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 61,
+      "latency_s": 0.297
+    },
+    {
+      "key": 3750,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 482,
+      "latency_s": 2.137
+    },
+    {
+      "key": 3751,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 900,
+      "latency_s": 3.642
+    },
+    {
+      "key": 3752,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 482,
+      "latency_s": 1.479
+    },
+    {
+      "key": 3753,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 83,
+      "latency_s": 0.252
+    },
+    {
+      "key": 3754,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 118,
+      "latency_s": 0.617
+    },
+    {
+      "key": 3755,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 81,
+      "latency_s": 0.451
+    },
+    {
+      "key": 3756,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 166,
+      "latency_s": 0.677
+    },
+    {
+      "key": 3757,
+      "passed": true,
+      "prompt_strict": true,
+      "prompt_loose": true,
+      "inst_strict": [
+        true
+      ],
+      "inst_loose": [
+        true
+      ],
+      "completion_tokens": 65,
+      "latency_s": 0.387
+    }
+  ]
+}

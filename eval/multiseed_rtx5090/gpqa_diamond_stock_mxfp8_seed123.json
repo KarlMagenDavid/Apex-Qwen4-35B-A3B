@@ -1,0 +1,1594 @@
+{
+  "suite": "gpqa_diamond",
+  "model": "qwen4-35b-mxfp8",
+  "seed": 123,
+  "n": 198,
+  "acc": 81.31,
+  "elapsed_s": 563.33,
+  "results": [
+    {
+      "id": 0,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 632,
+      "latency_s": 1.9
+    },
+    {
+      "id": 1,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1490,
+      "latency_s": 4.935
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 858,
+      "latency_s": 2.072
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 930,
+      "latency_s": 2.283
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1372,
+      "latency_s": 3.544
+    },
+    {
+      "id": 5,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1512,
+      "latency_s": 4.463
+    },
+    {
+      "id": 6,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3604,
+      "latency_s": 11.713
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3484,
+      "latency_s": 7.251
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 791,
+      "latency_s": 1.927
+    },
+    {
+      "id": 9,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3693,
+      "latency_s": 10.799
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3669,
+      "latency_s": 12.415
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 790,
+      "latency_s": 2.48
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2394,
+      "latency_s": 6.582
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 573,
+      "latency_s": 1.327
+    },
+    {
+      "id": 14,
+      "passed": false,
+      "pred": "B",
+      "gold": "A",
+      "completion_tokens": 555,
+      "latency_s": 1.95
+    },
+    {
+      "id": 15,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1262,
+      "latency_s": 3.83
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 875,
+      "latency_s": 2.956
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 693,
+      "latency_s": 1.456
+    },
+    {
+      "id": 18,
+      "passed": false,
+      "pred": "B",
+      "gold": "D",
+      "completion_tokens": 3481,
+      "latency_s": 12.243
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 852,
+      "latency_s": 1.71
+    },
+    {
+      "id": 20,
+      "passed": false,
+      "pred": "B",
+      "gold": "C",
+      "completion_tokens": 1366,
+      "latency_s": 4.079
+    },
+    {
+      "id": 21,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1297,
+      "latency_s": 2.936
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3657,
+      "latency_s": 10.548
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 885,
+      "latency_s": 2.282
+    },
+    {
+      "id": 24,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 1602,
+      "latency_s": 3.829
+    },
+    {
+      "id": 25,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 1207,
+      "latency_s": 2.632
+    },
+    {
+      "id": 26,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 966,
+      "latency_s": 2.584
+    },
+    {
+      "id": 27,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 563,
+      "latency_s": 1.956
+    },
+    {
+      "id": 28,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3522,
+      "latency_s": 11.339
+    },
+    {
+      "id": 29,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 957,
+      "latency_s": 3.658
+    },
+    {
+      "id": 30,
+      "passed": false,
+      "pred": "A",
+      "gold": "B",
+      "completion_tokens": 3746,
+      "latency_s": 9.57
+    },
+    {
+      "id": 31,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3234,
+      "latency_s": 14.665
+    },
+    {
+      "id": 32,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 908,
+      "latency_s": 1.748
+    },
+    {
+      "id": 33,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 532,
+      "latency_s": 1.663
+    },
+    {
+      "id": 34,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 664,
+      "latency_s": 1.641
+    },
+    {
+      "id": 35,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1219,
+      "latency_s": 3.115
+    },
+    {
+      "id": 36,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 859,
+      "latency_s": 2.471
+    },
+    {
+      "id": 37,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 504,
+      "latency_s": 1.267
+    },
+    {
+      "id": 38,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 1581,
+      "latency_s": 5.261
+    },
+    {
+      "id": 39,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 826,
+      "latency_s": 2.573
+    },
+    {
+      "id": 40,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 880,
+      "latency_s": 3.267
+    },
+    {
+      "id": 41,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 2540,
+      "latency_s": 6.774
+    },
+    {
+      "id": 42,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1005,
+      "latency_s": 3.592
+    },
+    {
+      "id": 43,
+      "passed": false,
+      "pred": "A",
+      "gold": "B",
+      "completion_tokens": 647,
+      "latency_s": 2.609
+    },
+    {
+      "id": 44,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 649,
+      "latency_s": 1.936
+    },
+    {
+      "id": 45,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 790,
+      "latency_s": 1.738
+    },
+    {
+      "id": 46,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3555,
+      "latency_s": 9.405
+    },
+    {
+      "id": 47,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 845,
+      "latency_s": 2.991
+    },
+    {
+      "id": 48,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 595,
+      "latency_s": 2.439
+    },
+    {
+      "id": 49,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 927,
+      "latency_s": 3.195
+    },
+    {
+      "id": 50,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 851,
+      "latency_s": 2.236
+    },
+    {
+      "id": 51,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 675,
+      "latency_s": 1.926
+    },
+    {
+      "id": 52,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1268,
+      "latency_s": 4.017
+    },
+    {
+      "id": 53,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 479,
+      "latency_s": 1.019
+    },
+    {
+      "id": 54,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 752,
+      "latency_s": 1.742
+    },
+    {
+      "id": 55,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3111,
+      "latency_s": 12.053
+    },
+    {
+      "id": 56,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 626,
+      "latency_s": 1.684
+    },
+    {
+      "id": 57,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 787,
+      "latency_s": 2.485
+    },
+    {
+      "id": 58,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 2110,
+      "latency_s": 5.199
+    },
+    {
+      "id": 59,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3564,
+      "latency_s": 10.838
+    },
+    {
+      "id": 60,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2145,
+      "latency_s": 8.629
+    },
+    {
+      "id": 61,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1286,
+      "latency_s": 3.999
+    },
+    {
+      "id": 62,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 905,
+      "latency_s": 3.1
+    },
+    {
+      "id": 63,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 3572,
+      "latency_s": 11.016
+    },
+    {
+      "id": 64,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3183,
+      "latency_s": 9.939
+    },
+    {
+      "id": 65,
+      "passed": false,
+      "pred": "D",
+      "gold": "A",
+      "completion_tokens": 3412,
+      "latency_s": 10.403
+    },
+    {
+      "id": 66,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 587,
+      "latency_s": 2.09
+    },
+    {
+      "id": 67,
+      "passed": false,
+      "pred": "C",
+      "gold": "B",
+      "completion_tokens": 1001,
+      "latency_s": 2.922
+    },
+    {
+      "id": 68,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 492,
+      "latency_s": 2.029
+    },
+    {
+      "id": 69,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 3184,
+      "latency_s": 12.122
+    },
+    {
+      "id": 70,
+      "passed": false,
+      "pred": "C",
+      "gold": "B",
+      "completion_tokens": 696,
+      "latency_s": 2.642
+    },
+    {
+      "id": 71,
+      "passed": false,
+      "pred": "",
+      "gold": "B",
+      "completion_tokens": 4096,
+      "latency_s": 14.322
+    },
+    {
+      "id": 72,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3029,
+      "latency_s": 11.062
+    },
+    {
+      "id": 73,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 334,
+      "latency_s": 1.279
+    },
+    {
+      "id": 74,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1183,
+      "latency_s": 3.414
+    },
+    {
+      "id": 75,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 819,
+      "latency_s": 2.746
+    },
+    {
+      "id": 76,
+      "passed": false,
+      "pred": "D",
+      "gold": "A",
+      "completion_tokens": 3570,
+      "latency_s": 10.641
+    },
+    {
+      "id": 77,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3246,
+      "latency_s": 12.687
+    },
+    {
+      "id": 78,
+      "passed": false,
+      "pred": "D",
+      "gold": "C",
+      "completion_tokens": 3619,
+      "latency_s": 11.06
+    },
+    {
+      "id": 79,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3597,
+      "latency_s": 11.67
+    },
+    {
+      "id": 80,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 758,
+      "latency_s": 2.111
+    },
+    {
+      "id": 81,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1181,
+      "latency_s": 3.541
+    },
+    {
+      "id": 82,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1800,
+      "latency_s": 5.211
+    },
+    {
+      "id": 83,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2014,
+      "latency_s": 5.642
+    },
+    {
+      "id": 84,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3587,
+      "latency_s": 10.859
+    },
+    {
+      "id": 85,
+      "passed": false,
+      "pred": "B",
+      "gold": "D",
+      "completion_tokens": 3239,
+      "latency_s": 11.982
+    },
+    {
+      "id": 86,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 784,
+      "latency_s": 2.369
+    },
+    {
+      "id": 87,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3572,
+      "latency_s": 11.576
+    },
+    {
+      "id": 88,
+      "passed": false,
+      "pred": "B",
+      "gold": "C",
+      "completion_tokens": 3159,
+      "latency_s": 10.981
+    },
+    {
+      "id": 89,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2804,
+      "latency_s": 7.645
+    },
+    {
+      "id": 90,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3612,
+      "latency_s": 10.743
+    },
+    {
+      "id": 91,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 2405,
+      "latency_s": 8.272
+    },
+    {
+      "id": 92,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 468,
+      "latency_s": 1.748
+    },
+    {
+      "id": 93,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2025,
+      "latency_s": 5.561
+    },
+    {
+      "id": 94,
+      "passed": false,
+      "pred": "D",
+      "gold": "A",
+      "completion_tokens": 3722,
+      "latency_s": 11.841
+    },
+    {
+      "id": 95,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 763,
+      "latency_s": 1.892
+    },
+    {
+      "id": 96,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2914,
+      "latency_s": 9.048
+    },
+    {
+      "id": 97,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3689,
+      "latency_s": 11.419
+    },
+    {
+      "id": 98,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3672,
+      "latency_s": 8.9
+    },
+    {
+      "id": 99,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1186,
+      "latency_s": 3.716
+    },
+    {
+      "id": 100,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 2381,
+      "latency_s": 6.967
+    },
+    {
+      "id": 101,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3708,
+      "latency_s": 10.929
+    },
+    {
+      "id": 102,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 3080,
+      "latency_s": 11.316
+    },
+    {
+      "id": 103,
+      "passed": false,
+      "pred": "B",
+      "gold": "D",
+      "completion_tokens": 3077,
+      "latency_s": 9.123
+    },
+    {
+      "id": 104,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3829,
+      "latency_s": 11.111
+    },
+    {
+      "id": 105,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 786,
+      "latency_s": 2.07
+    },
+    {
+      "id": 106,
+      "passed": false,
+      "pred": "A",
+      "gold": "C",
+      "completion_tokens": 3077,
+      "latency_s": 10.098
+    },
+    {
+      "id": 107,
+      "passed": false,
+      "pred": "D",
+      "gold": "A",
+      "completion_tokens": 3605,
+      "latency_s": 11.679
+    },
+    {
+      "id": 108,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 3297,
+      "latency_s": 11.727
+    },
+    {
+      "id": 109,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3610,
+      "latency_s": 10.115
+    },
+    {
+      "id": 110,
+      "passed": false,
+      "pred": "A",
+      "gold": "D",
+      "completion_tokens": 3485,
+      "latency_s": 11.473
+    },
+    {
+      "id": 111,
+      "passed": false,
+      "pred": "B",
+      "gold": "D",
+      "completion_tokens": 3860,
+      "latency_s": 10.572
+    },
+    {
+      "id": 112,
+      "passed": false,
+      "pred": "B",
+      "gold": "C",
+      "completion_tokens": 3709,
+      "latency_s": 11.154
+    },
+    {
+      "id": 113,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3750,
+      "latency_s": 11.075
+    },
+    {
+      "id": 114,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 3443,
+      "latency_s": 10.803
+    },
+    {
+      "id": 115,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 1260,
+      "latency_s": 4.111
+    },
+    {
+      "id": 116,
+      "passed": false,
+      "pred": "B",
+      "gold": "A",
+      "completion_tokens": 3684,
+      "latency_s": 11.582
+    },
+    {
+      "id": 117,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 707,
+      "latency_s": 2.216
+    },
+    {
+      "id": 118,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3070,
+      "latency_s": 8.65
+    },
+    {
+      "id": 119,
+      "passed": false,
+      "pred": "B",
+      "gold": "C",
+      "completion_tokens": 1908,
+      "latency_s": 6.09
+    },
+    {
+      "id": 120,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3774,
+      "latency_s": 11.197
+    },
+    {
+      "id": 121,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 587,
+      "latency_s": 1.629
+    },
+    {
+      "id": 122,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 751,
+      "latency_s": 2.272
+    },
+    {
+      "id": 123,
+      "passed": false,
+      "pred": "A",
+      "gold": "D",
+      "completion_tokens": 3605,
+      "latency_s": 11.858
+    },
+    {
+      "id": 124,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3617,
+      "latency_s": 9.689
+    },
+    {
+      "id": 125,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3555,
+      "latency_s": 10.31
+    },
+    {
+      "id": 126,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1113,
+      "latency_s": 2.971
+    },
+    {
+      "id": 127,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3649,
+      "latency_s": 10.798
+    },
+    {
+      "id": 128,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 3595,
+      "latency_s": 9.824
+    },
+    {
+      "id": 129,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3221,
+      "latency_s": 12.225
+    },
+    {
+      "id": 130,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3217,
+      "latency_s": 10.449
+    },
+    {
+      "id": 131,
+      "passed": false,
+      "pred": "B",
+      "gold": "C",
+      "completion_tokens": 3435,
+      "latency_s": 10.917
+    },
+    {
+      "id": 132,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 1229,
+      "latency_s": 3.569
+    },
+    {
+      "id": 133,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3630,
+      "latency_s": 10.436
+    },
+    {
+      "id": 134,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 1374,
+      "latency_s": 3.414
+    },
+    {
+      "id": 135,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 3636,
+      "latency_s": 12.595
+    },
+    {
+      "id": 136,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 1431,
+      "latency_s": 3.636
+    },
+    {
+      "id": 137,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1861,
+      "latency_s": 4.954
+    },
+    {
+      "id": 138,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 632,
+      "latency_s": 1.896
+    },
+    {
+      "id": 139,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3513,
+      "latency_s": 9.586
+    },
+    {
+      "id": 140,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3444,
+      "latency_s": 11.176
+    },
+    {
+      "id": 141,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 724,
+      "latency_s": 2.161
+    },
+    {
+      "id": 142,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3645,
+      "latency_s": 10.891
+    },
+    {
+      "id": 143,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 3660,
+      "latency_s": 11.419
+    },
+    {
+      "id": 144,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 659,
+      "latency_s": 1.854
+    },
+    {
+      "id": 145,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3217,
+      "latency_s": 12.785
+    },
+    {
+      "id": 146,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1422,
+      "latency_s": 3.749
+    },
+    {
+      "id": 147,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 786,
+      "latency_s": 1.815
+    },
+    {
+      "id": 148,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 764,
+      "latency_s": 2.049
+    },
+    {
+      "id": 149,
+      "passed": false,
+      "pred": "B",
+      "gold": "A",
+      "completion_tokens": 1542,
+      "latency_s": 4.383
+    },
+    {
+      "id": 150,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 776,
+      "latency_s": 2.423
+    },
+    {
+      "id": 151,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 531,
+      "latency_s": 1.345
+    },
+    {
+      "id": 152,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 777,
+      "latency_s": 2.023
+    },
+    {
+      "id": 153,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 623,
+      "latency_s": 2.645
+    },
+    {
+      "id": 154,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 3627,
+      "latency_s": 8.536
+    },
+    {
+      "id": 155,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 723,
+      "latency_s": 2.014
+    },
+    {
+      "id": 156,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 816,
+      "latency_s": 2.052
+    },
+    {
+      "id": 157,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 460,
+      "latency_s": 1.522
+    },
+    {
+      "id": 158,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1046,
+      "latency_s": 3.353
+    },
+    {
+      "id": 159,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 742,
+      "latency_s": 2.014
+    },
+    {
+      "id": 160,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 993,
+      "latency_s": 1.932
+    },
+    {
+      "id": 161,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 1167,
+      "latency_s": 3.055
+    },
+    {
+      "id": 162,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 3578,
+      "latency_s": 10.923
+    },
+    {
+      "id": 163,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 2941,
+      "latency_s": 6.013
+    },
+    {
+      "id": 164,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 434,
+      "latency_s": 1.242
+    },
+    {
+      "id": 165,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 644,
+      "latency_s": 1.621
+    },
+    {
+      "id": 166,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 471,
+      "latency_s": 1.003
+    },
+    {
+      "id": 167,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 738,
+      "latency_s": 1.97
+    },
+    {
+      "id": 168,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 675,
+      "latency_s": 1.442
+    },
+    {
+      "id": 169,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 447,
+      "latency_s": 1.974
+    },
+    {
+      "id": 170,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 727,
+      "latency_s": 1.522
+    },
+    {
+      "id": 171,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 2274,
+      "latency_s": 6.117
+    },
+    {
+      "id": 172,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1806,
+      "latency_s": 5.517
+    },
+    {
+      "id": 173,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 2885,
+      "latency_s": 6.917
+    },
+    {
+      "id": 174,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1261,
+      "latency_s": 2.937
+    },
+    {
+      "id": 175,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 1140,
+      "latency_s": 3.183
+    },
+    {
+      "id": 176,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 1031,
+      "latency_s": 3.216
+    },
+    {
+      "id": 177,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 945,
+      "latency_s": 2.367
+    },
+    {
+      "id": 178,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3428,
+      "latency_s": 12.814
+    },
+    {
+      "id": 179,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 899,
+      "latency_s": 1.867
+    },
+    {
+      "id": 180,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 415,
+      "latency_s": 1.026
+    },
+    {
+      "id": 181,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 632,
+      "latency_s": 1.53
+    },
+    {
+      "id": 182,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 504,
+      "latency_s": 1.13
+    },
+    {
+      "id": 183,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 824,
+      "latency_s": 1.633
+    },
+    {
+      "id": 184,
+      "passed": false,
+      "pred": "D",
+      "gold": "B",
+      "completion_tokens": 3659,
+      "latency_s": 8.715
+    },
+    {
+      "id": 185,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 3665,
+      "latency_s": 13.662
+    },
+    {
+      "id": 186,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 688,
+      "latency_s": 1.455
+    },
+    {
+      "id": 187,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 518,
+      "latency_s": 1.183
+    },
+    {
+      "id": 188,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1210,
+      "latency_s": 2.528
+    },
+    {
+      "id": 189,
+      "passed": true,
+      "pred": "B",
+      "gold": "B",
+      "completion_tokens": 2091,
+      "latency_s": 4.47
+    },
+    {
+      "id": 190,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 485,
+      "latency_s": 1.293
+    },
+    {
+      "id": 191,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 522,
+      "latency_s": 1.614
+    },
+    {
+      "id": 192,
+      "passed": true,
+      "pred": "A",
+      "gold": "A",
+      "completion_tokens": 956,
+      "latency_s": 2.508
+    },
+    {
+      "id": 193,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 664,
+      "latency_s": 1.452
+    },
+    {
+      "id": 194,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 1028,
+      "latency_s": 2.829
+    },
+    {
+      "id": 195,
+      "passed": true,
+      "pred": "D",
+      "gold": "D",
+      "completion_tokens": 651,
+      "latency_s": 1.474
+    },
+    {
+      "id": 196,
+      "passed": false,
+      "pred": "A",
+      "gold": "D",
+      "completion_tokens": 2299,
+      "latency_s": 6.355
+    },
+    {
+      "id": 197,
+      "passed": true,
+      "pred": "C",
+      "gold": "C",
+      "completion_tokens": 807,
+      "latency_s": 1.988
+    }
+  ]
+}

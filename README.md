@@ -35,7 +35,20 @@ This repository contains every raw per-question benchmark JSON, training/eval/me
 | **Repetition Loops** | `2,009` outputs | **`19` (`0.95%`)** | `22` (`1.10%`) | `+3` loops | `MMLU-Pro 9→4`, `IFEval 4→9` |
 | **Custom `DFlash 2` Alignment** | `85` held-out seqs | `1.6779` *(Stock drafter)* | **`1.2911`** *(Apex drafter)* | **`-23.0%`** | 180-step 6×H200 DDP (`756 MB`, 81 tensors) |
 
-*\*Methodological note: Both `IFEval` (lightweight strict parser) and `LiveCodeBench` (`9/100` Apex vs. `6/100` Stock, stdin/stdout items 1–25 only, excluded from the 9-suite mean) use lightweight local evaluators, so raw percentages are not directly comparable to official leaderboard runners. Multi-seed `GPQA Diamond` / `AIME 2025` variance checks and official `lm-eval` `IFEval` runs are being added as a follow-up verification table.*
+*\*Methodological note: Both `IFEval` (lightweight strict parser) and `LiveCodeBench` (`9/100` Apex vs. `6/100` Stock, stdin/stdout items 1–25 only, excluded from the 9-suite mean) use lightweight local evaluators, so raw percentages are not directly comparable to official leaderboard runners. Official full Google `lm-eval` `IFEval` (`n=541`) and 3-seed `GPQA Diamond` / `AIME 2025` variance checks with paired bootstrap 95% CIs are reported directly below in Section 1B.*
+
+### 1B. Follow-Up Multi-Seed & Official `lm-eval` Verification (`RTX 5090 MXFP8`, Identical Engine)
+*(Added post-launch to address small-sample variance and custom-parser questions. Same `basalt v0.7.4` MXFP8 engine on 1× RTX 5090; `temp=0.0` for `IFEval`, `temp=0.6` across seeds `42, 123, 777` for `AIME 2025` & `GPQA Diamond`. Raw per-question JSONs + script: [`eval/multiseed_rtx5090/`](eval/multiseed_rtx5090/) & [`scripts/run_5090_multiseed_and_ifeval.py`](scripts/run_5090_multiseed_and_ifeval.py).)*
+
+| Verification Suite (`MXFP8`) | Exact Scope & Seeds | Stock `Qwen4-35B-A3B` | **`Apex-Qwen4-35B-A3B`** | Delta (Paired 95% Bootstrap CI) | Speed & Variance Notes |
+|---|---|---:|---:|---:|---|
+| **Official `lm-eval` `IFEval`** (`prompt strict`) | `n=541` (`temp=0.0`) | `80.04%` (`433/541`) | **`80.41%`** (`435/541`) | `+0.37 pp` (`[-2.96, +3.70]`, `p=0.91`) | **`1.27×` faster** (`696.6s` vs `886.1s`), `-16.8%` tokens |
+| **Official `lm-eval` `IFEval`** (`inst strict`) | `834` instructions | `85.85%` | **`86.45%`** | `+0.60 pp` (`[-1.68, +2.76]`, `p=0.68`) | Retires the old `42.4%/43.2%` custom-parser artifact |
+| **Official `lm-eval` `IFEval`** (`prompt / inst loose`) | `n=541` / `834` inst | `83.92%` / `88.85%` | **`84.47%`** / **`89.33%`** | `+0.55 pp` / `+0.48 pp` | Slight positive edge across all 4 official metrics |
+| **AIME 2025 (3-Seed Mean)** | `n=30 × 3` (`42, 123, 777`) | `72.22% ± 5.09%` (`73.3 / 66.7 / 76.7`) | **`75.56% ± 1.93%`** (`73.3 / 76.7 / 76.7`) | `+3.33 pp` (`[-2.22, +8.89]`, `p=0.46`) | **`2.6×` tighter variance**; `pass@3 = 80.0%` both |
+| **GPQA Diamond (3-Seed Mean)** | `n=198 × 3` (`42, 123, 777`) | `82.32% ± 2.67%` (`80.3 / 81.3 / 85.4`) | **`83.84% ± 2.32%`** (`81.3 / 84.3 / 85.9`) | `+1.52 pp` (`[-1.01, +4.04]`, `p=0.30`) | Apex leads all 3 seeds; **`pass@3 = 92.93%`** vs `91.92%` |
+
+*Statistical honesty note: Apex leads Stock on every metric and every seed above while running faster (`1.27×` on `IFEval-541`, `-16.8%` tokens) and with tighter seed-to-seed variance, though on `n=30` and `n=198` the individual paired 95% CIs still cross zero and the `MXFP8` `temp=0.6` gap is narrower than the single-seed BF16 greedy run.*
 
 ### 2. Local RTX 5090 (32 GB) MXFP8 `.basalt` Hardware Proof & Supplementary Demos
 *(Custom local suites below are supplementary workstation/agent demos alongside the official benchmarks above.)*

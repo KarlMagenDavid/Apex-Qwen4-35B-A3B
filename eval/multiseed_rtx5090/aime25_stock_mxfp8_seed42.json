@@ -1,0 +1,250 @@
+{
+  "suite": "aime25",
+  "model": "qwen4-35b-mxfp8",
+  "seed": 42,
+  "n": 30,
+  "acc": 73.33,
+  "elapsed_s": 154.93,
+  "results": [
+    {
+      "id": "0",
+      "passed": true,
+      "pred": "70",
+      "gold": "70",
+      "completion_tokens": 528,
+      "latency_s": 1.343
+    },
+    {
+      "id": "1",
+      "passed": true,
+      "pred": "588",
+      "gold": "588",
+      "completion_tokens": 6813,
+      "latency_s": 17.648
+    },
+    {
+      "id": "2",
+      "passed": true,
+      "pred": "16",
+      "gold": "16",
+      "completion_tokens": 811,
+      "latency_s": 1.89
+    },
+    {
+      "id": "3",
+      "passed": true,
+      "pred": "117",
+      "gold": "117",
+      "completion_tokens": 959,
+      "latency_s": 1.893
+    },
+    {
+      "id": "4",
+      "passed": true,
+      "pred": "279",
+      "gold": "279",
+      "completion_tokens": 3494,
+      "latency_s": 8.954
+    },
+    {
+      "id": "5",
+      "passed": true,
+      "pred": "504",
+      "gold": "504",
+      "completion_tokens": 718,
+      "latency_s": 1.608
+    },
+    {
+      "id": "6",
+      "passed": true,
+      "pred": "821",
+      "gold": "821",
+      "completion_tokens": 2874,
+      "latency_s": 8.97
+    },
+    {
+      "id": "7",
+      "passed": true,
+      "pred": "77",
+      "gold": "77",
+      "completion_tokens": 1351,
+      "latency_s": 2.675
+    },
+    {
+      "id": "8",
+      "passed": false,
+      "pred": "9y^4 - 18y^3 - 143y^2 - 84y + 96 = 0",
+      "gold": "62",
+      "completion_tokens": 8192,
+      "latency_s": 16.668
+    },
+    {
+      "id": "9",
+      "passed": false,
+      "pred": "590",
+      "gold": "81",
+      "completion_tokens": 6447,
+      "latency_s": 19.17
+    },
+    {
+      "id": "10",
+      "passed": true,
+      "pred": "259",
+      "gold": "259",
+      "completion_tokens": 7022,
+      "latency_s": 17.265
+    },
+    {
+      "id": "11",
+      "passed": true,
+      "pred": "510",
+      "gold": "510",
+      "completion_tokens": 3766,
+      "latency_s": 8.819
+    },
+    {
+      "id": "12",
+      "passed": false,
+      "pred": "191.5",
+      "gold": "204",
+      "completion_tokens": 7003,
+      "latency_s": 20.067
+    },
+    {
+      "id": "13",
+      "passed": false,
+      "pred": "53",
+      "gold": "60",
+      "completion_tokens": 7514,
+      "latency_s": 17.35
+    },
+    {
+      "id": "14",
+      "passed": false,
+      "pred": "37",
+      "gold": "735",
+      "completion_tokens": 7452,
+      "latency_s": 18.796
+    },
+    {
+      "id": "15",
+      "passed": true,
+      "pred": "468",
+      "gold": "468",
+      "completion_tokens": 910,
+      "latency_s": 1.634
+    },
+    {
+      "id": "16",
+      "passed": true,
+      "pred": "49",
+      "gold": "49",
+      "completion_tokens": 766,
+      "latency_s": 1.32
+    },
+    {
+      "id": "17",
+      "passed": false,
+      "pred": "73",
+      "gold": "82",
+      "completion_tokens": 7401,
+      "latency_s": 17.459
+    },
+    {
+      "id": "18",
+      "passed": true,
+      "pred": "106",
+      "gold": "106",
+      "completion_tokens": 2591,
+      "latency_s": 5.086
+    },
+    {
+      "id": "19",
+      "passed": true,
+      "pred": "336",
+      "gold": "336",
+      "completion_tokens": 5329,
+      "latency_s": 12.511
+    },
+    {
+      "id": "20",
+      "passed": true,
+      "pred": "293",
+      "gold": "293",
+      "completion_tokens": 1756,
+      "latency_s": 3.618
+    },
+    {
+      "id": "21",
+      "passed": true,
+      "pred": "237",
+      "gold": "237",
+      "completion_tokens": 1068,
+      "latency_s": 2.227
+    },
+    {
+      "id": "22",
+      "passed": true,
+      "pred": "610",
+      "gold": "610",
+      "completion_tokens": 7053,
+      "latency_s": 19.454
+    },
+    {
+      "id": "23",
+      "passed": true,
+      "pred": "149",
+      "gold": "149",
+      "completion_tokens": 2265,
+      "latency_s": 5.373
+    },
+    {
+      "id": "24",
+      "passed": true,
+      "pred": "907",
+      "gold": "907",
+      "completion_tokens": 3829,
+      "latency_s": 7.786
+    },
+    {
+      "id": "25",
+      "passed": true,
+      "pred": "113",
+      "gold": "113",
+      "completion_tokens": 1707,
+      "latency_s": 4.442
+    },
+    {
+      "id": "26",
+      "passed": true,
+      "pred": "19",
+      "gold": "19",
+      "completion_tokens": 2998,
+      "latency_s": 5.727
+    },
+    {
+      "id": "27",
+      "passed": false,
+      "pred": "158",
+      "gold": "248",
+      "completion_tokens": 7186,
+      "latency_s": 18.285
+    },
+    {
+      "id": "28",
+      "passed": true,
+      "pred": "104",
+      "gold": "104",
+      "completion_tokens": 6560,
+      "latency_s": 13.954
+    },
+    {
+      "id": "29",
+      "passed": false,
+      "pred": "384",
+      "gold": "240",
+      "completion_tokens": 6740,
+      "latency_s": 14.456
+    }
+  ]
+}

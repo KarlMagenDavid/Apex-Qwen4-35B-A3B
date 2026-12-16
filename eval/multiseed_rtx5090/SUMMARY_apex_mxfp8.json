@@ -1,0 +1,43 @@
+{
+  "tag": "apex_mxfp8",
+  "model": "apex-qwen4-35b",
+  "ifeval_official_541": {
+    "prompt_level_strict_acc": 80.41,
+    "inst_level_strict_acc": 86.45,
+    "prompt_level_loose_acc": 84.47,
+    "inst_level_loose_acc": 89.33,
+    "total_tokens": 374384
+  },
+  "aime25_3seed": {
+    "n": 30,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "per_seed_acc": {
+      "42": 73.33,
+      "123": 76.67,
+      "777": 76.67
+    },
+    "mean": 75.56,
+    "std": 1.93,
+    "pass_at_k": 80.0
+  },
+  "gpqa_diamond_3seed": {
+    "n": 198,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "per_seed_acc": {
+      "42": 81.31,
+      "123": 84.34,
+      "777": 85.86
+    },
+    "mean": 83.84,
+    "std": 2.32,
+    "pass_at_k": 92.93
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "hardware": "Single NVIDIA RTX 5090 (32 GB) \u2014 basalt v0.7.4 MXFP8 (same quant, same engine, temp=0.6 for AIME/GPQA, temp=0.0 for IFEval)",
+  "ifeval_official_541": {
+    "n_prompts": 541,
+    "n_instructions": 834,
+    "apex_metrics": {
+      "prompt_level_strict_acc": 80.41,
+      "inst_level_strict_acc": 86.45,
+      "prompt_level_loose_acc": 84.47,
+      "inst_level_loose_acc": 89.33,
+      "total_tokens": 374384
+    },
+    "stock_metrics": {
+      "prompt_level_strict_acc": 80.04,
+      "inst_level_strict_acc": 85.85,
+      "prompt_level_loose_acc": 83.92,
+      "inst_level_loose_acc": 88.85,
+      "total_tokens": 450026
+    },
+    "apex_elapsed_s": 696.58,
+    "stock_elapsed_s": 886.11,
+    "speedup_vs_stock": 1.27,
+    "prompt_strict": {
+      "apex": 80.41,
+      "stock": 80.04,
+      "delta_pp": 0.37,
+      "ci95_low_pp": -2.96,
+      "ci95_high_pp": 3.7,
+      "p_value_paired_perm": 0.9123,
+      "apex_only_wins": 41,
+      "stock_only_wins": 39,
+      "both_pass": 394,
+      "both_fail": 67,
+      "mcnemar_p": 0.9111
+    },
+    "inst_strict": {
+      "apex": 86.45,
+      "stock": 85.85,
+      "delta_pp": 0.6,
+      "ci95_low_pp": -1.68,
+      "ci95_high_pp": 2.76,
+      "p_value_paired_perm": 0.6735,
+      "apex_only_wins": 48,
+      "stock_only_wins": 43,
+      "both_pass": 673,
+      "both_fail": 70,
+      "mcnemar_p": 0.6752
+    },
+    "prompt_loose": {
+      "apex": 84.47,
+      "stock": 83.92,
+      "delta_pp": 0.55,
+      "ci95_low_pp": -2.59,
+      "ci95_high_pp": 3.7,
+      "p_value_paired_perm": 0.8153,
+      "apex_only_wins": 38,
+      "stock_only_wins": 35,
+      "both_pass": 419,
+      "both_fail": 49,
+      "mcnemar_p": 0.8151
+    },
+    "inst_loose": {
+      "apex": 89.33,
+      "stock": 88.85,
+      "delta_pp": 0.48,
+      "ci95_low_pp": -1.68,
+      "ci95_high_pp": 2.52,
+      "p_value_paired_perm": 0.7356,
+      "apex_only_wins": 43,
+      "stock_only_wins": 39,
+      "both_pass": 702,
+      "both_fail": 50,
+      "mcnemar_p": 0.7407
+    }
+  },
+  "aime25_3seed": {
+    "n": 30,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "apex": {
+      "per_seed": {
+        "42": 73.33,
+        "123": 76.67,
+        "777": 76.67
+      },
+      "mean": 75.56,
+      "std": 1.93,
+      "pass_at_3": 80.0,
+      "total_elapsed_s": 465.52
+    },
+    "stock": {
+      "per_seed": {
+        "42": 73.33,
+        "123": 66.67,
+        "777": 76.67
+      },
+      "mean": 72.22,
+      "std": 5.09,
+      "pass_at_3": 80.0,
+      "total_elapsed_s": 468.75
+    },
+    "speedup_vs_stock": 1.01,
+    "paired_bootstrap_mean": {
+      "delta_pp": 3.33,
+      "ci95_low_pp": -2.22,
+      "ci95_high_pp": 8.89,
+      "p_value_paired_perm": 0.4577
+    },
+    "paired_bootstrap_pass3": {
+      "delta_pp": 0.0,
+      "ci95_low_pp": -10.0,
+      "ci95_high_pp": 10.0,
+      "p_value_paired_perm": 1.0,
+      "apex_only_wins": 1,
+      "stock_only_wins": 1,
+      "both_pass": 23,
+      "both_fail": 5,
+      "mcnemar_p": 1.0
+    }
+  },
+  "gpqa_diamond_3seed": {
+    "n": 198,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "apex": {
+      "per_seed": {
+        "42": 81.31,
+        "123": 84.34,
+        "777": 85.86
+      },
+      "mean": 83.84,
+      "std": 2.32,
+      "pass_at_3": 92.93,
+      "total_elapsed_s": 1593.51
+    },
+    "stock": {
+      "per_seed": {
+        "42": 80.3,
+        "123": 81.31,
+        "777": 85.35
+      },
+      "mean": 82.32,
+      "std": 2.67,
+      "pass_at_3": 91.92,
+      "total_elapsed_s": 1651.85
+    },
+    "speedup_vs_stock": 1.04,
+    "paired_bootstrap_mean": {
+      "delta_pp": 1.52,
+      "ci95_low_pp": -1.01,
+      "ci95_high_pp": 4.04,
+      "p_value_paired_perm": 0.2984
+    },
+    "paired_bootstrap_pass3": {
+      "delta_pp": 1.01,
+      "ci95_low_pp": -2.02,
+      "ci95_high_pp": 4.04,
+      "p_value_paired_perm": 0.7546,
+      "apex_only_wins": 6,
+      "stock_only_wins": 4,
+      "both_pass": 178,
+      "both_fail": 10,
+      "mcnemar_p": 0.7539
+    }
+  }
+}
