@@ -49,7 +49,7 @@
     box-shadow:0 0 26px rgba(232,179,75,.35),0 14px 30px rgba(0,0,0,.6)}
   .class-card.selected{border-color:#ffb347;box-shadow:0 0 34px rgba(255,150,40,.55),inset 0 0 24px rgba(255,120,20,.12)}
   .class-icon{font-size:52px;line-height:1;margin-bottom:10px;filter:drop-shadow(0 0 10px rgba(255,140,40,.5))}
-  .class-name{font-size:18px;color:var(--gold);letter-spacing:.05em;margin-bottom:8px;white-space:nowrap}
+  .class-name{font-size:16px;color:var(--gold);letter-spacing:.04em;margin-bottom:8px;white-space:nowrap}
   .class-desc{font-size:13px;color:#a89878;line-height:1.5;font-style:italic}
   .class-skills{margin-top:12px;font-size:11px;color:#7a6a4a;line-height:1.7;text-transform:uppercase;letter-spacing:.08em}
   .big-btn{font-family:inherit;font-size:26px;letter-spacing:.25em;padding:16px 64px;color:#ffd98a;cursor:pointer;
@@ -76,14 +76,14 @@
   #xp-wrap{position:absolute;bottom:0;left:0;right:0;height:14px;background:#0c0a08;border-top:2px solid #3a2c14}
   #xp-fill{height:100%;width:0%;background:linear-gradient(90deg,#7a4ad0,#b07aff);transition:width .3s;
     box-shadow:0 0 12px rgba(160,90,255,.7)}
-  #xp-label{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-size:12px;color:#c9b0ff;
-    text-shadow:0 0 6px #000,0 1px 2px #000;letter-spacing:.1em}
-  #level-badge{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:52px;height:52px;
+  #xp-label{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-size:12px;color:#d8c4ff;
+    text-shadow:0 0 6px #000,0 1px 2px #000;letter-spacing:.1em;z-index:3}
+  #level-badge{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);width:52px;height:52px;
     background:radial-gradient(circle at 50% 35%,#5a4010,#241604);border:3px solid var(--gold-dim);border-radius:50%;
     display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--gold);
     font-size:19px;font-weight:bold;text-shadow:0 0 8px rgba(232,179,75,.7);z-index:2}
   #level-badge small{font-size:8px;letter-spacing:.15em;color:#a8863a}
-  #skill-bar{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:10px;
+  #skill-bar{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;gap:10px;
     margin-bottom:58px;pointer-events:auto}
   .skill-slot{width:58px;height:58px;border:2px solid #4a3a20;border-radius:8px;position:relative;cursor:pointer;
     background:linear-gradient(180deg,#221810,#0e0a06);display:flex;align-items:center;justify-content:center;
@@ -1585,10 +1585,10 @@ function buildTextures() {
 /* ---------------- renderer / scene / camera ---------------- */
 function initRenderer() {
   renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('game-canvas'), antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.25));
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.15;
   renderer.outputEncoding = THREE.sRGBEncoding;
@@ -1610,7 +1610,7 @@ function initRenderer() {
   sunLight = new THREE.DirectionalLight(0x8a6a5a, 0.5);
   sunLight.position.set(-30, 50, 20);
   sunLight.castShadow = true;
-  sunLight.shadow.mapSize.set(2048, 2048);
+  sunLight.shadow.mapSize.set(1024, 1024);
   sunLight.shadow.camera.left = -60; sunLight.shadow.camera.right = 60;
   sunLight.shadow.camera.top = 60; sunLight.shadow.camera.bottom = -60;
   sunLight.shadow.camera.far = 160;
@@ -1634,7 +1634,7 @@ function initPostFX() {
   composer = new THREE.EffectComposer(renderer);
   composer.addPass(new THREE.RenderPass(scene, camera));
   bloomPass = new THREE.UnrealBloomPass(
-    new THREE.Vector2(window.innerWidth, window.innerHeight), 0.85, 0.55, 0.72);
+    new THREE.Vector2(Math.max(256, Math.floor(window.innerWidth / 2)), Math.max(256, Math.floor(window.innerHeight / 2))), 0.65, 0.45, 0.78);
   composer.addPass(bloomPass);
   /* vignette + subtle warm grade — cinematic finish, draws the eye to center */
   const vignettePass = new THREE.ShaderPass({
@@ -1775,7 +1775,7 @@ function buildProps(half, depth) {
       const rock = new THREE.Mesh(new THREE.DodecahedronGeometry(rand(0.18, 0.55), 0), rockMat);
       rock.position.set(rand(-0.7, 0.7), rand(0.1, 0.4), rand(-0.7, 0.7));
       rock.rotation.set(rand(0, TAU), rand(0, TAU), rand(0, TAU));
-      rock.castShadow = true; rock.receiveShadow = true;
+      rock.castShadow = false; rock.receiveShadow = true;
       pile.add(rock);
     }
     pile.position.set(x, 0, z);
@@ -1928,10 +1928,13 @@ function addTorch(x, y, z) {
   glow.scale.set(3.2, 3.2, 1);
   glow.position.y = 0.5;
   g.add(glow);
-  /* light */
-  const light = new THREE.PointLight(0xff8830, 1.5, 16, 1.8);
-  light.position.y = 0.6;
-  g.add(light);
+  /* light — cap dynamic PointLights to 4 total for silky 60 FPS across all GPUs while keeping every torch flame & glow sprite! */
+  let light = null;
+  if (WORLD.torches.length % 2 === 0 && WORLD.torches.filter(tt => tt.light).length < 4) {
+    light = new THREE.PointLight(0xff8830, 1.85, 22, 1.7);
+    light.position.y = 0.6;
+    g.add(light);
+  }
   scene.add(g);
   const t = { group: g, flame, glow, light, seed: Math.random() * 100, y };
   WORLD.torches.push(t);
@@ -1942,7 +1945,7 @@ function updateTorches(dt) {
   const t = G.time;
   for (const tor of WORLD.torches) {
     const f = 0.75 + 0.25 * Math.sin(t * 11 + tor.seed) * Math.sin(t * 5.3 + tor.seed * 2) + 0.1 * Math.sin(t * 23 + tor.seed * 3);
-    tor.light.intensity = 1.3 * f + 0.3;
+    if (tor.light) tor.light.intensity = 1.65 * f + 0.35;
     tor.flame.scale.set(0.8 + 0.15 * f, 1.15 + 0.3 * f, 1);
     tor.flame.material.opacity = 0.85 + 0.15 * f;
     tor.glow.material.opacity = 0.35 + 0.2 * f;
@@ -3075,7 +3078,25 @@ function updatePlayer(dt) {
   } else if (player.moveTarget) {
     const d = dist(root.position.x, root.position.z, player.moveTarget.x, player.moveTarget.z);
     if (d < 0.35) player.moveTarget = null;
-    else desired = new THREE.Vector3(player.moveTarget.x - root.position.x, 0, player.moveTarget.z - root.position.z).normalize();
+    else {
+      desired = new THREE.Vector3(player.moveTarget.x - root.position.x, 0, player.moveTarget.z - root.position.z).normalize();
+      /* Smooth pillar steering: deflect tangentially around nearby obstacles instead of snagging */
+      for (const ob of WORLD.obstacles) {
+        const ox = root.position.x - ob.x, oz = root.position.z - ob.z;
+        const od = Math.hypot(ox, oz);
+        const avoidR = ob.r + 1.15;
+        if (od < avoidR && od > 0.001) {
+          const nx = ox / od, nz = oz / od;
+          const dot = desired.x * nx + desired.z * nz;
+          if (dot < 0) {
+            desired.x -= nx * dot * 1.15;
+            desired.z -= nz * dot * 1.15;
+            const l = Math.hypot(desired.x, desired.z);
+            if (l > 0.01) { desired.x /= l; desired.z /= l; }
+          }
+        }
+      }
+    }
   }
 
   player.moving = !!desired;
